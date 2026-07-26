@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../../../chunks/tslib.es6 ../../../core/jsonMap ../../../core/accessorSupport/decorators/property ../../../core/has ../../../core/Logger ../../../core/RandomLCG ../../../core/accessorSupport/decorators/subclass ../../../geometry/support/jsonUtils ../../../geometry/support/typeUtils ./BaseFunctionArguments".split(" "),function(c,b,e,k,l,m,f,g,h,a){var d;b=new b.JSONMap({1:"outside",2:"inside"},{useNumericKeys:!0});a=d=class extends a{constructor(){super(...arguments);this.clippingType="outside"}clone(){return new d({clippingGeometry:this.clippingGeometry.clone(),
+clippingType:this.clippingType})}};c.__decorate([e.property({types:h.geometryTypes,json:{read:g.fromJSON,write:!0}})],a.prototype,"clippingGeometry",void 0);c.__decorate([e.property({json:{read:b.read,write:b.write}})],a.prototype,"clippingType",void 0);return a=d=c.__decorate([f.subclass("esri.layers.support.rasterFunctions.ClipFunctionArguments")],a)});

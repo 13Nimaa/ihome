@@ -1,0 +1,4 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["require","exports","../../../chunks/RasterColorizer.glsl","../webgl-engine/core/shaderTechnique/ReloadableShaderModule","../webgl-engine/core/shaderTechnique/ShaderTechnique"],function(b,a,c,d,e){class f extends e.ShaderTechnique{constructor(g,h){super(g,h,new d.ReloadableShaderModule(c.RasterColorizer,()=>new Promise((k,l)=>b(["../webgl-engine/core/shaderLibrary/raster/RasterColorizer.glsl"],k,l))))}}a.RasterColorizerTechnique=f;Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

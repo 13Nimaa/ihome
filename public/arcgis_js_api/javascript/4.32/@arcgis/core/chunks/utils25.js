@@ -1,0 +1,5 @@
+/*
+All material copyright ESRI, All Rights Reserved, unless otherwise specified.
+See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+*/
+import{n as e}from"./Logger.js";function r(r){const t=r.map((({name:e,count:r,type:t})=>`${e}.${r}.${t}`)).join(",");return e(t)}function t(e,r,a,o,s,c,n){if(e.primitiveName===r){let r=o?.readWithDefault(s,c,e[a]&&n);return"text"===e.type&&(r=r.toString()),void(e[a]=r)}if("type"in e&&null!=e.type){if(e.effects)for(const i of e.effects)t(i,r,a,o,s,c,n);switch(e.type){case"CIMPointSymbol":case"CIMLineSymbol":case"CIMPolygonSymbol":if(e.symbolLayers)for(const i of e.symbolLayers)t(i,r,a,o,s,c,n);break;case"CIMTextSymbol":e.symbol&&t(e.symbol,r,a,o,s,c,n);break;case"CIMHatchFill":e.lineSymbol&&t(e.lineSymbol,r,a,o,s,c,n);break;case"CIMPictureMarker":case"CIMCharacterMarker":case"CIMVectorMarker":if(e.markerPlacement&&t(e.markerPlacement,r,a,o,s,c,n),"CIMVectorMarker"===e.type&&e.markerGraphics)for(const i of e.markerGraphics)t(i,r,a,o,s,c,n),t(i.symbol,r,a,o,s,c,n)}}}function a(e){const r=e.width;return null!=e.effects?400:Math.max(1.25*r,8)}export{t as a,a as g,r as v};

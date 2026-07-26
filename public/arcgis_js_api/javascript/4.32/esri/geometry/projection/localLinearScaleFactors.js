@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../chunks/vec32","./projectors","../support/Ellipsoid","../support/spatialReferenceUtils"],function(g,l,c,h,m){g.localLinearScaleFactors=function(d,e,b,k){var a=c.getProjectorClassification(e,k);if(null==a)return!1;const f=a.source.spatialReferenceId;a=a.dest.spatialReferenceId;if(f===a&&f!==c.ProjectionID.UNKNOWN||m.equals(e,k))return b[0]=1,b[1]=1,b[2]=1,!0;if(f===c.ProjectionID.SPHERICAL_ECEF){e=l.length(d);d=e/Math.sqrt(d[0]*d[0]+d[1]*d[1]);e/=h.earth.radius;if(a===c.ProjectionID.WEB_MERCATOR)return b[0]=
+d*e,b[1]=d*e,b[2]=1,!0;if(a===c.ProjectionID.WGS84||a===c.ProjectionID.CGCS2000)return a=c.invPlateCarreeScale,b[0]=a*d*e,b[1]=a*e,b[2]=1,!0}else if(f===c.ProjectionID.PLATE_CARREE){if(a===c.ProjectionID.WGS84||a===c.ProjectionID.CGCS2000)return b[0]=c.invPlateCarreeScale,b[1]=c.invPlateCarreeScale,b[2]=1,!0;if(a===c.ProjectionID.WEB_MERCATOR)return a=d[1]/h.earth.radius,b[0]=1,b[1]=1/Math.cos(a),b[2]=1,!0}return!1};Object.defineProperty(g,Symbol.toStringTag,{value:"Module"})});

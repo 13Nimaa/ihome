@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","./support/builderUtils","./support/shapeUtils","../support/executorUtils","../../../../geometry/Polyline"],function(c,l,f,g,m){c.execute=function({templatePart:n,shape:a,edits:h,relationships:p,mode:k}){if(g.isPolygon(a)){var d=[];for(const b of a.rings){const e=b.slice();f.sameStartEndPoint(b)||e.push(e[0].slice());d.push(e)}if(0<d.length){a=new m({paths:d,spatialReference:a.spatialReference,hasZ:a.hasZ,hasM:a.hasM});a=f.convertToTwoPoint(a);for(const b of a){if("digitizing"===
+k&&h.length>g.maxDigitizingDisplayEdits)break;l.makeFeatureFromGroupPart({templatePart:n,shape:b,edits:h,relationships:p,mode:k})}}}};c.isAsync=!1;Object.defineProperty(c,Symbol.toStringTag,{value:"Module"})});

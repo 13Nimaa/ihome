@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../../core/Logger ../../core/maybe ../3d/layers/support/makeScheduleFunction ../3d/webgl-engine/lib/TextureCompressionWorkerHandle ../webgl/Texture".split(" "),function(d,g,h,k,l,a){const b=new Set,e=()=>g.getLogger("esri/views/support/TextureCompressionHelper");d.destroyTextureCompressionWorker=function(c){a.Texture.compressionWorkerHandle&&(b.delete(c)||e().warn("Unknown view attempted to destroy the texture compression worker."),b.size||(h.destroyMaybe(a.Texture.compressionWorkerHandle),
+a.Texture.compressionWorkerHandle=null))};d.initializeTextureCompressionWorker=function(c,m){let f;(f=a.Texture).compressionWorkerHandle??(f.compressionWorkerHandle=new l.TextureCompressionWorkerHandle(k.makeScheduleFunction(m)));b.has(c)?e().warn("Repeated texture compression worker initialization by the same view."):b.add(c);return a.Texture.compressionWorkerHandle};Object.defineProperty(d,Symbol.toStringTag,{value:"Module"})});

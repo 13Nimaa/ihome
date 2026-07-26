@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","./Matcher"],function(f,h){class g extends h.FeatureMatcher{static async fromLabelSchema(b,a){a=a.classes.map(async c=>{const d=await b.createMeshWriters(c.meshes);return{minScale:c.minScale,maxScale:c.maxScale,meshes:d,expression:null,where:await b.storage.createWhereClause(c.where)}});a=await Promise.all(a);return new g(a)}constructor(b){super();this._labels=b}match(b,a,c){if(!this._labels.length)return null;a=this._getLabels(a.$view.scale);const d=[];for(const e of a)e.where&&
+!e.where(b,c)||d.push(...e.meshes);return d}hasArcadeDependency(b){return this._labels.some(a=>a.meshes.some(c=>c.hasArcadeDependency(b)))}_getLabels(b){return this._labels.filter(a=>this._validForTileScale(a,b))}_validForTileScale(b,a){return(!b.minScale||b.minScale>=a-a/4)&&(!b.maxScale||b.maxScale<=a+a/2)}}f.LabelMatcher=g;Object.defineProperty(f,Symbol.toStringTag,{value:"Module"})});

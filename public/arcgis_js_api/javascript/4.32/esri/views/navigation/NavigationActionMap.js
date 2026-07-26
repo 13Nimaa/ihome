@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../../chunks/tslib.es6 ../../core/Accessor ../../core/accessorSupport/decorators/property ../../core/has ../../core/Logger ../../core/RandomLCG ../../core/accessorSupport/decorators/subclass".split(" "),function(b,a,d,c,g,h,e){c=()=>d.property({type:["pan","rotate","zoom","none"],nonNullable:!0});a=class extends a{constructor(f){super(f);this.dragPrimary="pan";this.dragSecondary="rotate";this.mouseWheel=this.dragTertiary="zoom"}};b.__decorate([c()],a.prototype,"dragPrimary",void 0);b.__decorate([c()],
+a.prototype,"dragSecondary",void 0);b.__decorate([c()],a.prototype,"dragTertiary",void 0);b.__decorate([d.property({type:["zoom","none"],nonNullable:!0})],a.prototype,"mouseWheel",void 0);return a=b.__decorate([e.subclass("esri.views.navigation.NavigationActionMap")],a)});

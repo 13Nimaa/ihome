@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports"],function(b){b.LayoutPriority=void 0;(function(a){a[a.ForceCollapse=-1]="ForceCollapse";a[a.Low=0]="Low";a[a.Medium=10]="Medium";a[a.High=100]="High";a[a.Max=1E3]="Max"})(b.LayoutPriority||(b.LayoutPriority={}));b.getDrawToolGeometryTypeFromCreateTool=function(a){switch(a){case "freehandPolygon":return"polygon";case "freehandPolyline":return"polyline";default:return a}};b.getModeFromCreateOptions=function(a,c){return"freehandPolygon"===c||"freehandPolyline"===c?"freehand":a??("rectangle"===
+c||"circle"===c?"hybrid":"click")};b.isDrawGraphicTool=function(a){return!!a&&("draw-2d"===a.type||"draw-3d"===a.type)};Object.defineProperty(b,Symbol.toStringTag,{value:"Module"})});

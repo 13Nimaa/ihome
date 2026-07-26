@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["require","exports","../../../chunks/SimpleGeometryCursor","../../../chunks/pe"],function(k,d,m,g){function l(){return!!e&&g.isLoaded()}let e;d.execute=function(b,f,a,c,h){return e.execute(b,f,a,c,h,!1,null)};d.executeMany=function(b,f,a,c,h,n){b=e.executeMany(new m.SimpleGeometryCursor(b),f,a,c,h,!1,n,null);return Array.from(b)};d.isLoaded=l;d.load=async function(){if(!l()){const [b,f]=await Promise.all([new Promise((a,c)=>k(["../../../chunks/OperatorGeodesicBuffer"],a,c)),(new Promise((a,
+c)=>k(["../../../chunks/ProjectionTransformation"],a,c))).then(a=>a.SpatialReference).then(({injectPe:a})=>a),g.load()]);e=new b.OperatorGeodesicBuffer;f(g.pe)}};d.supportsCurves=function(){return e.supportsCurves()};Object.defineProperty(d,Symbol.toStringTag,{value:"Module"})});

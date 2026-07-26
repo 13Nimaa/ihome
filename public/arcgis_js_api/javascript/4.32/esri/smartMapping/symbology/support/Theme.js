@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["../../../core/lang","../../support/utils"],function(k,h){class l{constructor(a){const {name:d,label:c,description:b,schemes:e}=a;this.name=d;this.label=c;this.description=b;this.schemes=e;const f=a.basemapGroups||h.defaultBasemapGroups;let g=[];Object.keys(f).forEach(m=>{g=g.concat(f[m])});this.supportedBasemaps=g;this.basemapGroups=f}isBasemapSupported(a){return(a=h.getBasemapId(a,this.supportedBasemaps))&&this.supportedBasemaps.includes(a)?!0:!1}getRawSchemes(a){var d=a.basemap,c=a.basemapTheme,
+b=null;let e=null;d&&(b=h.getBasemapId(d,this.supportedBasemaps,!1))&&(d=h.getBasemapGroup(b),null!=d&&(e=d));!b&&c&&(b="dark"===c?"dark-gray":"gray",e=c);b||e||(b="gray",e="light");const {basemapId:f,basemapTheme:g}={basemapId:b,basemapTheme:e};c=g;f&&(b=h.getBasemapGroup(f,this.basemapGroups),null!=b&&(c=b));a=a.geometryType;"multipoint"===a?a="point":"mesh"===a&&(a="polygon");return{schemesInfo:k.clone((this.schemes[a]||this.schemes["default"])[c]),basemapId:f,basemapTheme:g}}}return l});

@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports"],function(a){a.defaultImageGeometryField="ImageGeometry";a.defaultOIObjectIDField="OIObjectId";a.featureCircleRadius=3.5;a.getDelegatedEvents=()=>["after-data-capture-complete","deselect-data-capture-features","select-data-capture-features"];a.imageGalleryThumbnailSize=100;a.invalidCameraHeading=-999;a.navigationToolDimensionLength=120;a.sectorsInOrder="FAR_WEST FAR_NORTH FAR_EAST FAR_SOUTH WEST NORTH EAST SOUTH NEAR_WEST NEAR_NORTH NEAR_EAST NEAR_SOUTH".split(" ");a.sectorsRadii=
+[21,36,51,60];a.segmentArcs={EAST:[23.937554159486076,23.937554159486076,96.06244584051393,23.937554159486076,60,23.937554159486076],NORTH:[23.937554159486076,96.06244584051393,23.937554159486076,23.937554159486076,23.937554159486076,60],SOUTH:[96.06244584051393,23.937554159486076,96.06244584051393,96.06244584051393,96.06244584051393,60],WEST:[96.06244584051393,96.06244584051393,23.937554159486076,96.06244584051393,60,96.06244584051393]};Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

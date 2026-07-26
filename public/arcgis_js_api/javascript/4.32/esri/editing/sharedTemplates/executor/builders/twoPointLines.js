@@ -1,0 +1,4 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","./support/builderUtils","./support/shapeUtils","../support/executorUtils"],function(b,f,g,c){b.execute=function({templatePart:h,shape:a,edits:d,relationships:k,mode:e}){if(c.isPolyline(a)){a=g.convertToTwoPoint(a);for(const l of a){if("digitizing"===e&&d.length>c.maxDigitizingDisplayEdits)break;f.makeFeatureFromGroupPart({templatePart:h,shape:l,edits:d,relationships:k,mode:e})}}};b.isAsync=!1;Object.defineProperty(b,Symbol.toStringTag,{value:"Module"})});

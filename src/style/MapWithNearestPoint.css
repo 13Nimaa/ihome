@@ -1,0 +1,547 @@
+.tahlil {
+    position: relative;
+    width: 100%;
+    height: 650PX;
+    margin: 0 auto;
+    margin-top: 150px;
+    justify-content: end;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid #ffffff18;
+}
+
+.tahlil .distance-info {
+    position: absolute;
+    width: 30%;
+    height: 100%;
+    top: 0;
+    right: 0;
+    background-color: #00000098;
+    background-color: var(--glasscolor);
+    color: var(--onecolor);
+    z-index: 1;
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    font-family: 'modam';
+    color: var(--sevenhover);
+    display: flex;
+    align-items: start;
+    justify-content: center;
+}
+
+
+.tahlil .map_controler {
+    width: 70%;
+    height: 100%;
+    border-radius: 0;
+    z-index: 0;
+}
+
+.tahlil .distance-info .info-card {
+    padding: 0 20px;
+    width: 100%;
+    margin-top: 90px;
+}
+
+.tahlil .distance-info .info-card .info-card-header {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 20px;
+    padding-right: 10px;
+    background-color: var(--boxshadow);
+    border-radius: 10px;
+}
+
+.tahlil .distance-info .info-card .info-card-header h4 {
+    position: absolute;
+    width: 30%;
+    font-size: 20px;
+    right: 20px;
+}
+
+.tahlil .distance-info .info-card .info-card-header .inline-dropdown {
+    position: relative;
+    width: 100%;
+    font-size: 20px;
+    transition: all .5s;
+}
+
+.dropdown-toggle {
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+
+.selected-tab {
+    text-align: center;
+    cursor: pointer;
+}
+
+.inline-dropdown i {
+    color: var(--sevencolor);
+}
+
+.tahlil .distance-info .info-card .info-card-header .inline-dropdown .dropdown-menu {
+    position: absolute;
+    max-height: 450px;
+    left: 5px;
+    top: 55px;
+    background-color: var(--sevencolor);
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    overflow-y: scroll;
+    gap: 2px;
+}
+
+.dropdown-item {
+    height: 50px;
+    position: relative;
+    transition: all .5s;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    border: 1px solid var(--threecolor);
+    border-radius: 10px;
+}
+
+.dropdown-item i {
+    color: var(--onecolor);
+    transform: translateY(2px);
+    margin-right: 10px;
+}
+
+.dropdown-item.active,
+.dropdown-item:hover {
+    background-color: var(--threecolor);
+    color: var(--sevencolor);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.dropdown-item.back-button {
+    color: red;
+    border-color: red;
+    margin-bottom: 15px;
+}
+
+.back-button:hover {
+    background-color: transparent;
+}
+
+
+.dropdown-item.back-button i {
+    color: red;
+    font-size: 30px;
+    transform: translateY(0px);
+}
+
+.dropdown-item.active i,
+.dropdown-item:hover i {
+    color: var(--sevencolor);
+}
+
+.back-button:hover i {
+    color: red;
+}
+
+
+.distance-details {
+    width: 100%;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-top: 2px solid var(--sevencolor);
+    padding-top: 20px;
+}
+
+.distance-item {
+    display: flex;
+    justify-content: space-between;
+}
+
+.tahlil .beforloading-map {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.tahlil .beforloading-map h2 {
+    position: relative;
+    opacity: 60%;
+    font-size: 80px;
+    animation: h2After 5s 1;
+    color: transparent;
+}
+
+@keyframes h2After {
+    0% {
+        color: var(--sevencolor);
+    }
+
+    100% {
+        color: transparent;
+    }
+}
+
+.tahlil .beforloading-map h2::after {
+    position: absolute;
+    content: '...loading map';
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    color: var(--threecolor);
+    animation: textAfter 5s 1;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+}
+
+@keyframes textAfter {
+    0% {
+        clip-path: polygon(0 0, 0 0, 0 96%, 0% 100%);
+    }
+
+    100% {
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+    }
+}
+
+.tahlil .beforloading-map::before {
+    position: absolute;
+    content: '';
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    background: linear-gradient(90deg, transparent, #585858, transparent);
+    animation: befor_map 3s infinite;
+}
+
+@keyframes befor_map {
+    0% {
+        left: -100%;
+    }
+
+    100% {
+        left: 100%;
+    }
+}
+
+
+/* ========== 📱 موبایل ========== */
+@media only screen and (max-width: 600px) {
+    .tahlil {
+        position: relative;
+        width: 95%;
+        height: 85%;
+        margin: 20px auto;
+        margin-top: 15%;
+        padding: 0;
+        justify-content: start;
+        border-radius: 20px;
+        overflow: hidden;
+        flex-direction: column;
+        border: 1px solid #ffffff18;
+    }
+
+    .tahlil .map_controler {
+        width: 100%;
+        height: 100%;
+        border-radius: 0;
+        z-index: 0;
+    }
+
+    .distance-info {
+        width: 100% !important;
+        height: fit-content !important;
+        padding: 0;
+        position: relative !important;
+    }
+
+    .tahlil .distance-info .info-card {
+        padding: 0 20px;
+        width: 100%;
+        margin: 15px 0;
+    }
+
+    .tahlil .beforloading-map h2 {
+        position: relative;
+        opacity: 60%;
+        font-size: 50px;
+        animation: h2After 5s 1;
+        color: transparent;
+    }
+}
+
+/* ========== 📱/💻 تبلت‌ها (عمودی) — آیپد 11 یا مشابه ========== */
+@media screen and (min-width: 600px) and (max-width: 850px) and (orientation: portrait) {
+    .tahlil {
+        position: relative;
+        width: 100%;
+        height: 550px;
+        margin: 0 auto;
+        margin-top: 150px;
+        justify-content: end;
+        border-radius: 20px;
+        overflow: hidden;
+        flex-direction: column;
+        border: 1px solid #ffffff18;
+    }
+
+    .tahlil .map_controler {
+        width: 55%;
+        height: 100%;
+        margin-left: -45%;
+    }
+
+    .tahlil .distance-info {
+        position: absolute;
+        width: 45%;
+        height: 100%;
+        top: 0;
+        right: 0;
+        background-color: #00000098;
+        background-color: var(--glasscolor);
+        color: var(--onecolor);
+        z-index: 1;
+        backdrop-filter: blur(6px);
+        -webkit-backdrop-filter: blur(6px);
+        font-family: 'modam';
+        color: var(--sevenhover);
+        display: flex;
+        align-items: start;
+        justify-content: center;
+    }
+
+    .tahlil .distance-info .info-card {
+        margin-top: 20px;
+    }
+
+    .tahlil .beforloading-map h2 {
+        position: relative;
+        opacity: 60%;
+        font-size: 50px;
+        animation: h2After 5s 1;
+        color: transparent;
+    }
+}
+
+
+/* ========== 💻 تبلت‌ها (افقی) — آیپد 11 یا مشابه ========== */
+@media screen and (min-width: 1024px) and (max-width: 1210px) and (orientation: landscape) {
+
+    .tahlil {
+        position: relative;
+        width: 100%;
+        height: 75%;
+        margin: 0 auto;
+        margin-top: 150px;
+        justify-content: end;
+        border-radius: 20px;
+        padding: 0;
+        overflow: hidden;
+        flex-direction: column;
+        border: 1px solid #ffffff18;
+    }
+
+
+
+    .tahlil .map_controler {
+        width: 70%;
+        height: 100%;
+        margin-left: -30%;
+    }
+
+    .tahlil .distance-info {
+        position: absolute;
+        width: 30%;
+        height: 100%;
+        top: 0;
+        right: 0;
+        background-color: #00000098;
+        background-color: var(--glasscolor);
+        color: var(--onecolor);
+        z-index: 1;
+        backdrop-filter: blur(6px);
+        -webkit-backdrop-filter: blur(6px);
+        font-family: 'modam';
+        color: var(--sevenhover);
+        display: flex;
+        align-items: start;
+        justify-content: center;
+    }
+
+    .tahlil .distance-info .info-card {
+        margin-top: 20px;
+    }
+
+}
+
+/* ========== 💻 لپتاپ ========== */
+@media screen and (min-width: 1280px) and (max-width: 1440px) {
+
+
+    .tahlil {
+        position: relative;
+        width: 90%;
+        height: 75%;
+        margin: 0 auto;
+        margin-top: 150px;
+        justify-content: end;
+        border-radius: 20px;
+        padding: 0;
+        overflow: hidden;
+        flex-direction: column;
+        border: 1px solid #ffffff18;
+    }
+
+
+
+    .tahlil .map_controler {
+        width: 70%;
+        height: 100%;
+        margin-left: -30%;
+    }
+
+    .tahlil .distance-info {
+        position: absolute;
+        width: 30%;
+        height: 100%;
+        top: 0;
+        right: 0;
+        background-color: #00000098;
+        background-color: var(--glasscolor);
+        color: var(--onecolor);
+        z-index: 1;
+        backdrop-filter: blur(6px);
+        -webkit-backdrop-filter: blur(6px);
+        font-family: 'modam';
+        color: var(--sevenhover);
+        display: flex;
+        align-items: start;
+        justify-content: center;
+    }
+
+    .tahlil .distance-info .info-card {
+        margin-top: 20px;
+    }
+}
+
+/* ========== Map Loading Styles ========== */
+.map-loading-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, var(--onecolor) 0%, var(--twocolor) 100%);
+    border-radius: 20px;
+}
+
+.map-loading-spinner {
+    text-align: center;
+    padding: 40px;
+    background: var(--glasscolor);
+    color: var(--sevencolor);
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    min-width: 350px;
+}
+
+.map-spinner {
+    width: 80px;
+    height: 80px;
+    border: 5px solid #f3f3f3;
+    border-top: 5px solid #667eea;
+    border-radius: 50%;
+    animation: mapSpin 1.2s linear infinite;
+    margin: 0 auto 25px;
+}
+
+@keyframes mapSpin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.map-loading-spinner h3 {
+    color: var(--sevencolor);
+    margin: 0 0 15px 0;
+    font-size: 22px;
+    font-weight: 600;
+    font-family: 'modam', sans-serif;
+}
+
+.map-loading-spinner p {
+    color: #666;
+    margin: 0 0 25px 0;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.loading-progress {
+    margin-top: 20px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background-color: #f0f0f0;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #667eea, #764ba2);
+    border-radius: 4px;
+    transition: width 0.3s ease;
+}
+
+.progress-text {
+    color: #666;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* ========== Responsive Loading Styles ========== */
+@media screen and (max-width: 768px) {
+    .map-loading-spinner {
+        padding: 30px;
+        min-width: 280px;
+    }
+
+    .map-spinner {
+        width: 60px;
+        height: 60px;
+        border-width: 4px;
+    }
+
+    .map-loading-spinner h3 {
+        font-size: 18px;
+    }
+
+    .progress-text {
+        font-size: 12px;
+    }
+}

@@ -1,0 +1,5 @@
+/*
+All material copyright ESRI, All Rights Reserved, unless otherwise specified.
+See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+*/
+import r from"../request.js";import{p as o,a as s,e as t}from"./utils11.js";import"../config.js";import"../core/lang.js";import"../kernel.js";import"../core/urlUtils.js";import"../core/Error.js";import"./Logger.js";import"../core/JSONSupport.js";import"./tslib.es6.js";import"../core/Accessor.js";import"../core/Handles.js";import"./maybe.js";import"../core/accessorSupport/decorators/subclass.js";import"./metadata.js";import"./utils.js";import"./handleUtils.js";import"./tracking.js";import"./ensureType.js";import"../core/accessorSupport/decorators/property.js";import"./ObservableBase.js";import"../core/scheduling.js";import"../core/promiseUtils.js";import"./persistableUrlUtils.js";async function e(e,i,p){const m=o(e),a=i.toJSON(),c=s(m.query,{query:t({...a,f:"json"}),...p,authMode:"immediate",method:"post"}),j=`${m.path}/create`,{data:n}=await r(j,c),{versionName:l,versionGuid:u,...d}=n.versionInfo;return{...d,versionIdentifier:{name:l,guid:u}}}export{e as createVersion};

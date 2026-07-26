@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../../../chunks/tslib.es6 ../../../core/accessorSupport/decorators/property ../../../core/has ../../../core/Logger ../../../core/RandomLCG ../../../core/accessorSupport/decorators/subclass ./InputBase".split(" "),function(a,c,d,l,m,n,h,k){a.EditableInput=class extends k.InputBase{constructor(){super(...arguments);this.editType="NA"}get editable(){return this._evaluatedEditableExpression??!0}get _evaluatedEditableExpression(){let b=!0,e=!0;for(const f of this.features){if(null==this.template.getExpressionExecutorsForLayer(f.layer)?.editableExpression){b=
+b&&!0;continue}e=!1;const g=this._lookupEvaluatedExpression(f,"editable");b="success"!==g?.status?!1:b&&!0===g.result}return e?null:b}};c.__decorate([d.property()],a.EditableInput.prototype,"editable",null);c.__decorate([d.property()],a.EditableInput.prototype,"editType",void 0);c.__decorate([d.property()],a.EditableInput.prototype,"_evaluatedEditableExpression",null);a.EditableInput=c.__decorate([h.subclass("esri.widgets.BatchAttributeForm.inputs.EditableInput")],a.EditableInput);Object.defineProperty(a,
+Symbol.toStringTag,{value:"Module"})});

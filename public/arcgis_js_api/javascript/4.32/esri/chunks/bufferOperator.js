@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../core/arrayUtils","../core/unitUtils","../geometry/operators/gx/operatorBuffer","../geometry/operators/support/apiConverter"],function(f,r,h,k,a){function n(b,c,e={}){({unit:e}=e);const d=a.getSpatialReference(b);e&&(c=h.convertToSpatialReferenceUnit(c,e,d));return a.toPolygon(k.execute(a.fromGeometry(b),a.fromSpatialReference(d),c),d)}function p(b,c,e={}){let {maxDeviation:d=NaN,maxVerticesInFullCircle:t=96,union:u=!1,unit:l}=e;const g=a.getSpatialReference(b);l&&(c=c.map(m=>
+h.convertToSpatialReferenceUnit(m,l,g)),d&&=h.convertToSpatialReferenceUnit(d,l,g));b=b.map(a.fromGeometry);return k.executeManyEx(b,a.fromSpatialReference(g),c,d,t,u).map(m=>a.toPolygon(m,g)).filter(r.isSome)}const q=k.supportsCurves(),v=Object.freeze(Object.defineProperty({__proto__:null,execute:n,executeMany:p,supportsCurves:q},Symbol.toStringTag,{value:"Module"}));f.bufferOperator=v;f.execute=n;f.executeMany=p;f.supportsCurves=q});

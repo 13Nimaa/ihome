@@ -1,0 +1,4 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","./Settings","../../support/jsxFactory"],function(a,b,c){const d={base:"esri-editor__panel-toolbar"};a.PanelToolbar=function({editorViewModel:e,messagesCommon:f,visibleElements:g}){return c.tsx("div",{class:d.base,key:"panel-toolbar"},c.tsx(b.Settings,{editorViewModel:e,messagesCommon:f,visibleElements:g}))};a.css=d;a.loadPanelToolbarComponents=()=>b.loadSettingsComponents();Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

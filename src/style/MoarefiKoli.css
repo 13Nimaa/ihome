@@ -1,0 +1,269 @@
+.MoarefiKoli {
+    position: relative;
+    width: 100%;
+    max-height: fit-content;
+    margin: 0px auto;
+    padding-top: 150px;
+    border-radius: 20px;
+    gap: 20px;
+    flex-wrap: wrap;
+    transition: all .5s;
+}
+
+a {
+    text-decoration: none;
+}
+
+.MoarefiKoli .title {
+    position: relative;
+    width: 100%;
+    text-align: right;
+    font-family: 'modam';
+    padding-right: 40px;
+    margin-right: 5%;
+}
+
+.MoarefiKoli .title::after {
+    position: absolute;
+    content: '';
+    width: 30px;
+    height: 30px;
+    top: calc(50% - 15px);
+    right: 0;
+    border-radius: 50%;
+    background-color: var(--threecolor);
+}
+
+.MoarefiKoli .box {
+    position: relative;
+    width: 45%;
+    height: 165px;
+    border-radius: 20px;
+    background-color: var(--twocolor);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    font-family: 'modam';
+}
+
+.MoarefiKoli .box:nth-child(7) {
+    width: 45%;
+}
+
+
+.MoarefiKoli .show_more {
+    display: none;
+}
+
+
+
+
+.MoarefiKoli .box h2 {
+    font-size: 30px;
+    color: var(--fivecolor);
+    font-weight: 900;
+}
+
+.MoarefiKoli .box p {
+    margin-top: 10px;
+    font-size: 25px;
+    font-weight: 100;
+}
+
+
+.MoarefiKoli .skeleton-box {
+    position: relative;
+    overflow: hidden;
+}
+
+.MoarefiKoli .skeleton-box::after {
+    position: absolute;
+    content: '';
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    background: linear-gradient(90deg, transparent, #585858, transparent);
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        left: -100%;
+    }
+
+    100% {
+        left: 100%;
+    }
+}
+
+/* ========== 📱 موبایل ========== */
+@media only screen and (max-width: 600px) {
+    .MoarefiKoli {
+        width: 100%;
+        margin: 0 auto;
+        gap: 20px;
+        padding: 10px 0;
+        height: calc(150px * 5);
+        margin-top: 50;
+        overflow-y: scroll;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .MoarefiKoli .title{
+        font-size: 18px;
+    }
+
+    .MoarefiKoli::-webkit-scrollbar {
+        display: none;
+    }
+
+    .MoarefiKoli .box {
+        position: relative;
+        width: 45%;
+        height: 150px;
+        border-radius: 20px;
+        background-color: var(--twocolor);
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        justify-content: center;
+        font-family: 'modam';
+    }
+
+    .MoarefiKoli .box h2 {
+        font-size: 20px;
+    }
+
+    .MoarefiKoli .box p {
+        font-size: 20px;
+    }
+
+    .MoarefiKoli .box:nth-child(7),
+    .MoarefiKoli .box:nth-child(2) {
+        width: calc(90% + 20px);
+    }
+
+
+
+    .MoarefiKoli .show_more {
+        position: absolute;
+        bottom: 0;
+        left: 5%;
+        top: calc(150px * 4 + 50px);
+        width: 90%;
+        height: 100px;
+        border-radius: 0px 0px 10px 10px;
+        background: linear-gradient(180deg, transparent 0%, var(--sevenhover) 100%);
+        backdrop-filter: blur(2px);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: end;
+        padding-bottom: 5px;
+        cursor: pointer;
+        transition: all .3s;
+    }
+
+    @keyframes shwo_more {
+
+        0%,
+        100% {
+            padding-bottom: 0;
+        }
+
+        50% {
+            padding-bottom: 15px;
+        }
+    }
+
+    .MoarefiKoli .show_more i {
+        font-size: 30px;
+        color: var(--sevencolor);
+        animation: shwo_more 2s infinite;
+    }
+
+    .MoarefiKoli .show_more:hover {
+        padding-bottom: 10px;
+    }
+}
+
+/* ========== 📱/💻 تبلت عمودی ========== */
+@media screen and (min-width: 600px) and (max-width: 850px) and (orientation: portrait) {
+    .MoarefiKoli {
+        width: 100%;
+        margin: 0 auto;
+        gap: 20px;
+        padding: 10px 0;
+        max-width: 100%;
+        margin-top: 150px;
+        overflow-y: scroll;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: start;
+    }
+
+    .MoarefiKoli .title{
+        font-size: 20px;
+    }
+
+    .MoarefiKoli .box {
+        width: 48%;
+    }
+
+    .MoarefiKoli .box:nth-child(7) {
+        width: 48%;
+    }
+}
+
+/* ========== 💻 تبلت افقی ========== */
+@media screen and (min-width: 1024px) and (max-width: 1210px) and (orientation: landscape) {
+    .MoarefiKoli {
+        width: 90%;
+        margin: 0 auto;
+        margin-top: 150px;
+        padding: 0;
+    }
+
+    .MoarefiKoli .title {
+        font-size: 20px;
+    }
+
+    .MoarefiKoli .box {
+        width: 48%;
+        height: 145px;
+    }
+
+    .MoarefiKoli .box:nth-child(7) {
+        width: 48%;
+    }
+}
+
+/* ========== 💻 لپ‌تاپ ========== */
+@media screen and (min-width: 1280px) and (max-width: 1440px) {
+    .MoarefiKoli {
+        width: 90%;
+        margin: 0 auto;
+        margin-top: 150px;
+        padding: 0;
+    }
+
+    .MoarefiKoli .title {
+        font-size: 20px;
+    }
+
+    .MoarefiKoli .box {
+        width: 48%;
+        height: 145px;
+    }
+
+    .MoarefiKoli .box:nth-child(7) {
+        width: calc(100% - 10px);
+    }
+}

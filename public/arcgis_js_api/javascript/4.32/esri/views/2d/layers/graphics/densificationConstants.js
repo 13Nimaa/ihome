@@ -1,0 +1,4 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../../../core/has"],function(a,b){a.getApproximateMaxDensificationSegments=function(){return b("curve-densification-max-segments")};a.getCoarseDensificationSegments=function(){return b("curve-densification-coarse-segments")};a.getMinDensificationSegments=function(){return b("curve-densification-min-segments")};a.getPixelsPerSegment=function(){return b("curve-densification-pixels-per-segment")};Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

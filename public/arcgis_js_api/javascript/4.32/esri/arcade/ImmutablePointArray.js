@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["./ImmutableArray","../geometry/Point"],function(e,f){class d extends e{constructor(a,b,c,g,h,k){super(a);this._lazyPt=[];this._hasM=this._hasZ=!1;this._spRef=b;this._hasZ=c;this._hasM=g;this._cacheId=h;this._partId=k}get(a){if(void 0===this._lazyPt[a]){const b=this._elements[a];if(void 0===b)return;const c=new f(b[0],b[1],this._spRef);this._hasZ&&(c.z=b[2]);this._hasM&&(c.m=this._hasZ?b[3]:b[2]);c.cache._arcadeCacheId=this._cacheId.toString()+"-"+this._partId.toString()+"-"+a.toString();
+this._lazyPt[a]=c}return this._lazyPt[a]}equalityTest(a){return a===this?!0:null===a||!1===a instanceof d?!1:a.getUniqueHash()===this.getUniqueHash()}getUniqueHash(){return this._cacheId.toString()+"-"+this._partId.toString()}}return d});

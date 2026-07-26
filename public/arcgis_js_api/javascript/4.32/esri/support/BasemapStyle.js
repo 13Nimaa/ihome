@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../chunks/tslib.es6 ../intl ../core/Accessor ../core/accessorSupport/decorators/property ../core/has ../core/Logger ../core/RandomLCG ../core/accessorSupport/decorators/subclass ../intl/locale ../intl/messages".split(" "),function(c,a,e,d,k,l,m,f,g,h){a=class extends e{constructor(b){super(b);this.places=this.language=this.id=this.apiKey=null;this.serviceUrl="https://basemapstyles-api.arcgis.com/arcgis/rest/services/styles/v2";this.worldview=null}get languageParameter(){var b=this.language;
+b="local"===b||"global"===b?b:h.normalizeMessageBundleLocale(b??g.getLocale())??"global";return"no"===b?"nb":b}};c.__decorate([d.property()],a.prototype,"apiKey",void 0);c.__decorate([d.property()],a.prototype,"id",void 0);c.__decorate([d.property()],a.prototype,"language",void 0);c.__decorate([d.property()],a.prototype,"places",void 0);c.__decorate([d.property()],a.prototype,"serviceUrl",void 0);c.__decorate([d.property()],a.prototype,"worldview",void 0);return a=c.__decorate([f.subclass("esri.support.BasemapStyle")],
+a)});

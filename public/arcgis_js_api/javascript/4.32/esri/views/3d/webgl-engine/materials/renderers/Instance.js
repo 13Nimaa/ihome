@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","./BufferRange"],function(e,h){class k extends h.BufferRange{constructor(d,a,b,c){super(a,b);this.geometry=d;this._highlightName=null;this.updateHighlightOptions(c)}updateHighlightOptions(d){const {geometry:a}=this;if(a.hasHighlights){var b=-1,c=null;a.foreachHighlightOptions(f=>{const g=d.get(f)??-1;g>b&&(b=g,c=f)});this._highlightName=c}else this._highlightName=null}get highlightName(){return this._highlightName}get isVisible(){return this.geometry.visible}get hasHighlights(){return this.isVisible&&
+this.geometry.hasHighlights}get hasOccludees(){return null!=this.geometry.occludees}}e.Instance=k;Object.defineProperty(e,Symbol.toStringTag,{value:"Module"})});

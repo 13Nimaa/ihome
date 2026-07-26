@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","./Geometry","./Distance2DCalculator-Coa0qAFt","../core/unitUtils","../geometry/operators/support/apiConverter"],function(d,g,m,n,e){function h(a,b,c={}){({unit:c}=c);(b=k.execute(e.fromGeometry(a),e.fromGeometry(b),null))&&c&&(a=e.getSpatialReference(a),b=n.convertFromSpatialReferenceUnit(b,a,c));return b}class p{getOperatorType(){return 10100}supportsCurves(){return!0}accelerateGeometry(a,b,c){return!1}canAccelerateGeometry(a){return!1}execute(a,b,c){return this.executeEx(a,b,
+c,null,null,Number.NaN)}executeEx(a,b,c,q,r,f){if(a.isEmpty()||b.isEmpty())return Number.NaN;g.throwIfMesh(a);g.throwIfMesh(b);Number.isNaN(f)&&(f=Number.POSITIVE_INFINITY);a=(new m.DistanceCalculator(f,c)).calculate(a,b,q,r);return Number.isFinite(a)?a:Number.NaN}}const k=new p,l=k.supportsCurves(),t=Object.freeze(Object.defineProperty({__proto__:null,execute:h,supportsCurves:l},Symbol.toStringTag,{value:"Module"}));d.distanceOperator=t;d.execute=h;d.supportsCurves=l});

@@ -1,0 +1,499 @@
+.Comments {
+  position: relative;
+  width: 100%;
+  margin: 0 auto;
+  margin-top: 150px;
+  font-family: 'modam';
+}
+
+.Comments form {
+  position: relative;
+  width: 80%;
+  margin: 0 auto;
+  padding: 40px 0;
+  display: flex;
+  flex-direction: column;
+  border-radius: 20px;
+  background-color: var(--onecolor);
+  border: 1px solid var(--sevencolor);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(10px);
+  /* overflow: hidden; */
+  z-index: 2;
+}
+
+.Comments form .blur {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  background-color: #ffffff10;
+  backdrop-filter: blur(60px);
+  z-index: -1;
+}
+
+.Comments form::after,
+.Comments form::before {
+  content: '';
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--fivecolor);
+  box-shadow: 0 0 100px 40px var(--fivecolor);
+}
+
+.Comments form::after {
+  animation: dotForm 12s infinite linear;
+  z-index: -10;
+}
+
+.Comments form::before {
+  animation: dotFormBefore 12s infinite linear;
+  z-index: -1;
+}
+
+.Comments .mass {
+  position: absolute;
+  width: 40%;
+  min-height: 80px;
+  padding: 20px;
+  left: 30%;
+  top: -5px;
+  text-align: center;
+  color: var(--sevencolor);
+  margin-top: 20px;
+  background-color: #20202052;
+  backdrop-filter: blur(10px);
+  border-radius: 0px 0px 20px 20px;
+  z-index: 99;
+  opacity: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  transition: all .3s;
+}
+
+.Comments .mass.active.er {
+  box-shadow: 0px 6px 25px -9px #ff000057;
+}
+
+.Comments .mass.suc {
+  box-shadow: 0px 6px 25px -9px #33ff0057;
+}
+
+.Comments .mass.active {
+  top: -19px;
+  opacity: 1;
+}
+
+@keyframes dotForm {
+
+  0%,
+  100% {
+    top: 0;
+    left: 0;
+  }
+
+  25% {
+    top: 0;
+    left: calc(100% - 40px);
+  }
+
+  50% {
+    top: calc(100% - 40px);
+    left: calc(100% - 40px);
+  }
+
+  75% {
+    top: calc(100% - 40px);
+    left: 0;
+  }
+}
+
+@keyframes dotFormBefore {
+
+  0%,
+  100% {
+    top: calc(100% - 40px);
+    left: calc(100% - 40px);
+  }
+
+  25% {
+    top: calc(100% - 40px);
+    left: 0;
+  }
+
+  50% {
+    top: 0;
+    left: 0;
+  }
+
+  75% {
+    top: 0;
+    left: calc(100% - 40px);
+  }
+}
+
+.Comments form .inputs {
+  width: 80%;
+  margin: 60px auto 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.Comments form .inputs .inputGroups {
+  width: 100%;
+  display: flex;
+  gap: 20px;
+}
+
+.Comments form .inputs .selected {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+}
+
+.Comments form .inputs .selected label {
+  text-align: right;
+  margin-right: 15px;
+  color: var(--sevencolor);
+}
+
+.Comments form .inputs .selected .select {
+  position: relative;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.Comments form .inputs .selected .select h4 {
+  width: 100%;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  padding: 15px;
+  border-radius: 999px;
+  border: 1px solid;
+  cursor: pointer;
+  /* transition: all .5s; */
+}
+
+.Comments form .inputs .selected .select h4 i {
+  font-size: 20px;
+  margin-right: 10px;
+  transition: all .5s;
+}
+
+.Comments form .inputs .selected .select h4.active i {
+  transform: rotate(180deg);
+}
+
+.Comments form .inputs .selected .select h4.active {
+  color: black;
+  background-color: white;
+  border-radius: 20px 20px 0px 0px;
+  border-color: white;
+}
+
+.Comments form .inputs .selected .select .btns {
+  position: absolute;
+  width: calc(100% - 0px);
+  padding: 20px;
+  top: 40px;
+  right: 1px;
+  border-radius: 0px 0px 20px 20px;
+  gap: 5px;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--glasscolor);
+  background-color: white;
+  pointer-events: none;
+  transition: all .3s;
+  z-index: -1;
+  opacity: 0;
+  border-color: white;
+}
+
+.Comments form .inputs .selected .select .btns.active {
+  top: 50px;
+  opacity: 1;
+  pointer-events: all;
+  z-index: 1;
+}
+
+.Comments form .inputs .selected .select .btns button {
+  width: 100%;
+  height: 50px;
+  border-radius: 15px;
+  font-family: 'modam';
+  border: none;
+  color: var(--sevencolor);
+  color: white;
+  font-size: 18px;
+  background-color: var(--fivecolor);
+  cursor: pointer;
+  transition: all 0.5s;
+}
+
+.Comments form .inputs .selected .select .btns button:hover {
+  background-color: var(--threecolor);
+}
+
+.Comments form .inputs .selected .select .btns button.active {
+  background-color: var(--fivecolor);
+}
+
+
+.Comments form .inputs .inputGroups label {
+  position: absolute;
+  top: -30px;
+  color: var(--sevencolor);
+  right: calc(50% + 25px);
+}
+
+.Comments form .inputs label:nth-child(1) {
+  right: 15px;
+}
+
+.Comments form .inputs input {
+  width: 50%;
+  height: 50px;
+  border-radius: 999px;
+  padding: 0 10px;
+  text-align: center;
+  font-family: 'modam';
+  border: 1px solid var(--sevencolor);
+  background-color: transparent;
+  color: var(--sevencolor);
+  outline: none;
+}
+
+.Comments form .inputs input::placeholder {
+  color: var(--sevencolor);
+  opacity: 0.6;
+}
+
+.text-label {
+  width: 80%;
+  text-align: right;
+  margin-right: 30px;
+  font-size: 18px;
+  margin-top: 10px;
+  color: var(--sevencolor);
+}
+
+.Comments form textarea {
+  width: 80%;
+  min-height: 150px;
+  max-height: 500px;
+  margin: 20px auto 0;
+  margin-top: 10px;
+  padding: 20px 30px;
+  font-family: 'modam';
+  border: 1px solid var(--sevencolor);
+  background-color: transparent;
+  color: var(--sevencolor);
+  border-radius: 20px;
+  outline: none;
+  resize: vertical;
+}
+
+.Comments form button[type='submit'] {
+  width: 80%;
+  height: 50px;
+  margin: 20px auto 0;
+  border-radius: 999px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  font-family: 'modam';
+  background-color: var(--fivecolor);
+  color: var(--sevencolor);
+  transition: all 0.5s;
+}
+
+.Comments form input[type='submit']:hover {
+  background-color: var(--threecolor);
+}
+
+/* 📱 موبایل */
+@media only screen and (max-width: 600px) {
+  .Comments {
+    width: 95%;
+    height: 80%;
+    margin: 0 auto;
+    margin-top: 50px;
+    display: flex;
+    align-items: end;
+    font-family: 'modam';
+  }
+
+  .Comments form {
+    width: 100%;
+    height: 95%;
+    padding: 30px 20px;
+  }
+
+  .Comments form .inputs {
+    width: 100% !important;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .Comments form .inputs label {
+    position: relative;
+    top: 0;
+    right: 0;
+  }
+
+  .Comments form .inputs input {
+    width: 100%;
+    height: 45px;
+    font-size: 13px !important;
+  }
+
+  .Comments form textarea {
+    width: 100%;
+    min-height: 200px;
+    max-height: 300px;
+  }
+
+  .Comments form button[type='submit'] {
+    width: 100%;
+  }
+
+  .Comments form::before,
+  .Comments form::after {
+    width: 20px;
+    height: 20px;
+    box-shadow: 0 0 100px 40px var(--fivecolor);
+  }
+
+  @keyframes dotFormBefore {
+
+    0%,
+    100% {
+      top: calc(100% - 20px);
+      left: calc(100% - 20px);
+    }
+
+    25% {
+      top: calc(100% - 20px);
+      left: 0;
+    }
+
+    50% {
+      top: 0;
+      left: 0;
+    }
+
+    75% {
+      top: 0;
+      left: calc(100% - 20px);
+    }
+  }
+
+  @keyframes dotForm {
+
+    0%,
+    100% {
+      top: 0;
+      left: 0;
+    }
+
+    25% {
+      top: 0;
+      left: calc(100% - 20px);
+    }
+
+    50% {
+      top: calc(100% - 20px);
+      left: calc(100% - 20px);
+    }
+
+    75% {
+      top: calc(100% - 20px);
+      left: 0;
+    }
+  }
+}
+
+/* ========== 📱/💻 تبلت‌ها (عمودی) — آیپد 11 یا مشابه ========== */
+@media screen and (min-width: 600px) and (max-width: 850px) and (orientation: portrait) {
+  .Comments {
+    width: 90%;
+    height: calc(100% - 150px);
+    margin: 0 auto;
+    margin-top: 150px;
+    display: flex;
+    align-items: start;
+    font-family: 'modam';
+  }
+
+  .Comments form {
+    width: 100%;
+    height: 80%;
+    padding: 30px 20px;
+  }
+
+  .Comments form::after, .Comments form::before{
+    display: none;
+  }
+}
+
+/* 📱 تبلت افقی */
+@media screen and (min-width: 1194px) and (max-width: 1194px) and (orientation: landscape) {
+  .Comments {
+    width: 70%;
+    height: calc(100% - 150px);
+    margin: 0 auto;
+    margin-top: 150px;
+    display: flex;
+    align-items: start;
+    font-family: 'modam';
+  }
+
+  .Comments form {
+    width: 100%;
+    height: 98%;
+    padding: 30px 20px;
+  }
+}
+
+/* 💻 لپ‌تاپ */
+@media screen and (min-width: 1024px) and (max-width: 1440px) {
+  .Comments {
+    width: 100%;
+  }
+
+  .Comments form {
+    width: 75%;
+    padding: 30px 40px;
+  }
+
+  .Comments form .inputs {
+    width: 90%;
+    gap: 25px;
+  }
+
+  .Comments form .inputs input {
+    width: 50%;
+  }
+
+  .Comments form textarea {
+    width: 90%;
+  }
+
+  .Comments form button[type='submit'] {
+    width: 90%;
+    font-size: 1.1rem;
+  }
+}

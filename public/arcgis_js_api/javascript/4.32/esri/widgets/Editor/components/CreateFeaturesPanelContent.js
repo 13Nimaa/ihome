@@ -1,0 +1,4 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","./PanelContent","../../support/widgetUtils","../../support/jsxFactory"],function(b,c,f,a){b.CreateFeaturesPanelContent=function({helpMessage:d,renderSketchToolbar:e}){return a.tsx(a.tsxFragment,null,e(),a.tsx(c.PanelContent,{key:"creating-features-panel-content"},a.tsx(c.PanelContentMessage,{key:"content-message"},d)))};b.loadCreateFeaturesPanelContentComponents=()=>c.loadPanelContentComponents();Object.defineProperty(b,Symbol.toStringTag,{value:"Module"})});

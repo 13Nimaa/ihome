@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["require","exports"],function(g,c){async function h(){null==d&&(d=(new Promise((a,b)=>g(["./sql/WhereClauseCache"],a,b))).then(a=>new a.WhereClauseCache(500,500)));return d}function k(a){return a.map(b=>"string"===typeof b?`'${b.replaceAll("'","''")}'`:b).join(",")}let d;c.parseWhereClause=async function(a,b){const e=await h(),f=e.get(a,b);if(null==f)throw e.getError(a,b);return f};c.sqlAnd=function(a,b){a||=null;b||=null;return"1\x3d1"===a?b??a:"1\x3d1"===b?a??b:a&&b?`(${a}) AND (${b})`:
+a??b};c.sqlIn=function(a,b){return 0===b.length?null:`${a} IN (${k(b)})`};c.sqlOr=function(a,b){a||=null;b||=null;return"1\x3d1"===a||"1\x3d1"===b||a===b?"1\x3d1"===a?a:b:a&&b?`(${a}) OR (${b})`:a??b};Object.defineProperty(c,Symbol.toStringTag,{value:"Module"})});

@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../../chunks/tslib.es6 ../../core/JSONSupport ../../core/accessorSupport/decorators/property ../../core/accessorSupport/ensureType ../../core/has ../../core/RandomLCG ../../core/accessorSupport/decorators/subclass ../../geometry/Polyline ../../geometry/support/jsonUtils".split(" "),function(c,a,d,f,m,n,g,h,k){a=class extends a{constructor(b){super(b);this.polylines=this.lengthUnit=this.geodesic=this.calculationType=null}};c.__decorate([d.property({type:String,json:{write:!0}})],a.prototype,
+"calculationType",void 0);c.__decorate([d.property({type:Boolean,json:{write:!0}})],a.prototype,"geodesic",void 0);c.__decorate([d.property({json:{write:!0}})],a.prototype,"lengthUnit",void 0);c.__decorate([d.property({type:[h],json:{read:{reader:b=>b?b.map(e=>k.fromJSON(e)):null},write:{writer:(b,e)=>{e.polylines=b.map(l=>l.toJSON())}}}})],a.prototype,"polylines",void 0);a=c.__decorate([g.subclass("esri.rest.support.LengthsParameters")],a);a.from=f.ensureType(a);return a});

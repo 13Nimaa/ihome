@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports"],function(b){b.TechniqueType=void 0;var a=b.TechniqueType||(b.TechniqueType={});a[a.AnimatedMarker=0]="AnimatedMarker";a[a.Blend=1]="Blend";a[a.ComplexFill=2]="ComplexFill";a[a.ComplexOutlineFill=3]="ComplexOutlineFill";a[a.DotDensity=4]="DotDensity";a[a.Fill=5]="Fill";a[a.GradientFill=6]="GradientFill";a[a.GradientStroke=7]="GradientStroke";a[a.Grid=8]="Grid";a[a.Heatmap=9]="Heatmap";a[a.Label=10]="Label";a[a.Line=11]="Line";a[a.Magnifier=12]="Magnifier";a[a.Marker=13]="Marker";
+a[a.OutlineFill=14]="OutlineFill";a[a.Overlay=15]="Overlay";a[a.PatternFill=16]="PatternFill";a[a.PatternOutlineFill=17]="PatternOutlineFill";a[a.PieChart=18]="PieChart";a[a.Test=19]="Test";a[a.Text=20]="Text";a[a.TexturedLine=21]="TexturedLine";a[a.Bitmap=22]="Bitmap";Object.defineProperty(b,Symbol.toStringTag,{value:"Module"})});

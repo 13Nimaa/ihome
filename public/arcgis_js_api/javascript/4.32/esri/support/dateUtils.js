@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../core/maybe","./guards","../chunks/datetime"],function(b,f,d,e){const g=["HH:mm:ss.SSS","HH:mm:ss","HH:mm","TT"];b.TimeStampOffsetPattern={HM:"HH:mm",HMS:"HH:mm:ss",HMS_MS:"HH:mm:ss.SSS"};b.dateOnlyToDateTime=function(a){if(!a||!d.isString(a))return null;a=e.DateTime.fromFormat(a,"yyyy-MM-dd");return a.isValid?a:null};b.defaultDatePattern="yyyy-MM-dd";b.defaultTimePattern="HH:mm:ss";b.timeOnlyToDateTime=function(a){return a&&d.isString(a)?f.mappedFind(g,c=>{c=e.DateTime.fromFormat(a,
+c);return c.isValid?c:null})??null:null};b.timestampOffsetToDateTime=function(a){if(!a||!d.isString(a))return null;a=e.DateTime.fromISO(a);return a.isValid?a:null};Object.defineProperty(b,Symbol.toStringTag,{value:"Module"})});

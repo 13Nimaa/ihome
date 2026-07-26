@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports"],function(d){class e{constructor(){this._backgroundFillResult=this._defaultResult=null}static async from(a,b){const c=new e;c.setDefault(await a.createMeshWriters(b.meshes));return c}size(){return 1}getDefault(){return this._defaultResult}setDefault(a){this._defaultResult=a}getBackgroundFill(){return this._backgroundFillResult}setBackgroundFill(a){this._backgroundFillResult=a}hasArcadeDependency(a){return this._defaultResult?.some(b=>b.hasArcadeDependency(a))??!1}match(a,b,c){return(a=
+this.doMatch(a,b)||this.getDefault())&&0<a.length&&(b=this.getBackgroundFill())?[...b,...a]:a}getSortKey(a,b){return 0}doMatch(a,b){return null}async fetchResources(a,b){}}d.FeatureMatcher=e;Object.defineProperty(d,Symbol.toStringTag,{value:"Module"})});

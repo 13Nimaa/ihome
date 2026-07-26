@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../../../chunks/tslib.es6 ../../../core/accessorSupport/decorators/property ../../../core/has ../../../core/Logger ../../../core/RandomLCG ../../../core/accessorSupport/decorators/subclass ./SceneLayerAdapter".split(" "),function(c,d,b,g,h,e,f){b=class extends f{constructor(a){super(a);this.adapterName="point-cloud-layer-adapter"}getField(a){return this.layer.fieldsIndex.get(a??"")}getFieldUsageInfo(a){a=this.getField(a);if(!a)return null;a=this._hasCachedStatistics(a.name);return{supportsLabelingInfo:a,
+supportsPopupTemplate:a,supportsRenderer:a,supportsLayerQuery:!1,supportsStatistics:a}}getFieldDomain(){return null}load(a){a=this.layer.load(a).then(()=>{this.geometryType="point";this.objectIdField=null;this.hasQueryEngine=this.supportsSQLExpression=!1});this.addResolvingPromise(a);return Promise.resolve(this)}};c.__decorate([d.property({readOnly:!0})],b.prototype,"adapterName",void 0);return b=c.__decorate([e.subclass("esri.smartMapping.support.adapters.PointCloudLayerAdapter")],b)});

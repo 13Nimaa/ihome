@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../core/arrayUtils","../geometry/operators/gx/operatorIntersection","../geometry/operators/support/apiConverter"],function(c,n,e,a){function g(b){const d=a.getSpatialReference(b);return e.accelerateGeometry(a.fromGeometry(b),a.fromSpatialReference(d))}function h(b,d){const f=a.getSpatialReference(b);return a.toGeometry(e.execute(a.fromGeometry(b),a.fromGeometry(d),a.fromSpatialReference(f)),f)}function k(b,d){const f=b.map(a.fromGeometry),l=a.getSpatialReference(b);return e.executeMany(f,
+a.fromGeometry(d),a.fromSpatialReference(l),7).map(p=>a.toGeometry(p,l)).filter(n.isSome)}const m=e.supportsCurves(),q=Object.freeze(Object.defineProperty({__proto__:null,accelerateGeometry:g,execute:h,executeMany:k,supportsCurves:m},Symbol.toStringTag,{value:"Module"}));c.accelerateGeometry=g;c.execute=h;c.executeMany=k;c.intersectionOperator=q;c.supportsCurves=m});

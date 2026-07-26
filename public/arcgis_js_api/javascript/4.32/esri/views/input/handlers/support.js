@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports"],function(e){function g(a,b){switch(b){case "primary":return"touch"===a.pointerType||0===a.button;case "secondary":return"touch"!==a.pointerType&&2===a.button;case "tertiary":return"touch"!==a.pointerType&&1===a.button}}e.eventMatchesMousePointerActions=function(a,b){const {button:c,pointerType:f}=a;return"touch"===f?!1:b.some(d=>"primary"===d&&0===c||"secondary"===d&&2===c||"tertiary"===d&&1===c)};e.eventMatchesPointerAction=g;e.eventMatchesPointerActions=function(a,b){return b.some(c=>
+g(a,c))};e.getPointerActions=function(a,{dragPrimary:b,dragSecondary:c,dragTertiary:f}){return[{key:"primary",value:b},{key:"secondary",value:c},{key:"tertiary",value:f}].filter(d=>d.value===a).map(d=>d.key)};Object.defineProperty(e,Symbol.toStringTag,{value:"Module"})});

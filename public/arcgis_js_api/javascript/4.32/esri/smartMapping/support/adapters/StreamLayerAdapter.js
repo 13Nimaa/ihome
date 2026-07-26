@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../../../chunks/tslib.es6 ../../../core/accessorSupport/decorators/property ../../../core/has ../../../core/Logger ../../../core/RandomLCG ../../../core/accessorSupport/decorators/subclass ../../../layers/support/fieldUtils ../utils ./InMemoryLayerAdapter ./support/utils ../../../statistics/utils".split(" "),function(e,g,c,t,u,h,k,l,m,f,n){c=class extends m{constructor(){super(...arguments);this.adapterName="stream-layer-adapter"}async _summaryStatsFromClientQuery(d,a){const {signal:p,view:q}=
+d;var b=f.getSummaryStatsQuery(this,d,a);b.outStatistics=b.outStatistics?.filter(r=>"totalcount_value"!==r.outStatisticFieldName);b=await this._fetchFeatureSetFromMemory(b,q,p);a=f.getSummaryStatisticsFromFeatureSet(b,l.isAnyDateField(a)||k.isTimeOnlyField(a));return n.processSummaryStatisticsResult(a,d.outStatisticTypes)}};e.__decorate([g.property({readOnly:!0})],c.prototype,"adapterName",void 0);return c=e.__decorate([h.subclass("esri.smartMapping.support.adapters.StreamLayerAdapter")],c)});

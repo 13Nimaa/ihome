@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../views/3d/webgl-engine/core/shaderLibrary/ScreenSpacePass.glsl ../views/3d/webgl-engine/core/shaderModules/glsl ../views/3d/webgl-engine/core/shaderModules/Texture2DPassUniform ../views/webgl/NoParameters ../views/webgl/ShaderBuilder".split(" "),function(b,f,g,h,c,k){function d(){const a=new k.ShaderBuilder;a.include(f.ScreenSpacePass);a.fragment.uniforms.add(new h.Texture2DPassUniform("tex",l=>l.texture));a.fragment.main.add(g.glsl`fragColor = vec4(1.0 - texture(tex, uv).a);`);
+return a}class e extends c.NoParameters{}c=Object.freeze(Object.defineProperty({__proto__:null,HUDCompositingPassParameters:e,build:d},Symbol.toStringTag,{value:"Module"}));b.HUDCompositing=c;b.HUDCompositingPassParameters=e;b.build=d});

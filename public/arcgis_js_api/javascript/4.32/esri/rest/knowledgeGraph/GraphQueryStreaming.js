@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../../chunks/tslib.es6 ../../core/accessorSupport/decorators/property ../../core/has ../../core/Logger ../../core/RandomLCG ../../core/accessorSupport/decorators/subclass ../../geometry/SpatialReference ./GraphQuery".split(" "),function(b,c,a,h,k,d,e,f){a=class extends f{constructor(g){super(g);this.provenanceBehavior=this.outputSpatialReference=this.outputQuantizationParameters=this.bindGeometryQuantizationParameters=this.bindParameters=null}};b.__decorate([c.property()],a.prototype,"bindParameters",
+void 0);b.__decorate([c.property()],a.prototype,"bindGeometryQuantizationParameters",void 0);b.__decorate([c.property()],a.prototype,"outputQuantizationParameters",void 0);b.__decorate([c.property({type:e})],a.prototype,"outputSpatialReference",void 0);b.__decorate([c.property()],a.prototype,"provenanceBehavior",void 0);return a=b.__decorate([d.subclass("esri.rest.knowledgeGraph.GraphQueryStreaming")],a)});

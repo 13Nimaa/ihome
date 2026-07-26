@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../../../../chunks/OITBlend.glsl","./OITBlendTechnique","./OITBlendTechniqueConfiguration","../../../../webgl/enums"],function(f,h,d,k,c){class l{constructor(a){this._techniques=a;this._parameters=new h.OITBlendPassParameters;this._configuration=new k.OITBlendTechniqueConfiguration;a.precompile(d.OITBlendTechnique,this._configuration);this._configuration.hasEmission=!0;a.precompile(d.OITBlendTechnique,this._configuration)}blend(a,b,g,m,e){this._parameters.colorTexture=b.getTexture();
+e&&(this._parameters.emissionTexture=b.getTexture(c.ColorAttachment.COLOR_ATTACHMENT1),this._parameters.emissionFrontFaceTexture=g.getTexture(c.ColorAttachment.COLOR_ATTACHMENT1));this._parameters.alphaTexture=b.getTexture(e?c.ColorAttachment.COLOR_ATTACHMENT2:c.ColorAttachment.COLOR_ATTACHMENT1);this._parameters.frontFaceTexture=g.getTexture();this._configuration.hasEmission=e;b=this._techniques.get(d.OITBlendTechnique,this._configuration);a.bindTechnique(b,m,this._parameters);a.screen.draw()}}f.OITBlend=
+l;Object.defineProperty(f,Symbol.toStringTag,{value:"Module"})});

@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../chunks/tslib.es6 ../WebLinkChart ../core/reactiveUtils ../core/accessorSupport/decorators/property ../core/has ../core/Logger ../core/RandomLCG ../core/accessorSupport/decorators/subclass ../geometry/SpatialReference ./View2D".split(" "),function(b,f,g,c,a,m,n,h,d,k){a=class extends k{constructor(e){super(e);this.map=null;this.view2dType="linkchart";this.addHandles(g.watch(()=>e.map.linkChartProperties.layoutType,l=>{this.spatialReference="geographic-organic-standard"===l?this.map.basemap?.spatialReference??
+d.WebMercator:d.WGS84}))}get inGeographicLayout(){return"geographic-organic-standard"===this.map?.linkChartProperties.layoutType}};b.__decorate([c.property()],a.prototype,"inGeographicLayout",null);b.__decorate([c.property({type:f})],a.prototype,"map",void 0);b.__decorate([c.property({readOnly:!0})],a.prototype,"view2dType",void 0);return a=b.__decorate([h.subclass("esri.views.LinkChartView")],a)});

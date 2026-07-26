@@ -1,0 +1,4 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../core/arrayUtils","./gx/operatorMultiPartToSinglePart","./support/apiConverter"],function(c,g,d,b){const h=d.supportsCurves();c.executeMany=function(e,a={}){({simplifyPolygons:a=!0}=a);a=a?1:2;const k=e.map(b.fromGeometry),f=b.getSpatialReference(e);return d.executeMany(k,b.fromSpatialReference(f),a).map(l=>b.toGeometry(l,f)).filter(g.isSome)};c.supportsCurves=h;Object.defineProperty(c,Symbol.toStringTag,{value:"Module"})});

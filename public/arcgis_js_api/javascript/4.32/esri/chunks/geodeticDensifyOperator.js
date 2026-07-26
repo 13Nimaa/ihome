@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["require","exports","../core/unitUtils","../geometry/operators/gx/operatorGeodeticDensify","../geometry/operators/support/geodeticCurveType"],function(w,d,p,e,q){function h(){return!!g&&e.isLoaded()}async function r(){if(!h()){const [a]=await Promise.all([new Promise((c,b)=>w(["../geometry/operators/support/apiConverter"],c,b)),e.load()]);g=a.fromGeometry;k=a.fromSpatialReference;l=a.getSpatialReference;m=a.toGeometry;d.supportsCurves=e.supportsCurves()}}function t(a,c,b={}){const {curveType:n=
+"geodesic",unit:f}=b;f&&(c=p.convertUnit(c,f,"meters"));b=l(a);return m(e.execute(g(a),c,k(b),q.geodeticCurveType[n]),b)}function u(a,c,b={}){const {curveType:n="geodesic",unit:f}=b;f&&(c=p.convertUnit(c,f,"meters"));b=a.map(g);const v=l(a);return e.executeMany(b,c,k(v),q.geodeticCurveType[n]).map(x=>m(x,v))}let g,k,l,m;d.supportsCurves=void 0;const y=Object.freeze(Object.defineProperty({__proto__:null,execute:t,executeMany:u,isLoaded:h,load:r,get supportsCurves(){return d.supportsCurves}},Symbol.toStringTag,
+{value:"Module"}));d.execute=t;d.executeMany=u;d.geodeticDensifyOperator=y;d.isLoaded=h;d.load=r});

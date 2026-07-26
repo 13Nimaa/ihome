@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../../../../chunks/tslib.es6 ../../../../core/JSONSupport ../../../../core/accessorSupport/decorators/property ../../../../core/has ../../../../core/Logger ../../../../core/RandomLCG ../../../../core/accessorSupport/decorators/subclass".split(" "),function(a,b,d,c,g,h,k,e){a.TemplatePartBase=class extends d{constructor(f){super(f);this.template=null}};b.__decorate([c.property()],a.TemplatePartBase.prototype,"template",void 0);b.__decorate([c.property()],a.TemplatePartBase.prototype,
+"templateGlobalId",void 0);b.__decorate([c.property()],a.TemplatePartBase.prototype,"templateId",void 0);b.__decorate([c.property({readOnly:!0,json:{read:!1,write:!1}})],a.TemplatePartBase.prototype,"type",void 0);a.TemplatePartBase=b.__decorate([e.subclass("esri.editing.sharedTemplates.templateDefinitions.parts.TemplatePartBase")],a.TemplatePartBase);Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

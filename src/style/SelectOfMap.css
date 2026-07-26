@@ -1,0 +1,484 @@
+.SelectOfMap {
+  width: 80%;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.SelectOfMap h2 {
+  position: relative;
+  text-align: right;
+  font-family: modam;
+  color: var(--sevencolor);
+  padding-right: 35px;
+}
+
+.SelectOfMap h2::after {
+  position: absolute;
+  content: '';
+  width: 25px;
+  height: 25px;
+  top: calc(50% - 12.5px);
+  right: 0;
+  background-color: var(--threecolor);
+  border-radius: 50%;
+}
+
+.custom-lightbox {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #000000d5;
+  background-color: var(--glasscolor);
+  backdrop-filter: blur(10px);
+  z-index: 100000;
+  animation: openLight 2s 1;
+}
+
+@keyframes openLight {
+  0% {
+    clip-path: circle(0.4% at 50% 0);
+  }
+
+  100% {
+    clip-path: circle(214.3% at 50% 0);
+  }
+}
+
+
+.custom-lightbox .custom-lightbox-content {
+  width: 30%;
+  padding: 20px 30px;
+  border-right: 2px solid;
+  border-left: 2px solid;
+  border-color: white;
+}
+
+@media only screen and (max-width: 800px) {
+  .custom-lightbox-content {
+    width: 90%;
+  }
+}
+
+.custom-lightbox .custom-lightbox-content p {
+  font-size: 20px;
+  text-align: justify;
+}
+
+.custom-lightbox .custom-lightbox-content button {
+  width: 100%;
+  height: 50px;
+  margin-top: 20px;
+  font-size: 20px;
+  font-family: 'modam';
+  cursor: pointer;
+  color: var(--sevenhover);
+  background-color: var(--sevencolor);
+}
+
+
+
+.map-wrapper {
+  width: 100%;
+  height: 102vh;
+  margin-top: -155px;
+  margin-right: 0px;
+  overflow: hidden;
+  outline: none;
+  border: 1px solid var(--glasscolor);
+  background-color: var(--glasscolor);
+}
+
+.poplight {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-color: var(--glasscolor);
+  backdrop-filter: blur(10px);
+}
+
+.poplight .popbox {
+  width: 60%;
+  padding: 20px;
+  border-radius: 15px;
+  background-color: transparent;
+  border: 1px solid var(--sevencolor);
+}
+
+
+.leaflet-container {
+  font-family: inherit;
+  z-index: 0;
+}
+
+.region-label {
+  background: rgba(255, 255, 255, 0.8);
+  color: #333;
+  font-weight: bold;
+  font-size: 12px;
+  border-radius: 4px;
+  padding: 2px 6px;
+}
+
+.minimal-map-loading.minimal-loading-center.minimal-loading-medium.minimal-loading-transparent {
+  font-family: 'modam';
+}
+
+
+#viewDiv {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.esri-ui .esri-popup {
+  border-radius: 15px;
+}
+
+.esri-popup__main-container.esri-widget.esri-popup--is-collapsible {
+  background-color: var(--twocolor);
+  border-radius: 15px;
+}
+
+.esri-feature-content {
+  width: 100%;
+  background-color: var(--twocolor);
+  color: var(--sevencolor);
+  text-align: right;
+}
+
+header.esri-popup__header {
+  width: 100%;
+  height: 50px;
+  top: 0;
+  left: 0;
+}
+
+.esri-popup__footer.esri-popup__footer--has-actions {
+  margin-top: 0px;
+}
+
+button#\31 976d9f0816-widget-6-popup-title:hover {
+  background-color: transparent;
+  color: var(--sevencolor);
+}
+
+section.esri-popup__navigation {
+  background-color: transparent;
+  color: var(--sevencolor);
+}
+
+.esri-popup__button.esri-popup__button--dock:hover {
+  background-color: transparent;
+  color: var(--sevencolor);
+}
+
+.esri-popup__button:hover {
+  background-color: transparent !important;
+  color: var(--sevencolor) !important;
+}
+
+.esri-popup__button.esri-popup__button--dock {
+  color: var(--sevencolor) !important;
+}
+
+.esri-popup__header-container--button:hover {
+  background-color: transparent !important;
+  color: var(--sevencolor) !important;
+}
+
+.esri-component.esri-attribution.esri-widget {
+  display: none;
+}
+
+.esri-view-root {
+  height: 100%;
+}
+
+.esri-popup__button.esri-popup__action span {
+  color: var(--sevencolor);
+}
+
+.esri-popup__header span {
+  color: var(--sevencolor);
+}
+
+.popup_content button {
+  width: 100%;
+  display: inline-block;
+  padding: 10px 15px;
+  text-align: center;
+  background-color: var(--fivecolor);
+  color: var(--sevencolor) !important;
+  font-family: modam;
+  text-decoration: none;
+  cursor: pointer;
+  outline: none;
+  border: none;
+  border-radius: 4px;
+  margin-top: 8px;
+  transition: all .5s;
+}
+
+.popup_content button:hover {
+  background: var(--threecolor);
+  color: var(--sevencolor) !important;
+}
+
+.esri-feature__content-node {
+  background-color: var(--twocolor);
+  box-shadow: 0px 0px 10px 10px var(--twocolor);
+}
+
+.popup_content {
+  color: var(--sevencolor);
+  text-align: right;
+  font-family: 'Modam';
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.popup_content b {
+  font-size: 15px;
+}
+
+.popup_content b span {
+  font-weight: 100;
+  font-family: modam;
+  margin-right: 5px;
+  color: var(--sevencolor);
+}
+
+
+@media only screen and (max-width: 600px) {
+  .SelectOfMap {
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  .custom-lightbox-content {
+    width: 90% !important;
+  }
+
+  .map-wrapper {
+    width: 100%;
+    height: 100vh;
+    margin-top: 0px;
+    overflow: hidden;
+    border: 1px solid var(--glasscolor);
+    border: none;
+    background-color: var(--glasscolor);
+  }
+
+  h2.esri-widget__heading.esri-popup__header-title {
+    font-size: 15px;
+  }
+}
+
+/* Data source status and toggle buttons */
+.data-source-status {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.status-message {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.status-message i {
+  font-size: 18px;
+}
+
+.status-message.success {
+  background-color: rgba(0, 128, 0, 0.1);
+  color: #006400;
+}
+
+.status-message.warning {
+  background-color: rgba(255, 165, 0, 0.1);
+  color: #FF8C00;
+}
+
+.status-message.info {
+  background-color: rgba(0, 0, 255, 0.1);
+  color: #0000CD;
+}
+
+.rotating {
+  animation: rotate 1s linear infinite;
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.data-source-toggle {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.toggle-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 15px;
+  border-radius: 6px;
+  border: 1px solid var(--fivecolor);
+  background-color: var(--twocolor);
+  color: var(--sevencolor);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.toggle-button:hover {
+  background-color: var(--threecolor);
+}
+
+.toggle-button.active {
+  background-color: var(--fivecolor);
+  border-color: var(--threecolor);
+  font-weight: bold;
+}
+
+/* Search container styles */
+.search-container {
+  display: flex;
+  margin-bottom: 15px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 10px 15px;
+  border: 1px solid var(--fivecolor);
+  border-radius: 6px 0 0 6px;
+  background-color: var(--twocolor);
+  color: var(--sevencolor);
+  font-family: 'Modam';
+  text-align: right;
+}
+
+.search-button {
+  padding: 10px 20px;
+  background-color: var(--fivecolor);
+  color: var(--sevencolor);
+  border: none;
+  border-radius: 0 6px 6px 0;
+  cursor: pointer;
+  font-family: 'Modam';
+}
+
+.search-button:hover {
+  background-color: var(--threecolor);
+}
+
+.search-results {
+  background-color: var(--twocolor);
+  border-radius: 6px;
+  padding: 10px;
+  margin-bottom: 15px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.search-results h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: var(--sevencolor);
+  text-align: right;
+}
+
+.search-results ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.search-results li {
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  text-align: right;
+  color: var(--sevencolor);
+}
+
+.search-results li:hover {
+  background-color: var(--threecolor);
+}
+
+@media only screen and (max-width: 600px) {
+  .data-source-toggle {
+    flex-direction: column;
+  }
+
+  .search-container {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .search-input,
+  .search-button {
+    border-radius: 6px;
+  }
+}
+
+
+/* ========== 📱/💻 تبلت‌ها (عمودی) — آیپد 11 یا مشابه ========== */
+@media screen and (min-width: 600px) and (max-width: 850px) and (orientation: portrait) {
+
+  .poplight .popbox {
+    width: 60% !important;
+  }
+
+  .custom-lightbox .custom-lightbox-content {
+    width: 60%;
+  }
+
+}
+
+/* ========== 💻 تبلت‌ها (افقی) — آیپد 11 یا مشابه ========== */
+@media screen and (min-width: 1024px) and (max-width: 1210px) and (orientation: landscape) {
+
+  .poplight .popbox {
+    width: 40% !important;
+  }
+
+  .custom-lightbox .custom-lightbox-content {
+    width: 50%;
+  }
+
+}
+
+/* ========== 💻 لپتاپ ========== */
+@media screen and (min-width: 1280px) and (max-width: 1440px) {
+
+  .poplight .popbox {
+    width: 40% !important;
+  }
+
+}

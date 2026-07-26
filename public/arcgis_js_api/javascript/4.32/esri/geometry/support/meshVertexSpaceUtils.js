@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../chunks/vec32","../Point","./MeshGeoreferencedVertexSpace","./MeshLocalVertexSpace"],function(c,k,l,m,n){function d(a){return null!=a.origin}c.isAbsoluteVertexSpace=function(a){return null==a.origin};c.isMeshWithRelativeVertexSpace=function(a){return d(a.vertexSpace)};c.isRelativeVertexSpace=d;c.selectVertexSpace=function(a,b){const {x:e,y:f,z:g,spatialReference:h}=a;a=[e,f,g??0];return"local"===(b?.vertexSpace??(h.isGeographic||h.isWebMercator?"local":"georeferenced"))?new n({origin:a}):
+new m({origin:a})};c.vertexSpaceEquals=function(a,b){return a.type===b.type&&(a.origin===b.origin||null!=a.origin&&null!=b.origin&&k.exactEquals(a.origin,b.origin))};c.vertexSpaceOriginToPoint=function(a,b){if(!d(a))return null;const [e,f,g]=a.origin;return new l({x:e,y:f,z:g,spatialReference:b})};Object.defineProperty(c,Symbol.toStringTag,{value:"Module"})});

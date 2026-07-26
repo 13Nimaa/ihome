@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","./ProjectionTransformation","../geometry/operators/support/apiConverter"],function(d,f,c){function h(a){const b=c.getSpatialReference(a);return g.accelerateGeometry(c.fromGeometry(a),c.fromSpatialReference(b),1)}function k(a,b,e){return g.execute(c.fromGeometry(a),c.fromGeometry(b),c.fromSpatialReference(a.spatialReference),e,null)}function l(a){return g.isValidDE9IM(a)}class n{supportsCurves(){return!0}getOperatorType(){return 1}execute(a,b,e,p,q){return f.relate$1(a,b,e,p,q)}isValidDE9IM(a){return 0===
+f.validateSclString(a)}accelerateGeometry(a,b,e){return f.accelerateGeometry(a,b,e)}canAccelerateGeometry(a){return f.canAccelerateGeometry(a)}}const g=new n,m=g.supportsCurves(),r=Object.freeze(Object.defineProperty({__proto__:null,accelerateGeometry:h,execute:k,isValidDE9IM:l,supportsCurves:m},Symbol.toStringTag,{value:"Module"}));d.accelerateGeometry=h;d.execute=k;d.isValidDE9IM=l;d.relateOperator=r;d.supportsCurves=m});

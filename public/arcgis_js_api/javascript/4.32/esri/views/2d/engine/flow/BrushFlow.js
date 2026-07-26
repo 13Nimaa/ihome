@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["../../../../core/libs/gl-matrix-2/factories/mat3f32","../webgl/brushes/WGLBrush","../../../webgl/enums"],function(f,k,l){class m extends k{constructor(){super(...arguments);this._visualState={time:0,dvsMat3:f.create(),displayViewMat3:f.create()}}dispose(){}prepareState(a){({context:a}=a);a.setColorMask(!0,!0,!0,!0);a.setStencilFunction(l.CompareFunction.EQUAL,0,255)}draw(a,g){const {requestRender:c,allowDelayedRender:n}=a,{displayData:b}=g;if(null!=b&&("loaded"===b.state.name&&b.attach({context:a.context,
+getProgram:(d,e)=>a.painter.materialManager.getProgram(d,e)}),"attached"===b.state.name)){var h=b.state.resources;n&&!h.ready&&null!=c?c():(this._visualState.time=a.time/1E3,this._visualState.dvsMat3=g.transforms.displayViewScreenMat3,this._visualState.displayViewMat3=a.state.displayViewMat3,b.flowStyle.render({context:a.context,getProgram:(d,e)=>a.painter.materialManager.getProgram(d,e)},this._visualState,h),b.flowStyle.animated&&null!=c&&c())}}}return m});

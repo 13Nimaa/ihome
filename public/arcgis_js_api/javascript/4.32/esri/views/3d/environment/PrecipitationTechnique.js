@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("require exports ../../../chunks/Precipitation.glsl ../webgl-engine/core/shaderTechnique/ReloadableShaderModule ../webgl-engine/core/shaderTechnique/ShaderTechnique ../webgl-engine/lib/VertexAttribute ../../webgl/enums ../../webgl/NoParameters ../../webgl/renderState".split(" "),function(d,a,e,f,g,c,h,k,b){class l extends k.NoParameters{constructor(){super(...arguments);this.time=0;this.radius=1;this.width=500;this.opacity=0}}class m extends g.ShaderTechnique{constructor(n,p){super(n,p,new f.ReloadableShaderModule(e.Precipitation,
+()=>new Promise((q,r)=>d(["./Precipitation.glsl"],q,r))),new Map([[c.VertexAttribute.POSITION,0],[c.VertexAttribute.INSTANCEFEATUREATTRIBUTE,1]]))}initializePipeline(){return b.makePipelineState({blending:b.blendWithPremultipliedAlpha,depthTest:{func:h.CompareFunction.LEQUAL},colorWrite:b.defaultColorWrite})}}a.PrecipitationPassParameters=l;a.PrecipitationTechnique=m;Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

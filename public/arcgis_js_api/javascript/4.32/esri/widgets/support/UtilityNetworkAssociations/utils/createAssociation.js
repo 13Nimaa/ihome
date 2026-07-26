@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../../../core/uuid","../../../../layers/support/layerUtils","../../../../rest/networks/support/Association","../../../../rest/networks/support/NetworkElement"],function(g,k,l,m,n){function h(a,c){const b=l.isSubtypeSublayer(a.sourceLayer)?a.sourceLayer.parent:a.sourceLayer;if(b&&"globalIdField"in b&&"layerId"in b&&b.globalIdField){const d=c.getSourceIdByLayerId(b.layerId);c=("junction"===c.getSourceTypeById(d)?c.getTerminalConfiguration(a):void 0)?.terminals.at(0)?.id;var e=
+b.fieldsIndex.get("assetGroup").name,f=b.fieldsIndex.get("assetType").name;e=a.attributes[e];f=a.attributes[f];if((a=a.attributes[b.globalIdField])&&null!=d)return new n({globalId:a,networkSourceId:d,assetGroupCode:e,assetTypeCode:f,terminalId:c})}}g.createAssociation=function(a){return new m({fromNetworkElement:h(a.fromFeature,a.utilityNetwork),toNetworkElement:h(a.toFeature,a.utilityNetwork),associationType:a.associationType,globalId:k.generateBracedUUID()})};Object.defineProperty(g,Symbol.toStringTag,
+{value:"Module"})});

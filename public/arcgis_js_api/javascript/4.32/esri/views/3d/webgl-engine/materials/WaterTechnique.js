@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("require exports ../core/shaderLibrary/ShaderOutput ../core/shaderLibrary/shading/WaterDistortion.glsl ../core/shaderTechnique/ReloadableShaderModule ../core/shaderTechnique/ShaderTechnique ../lib/OITPass ../lib/OrderIndependentTransparency ../../../../chunks/WaterSurface.glsl ../../../webgl/renderState".split(" "),function(l,e,f,m,n,p,h,c,q,k){class r extends m.WaterDistortionPassParameters{}class t extends p.ShaderTechnique{constructor(d,a){super(d,a,new n.ReloadableShaderModule(q.WaterSurface,
+()=>new Promise((b,g)=>l(["../shaders/WaterSurface.glsl"],b,g))))}initializePipeline(d){const {oitPass:a,output:b,transparent:g,draped:u,enableOffset:v}=d,w=a===h.OITPass.NONE,x=a===h.OITPass.FrontFace;return k.makePipelineState({blending:b!==f.ShaderOutput.Normal&&b!==f.ShaderOutput.Highlight&&b!==f.ShaderOutput.ObjectAndLayerIdColor&&g?c.blending(a):null,depthTest:u?null:{func:c.oitDepthTest(a)},depthWrite:c.depthWrite(d),drawBuffers:c.getDrawBuffers(a,b),colorWrite:k.defaultColorWrite,polygonOffset:w||
+x?null:c.getOITPolygonOffset(v)})}}e.WaterMaterialPassParameters=r;e.WaterTechnique=t;Object.defineProperty(e,Symbol.toStringTag,{value:"Module"})});

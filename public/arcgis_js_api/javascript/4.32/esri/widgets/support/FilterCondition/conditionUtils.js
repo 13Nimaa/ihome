@@ -1,0 +1,4 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports"],function(a){a.defaultOperatorNamesByFieldType={date:[],dateOnly:[],id:"is isNot startsWith endsWith contains doesNotContain".split(" "),number:"is isNot startsWith endsWith contains doesNotContain isBlank isNotBlank".split(" "),timeOnly:[],timestampOffset:[],string:"is isNot startsWith endsWith contains doesNotContain isBlank isNotBlank isEmpty isNotEmpty".split(" ")};Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

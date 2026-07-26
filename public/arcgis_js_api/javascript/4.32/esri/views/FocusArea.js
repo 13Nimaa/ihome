@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../chunks/tslib.es6 ../core/Accessor ../core/Collection ../core/accessorSupport/decorators/property ../core/has ../core/Logger ../core/RandomLCG ../core/accessorSupport/decorators/subclass".split(" "),function(a,b,d,e,c,g,h,k,f){a.FocusArea=class extends d{constructor(){super(...arguments);this.enabled=!0;this.geometries=new e}};b.__decorate([c.property()],a.FocusArea.prototype,"id",void 0);b.__decorate([c.property()],a.FocusArea.prototype,"title",void 0);b.__decorate([c.property()],
+a.FocusArea.prototype,"enabled",void 0);b.__decorate([c.property()],a.FocusArea.prototype,"geometries",void 0);b.__decorate([c.property()],a.FocusArea.prototype,"outline",void 0);a.FocusArea=b.__decorate([f.subclass("esri.views.FocusArea")],a.FocusArea);Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

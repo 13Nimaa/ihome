@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../../../../chunks/tslib.es6 ../../../../core/accessorSupport/decorators/property ../../../../core/has ../../../../core/Logger ../../../../core/RandomLCG ../../../../core/accessorSupport/decorators/subclass ./SketchTooltipInfo ./TooltipInfoWithCoordinates".split(" "),function(a,b,c,h,k,l,d,e,f){a.DrawMultipointTooltipInfo=class extends f.TooltipInfoWithCoordinates(e.SketchTooltipInfo){constructor(g){super(g);this.type="draw-multipoint"}get allFields(){return[this.longitude,this.latitude,
+this.x,this.y,this.elevation]}};b.__decorate([c.property()],a.DrawMultipointTooltipInfo.prototype,"helpMessage",void 0);b.__decorate([c.property()],a.DrawMultipointTooltipInfo.prototype,"allFields",null);a.DrawMultipointTooltipInfo=b.__decorate([d.subclass("esri.views.interactive.tooltip.infos.DrawMultipointTooltipInfo")],a.DrawMultipointTooltipInfo);Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

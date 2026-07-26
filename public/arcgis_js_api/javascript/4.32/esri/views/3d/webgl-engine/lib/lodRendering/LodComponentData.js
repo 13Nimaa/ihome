@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../../../support/buffer/glUtil ../DefaultVertexAttributeLocations ../GLMaterials ../VertexArrayObject ../../../../webgl/BufferObject ../../../../webgl/enums".split(" "),function(f,g,h,k,l,m,n){class p{constructor(c,a){const d=c.renderContext.rctx,e=a.geometry;a=a.geometry.getRenderGeometry();const b=a.material;this._materials=c.materials;b.setParameters({instancedDoublePrecision:!0});this.geometry=e;this.material=b;this.glMaterials=new k.GLMaterials(b,this._materials);this.vertexBufferLayout=
+a.vertexBufferLayout;this.vbo=m.BufferObject.createVertex(d,n.Usage.STATIC_DRAW,a.buffer);this.vao=new l.VertexArrayObject(d,h.Default3D,new Map([["geometry",g.glLayout(a.vertexBufferLayout)]]),new Map([["geometry",this.vbo]]));this.vertexCount=a.elementCount}destroy(){this.glMaterials.dispose();this.vbo.dispose();this.vao.dispose()}get boundingInfo(){return this.geometry.boundingInfo}get triangleCount(){return this.vertexCount/3}get usedMemory(){return 128+this.vbo.usedMemory+this.vao.usedMemory}intersect(c,
+a,d,e,b,q,r,t){return this.geometry.intersect(c,a,d,e,b,q,r,t)}}f.LodComponentData=p;Object.defineProperty(f,Symbol.toStringTag,{value:"Module"})});

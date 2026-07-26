@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","./has"],function(b,n){function e(a){return"Int8Array"===a?.constructor?.name}function h(a){return"Uint8Array"===a?.constructor?.name}function k(a){return"Uint8ClampedArray"===a?.constructor?.name}function f(a){return"Int16Array"===a?.constructor?.name}function l(a){return"Uint16Array"===a?.constructor?.name}function g(a){return"Int32Array"===a?.constructor?.name}function m(a){return"Uint32Array"===a?.constructor?.name}function c(a){return"Float32Array"===a?.constructor?.name}function d(a){return"Float64Array"===
+a?.constructor?.name}b.isArrayBuffer=function(a){return a instanceof ArrayBuffer};b.isFloat=function(a){return d(a)||c(a)};b.isFloat32Array=c;b.isFloat64Array=d;b.isInt16Array=f;b.isInt32Array=g;b.isInt8Array=e;b.isSigned=function(a){return d(a)||c(a)||g(a)||f(a)||e(a)};b.isTypedArray=function(a){return"buffer"in a};b.isUint16Array=l;b.isUint32Array=m;b.isUint8Array=h;b.isUint8ClampedArray=k;b.maximumValue=function(a){return d(a)?1.79769E308:c(a)?3.402823E38:m(a)?4294967295:l(a)?65535:h(a)||k(a)?
+255:g(a)?2147483647:f(a)?32767:e(a)?127:256};b.nativeArrayMaxSize=1024;Object.defineProperty(b,Symbol.toStringTag,{value:"Module"})});

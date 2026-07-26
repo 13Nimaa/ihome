@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../../../chunks/tslib.es6 ../../../core/reactiveUtils ../../../core/accessorSupport/decorators/property ../../../core/has ../../../core/Logger ../../../core/RandomLCG ../../../core/accessorSupport/decorators/subclass ../../LayerList ./OverlayLayersListViewModel".split(" "),function(b,d,c,a,h,k,e,f,g){a=class extends f{constructor(){super(...arguments);this._rootListEl=null;this.viewModel=new g;this.selectionMode="multiple";this.visibilityAppearance=void 0}initialize(){super.initialize();this.addHandles([d.watch(()=>
+this._rootListEl,()=>{this._rootListEl&&(this._rootListEl.selectionAppearance="icon")},d.syncAndInitial)])}};b.__decorate([c.property()],a.prototype,"_rootListEl",void 0);b.__decorate([c.property()],a.prototype,"viewModel",void 0);b.__decorate([c.property()],a.prototype,"selectionMode",void 0);b.__decorate([c.property()],a.prototype,"visibilityAppearance",void 0);return a=b.__decorate([e.subclass("esri.widgets.OrientedImageryViewer.components.OverlayLayersList")],a)});

@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ./support/builderUtils ./support/offsetUtils ./support/shapeUtils ../support/executorUtils ../../../../geometry/Polyline".split(" "),function(d,f,l,m,e,n){d.execute=function({templatePart:g,shape:b,edits:h,relationships:p,mode:k}){var a=[];if(e.isRadial(b))a=m.convertRadialToPolylines(b);else if(e.isPolyline(b))a=[b];else return;b=f.readOffsetDistance(g.builderConfig);for(const q of a){a=q.clone();for(const r of a.paths){let c=new n({spatialReference:a.spatialReference,paths:[r],hasZ:a.hasZ,
+hasM:a.hasM});c&&b&&(c=l.offset(c,b));c&&f.makeFeatureFromGroupPart({templatePart:g,shape:c,edits:h,relationships:p,mode:k})}if("digitizing"===k&&h.length>e.maxDigitizingDisplayEdits)break}};d.isAsync=!1;Object.defineProperty(d,Symbol.toStringTag,{value:"Module"})});

@@ -1,0 +1,4 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../core/shaderLibrary/ScreenSpacePass.glsl ../core/shaderModules/glsl ../core/shaderModules/Texture2DDrawUniform ../../../webgl/NoParameters ../../../webgl/ShaderBuilder ../../../../chunks/HighlightDownsample.glsl".split(" "),function(a,c,d,e,f,g,b){a.HighlightDownsampleDrawParameters=b.HighlightDownsampleDrawParameters;a.blurSize=b.blurSize;a.build=b.build;a.gridCellPixelSize=b.gridCellPixelSize;a.outlineSize=b.outlineSize;Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

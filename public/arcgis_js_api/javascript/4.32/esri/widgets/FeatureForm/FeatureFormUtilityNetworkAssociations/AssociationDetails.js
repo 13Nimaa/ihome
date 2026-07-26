@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../support/widgetUtils","../../support/jsxFactory","../../support/UtilityNetworkAssociations/utils/getAssociationTitle","../../support/UtilityNetworkAssociations/utils/getFeatureTitle"],function(e,t,g,h,k){function l(a){const {feature:c,association:b,associationType:d,messages:f}=a,{attachment:m,connectivity:n,container:p,content:q,structure:r}=f;a=c.sourceLayer;if(b||d){if(!b)switch(d){case "attachment":return m;case "container":return p;case "connectivity":return n;case "content":return q;
+case "structure":return r}if(a)return h.getAssociationTitle(b,c.attributes[a.globalIdField]===b.fromNetworkElement.globalId?"from":"to",f)}}e.AssociationDetails=function(a){const {feature:c,heading:b}=a,d=b||k.getFeatureTitle(c);a=l(a)??"";return g.tsx("calcite-block",{description:a,heading:d})};Object.defineProperty(e,Symbol.toStringTag,{value:"Module"})});

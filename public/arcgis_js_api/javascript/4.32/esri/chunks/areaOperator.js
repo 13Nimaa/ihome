@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../core/unitUtils","../geometry/operators/support/apiConverter"],function(e,d,g){function h(b,c={}){({unit:c}=c);let a=g.fromGeometry(b).calculateArea2D();if(a&&c){b=g.getSpatialReference(b);if(b.isGeographic)throw Error("Unable to convert from an angular area unit to a linear area unit.");const f=d.areaUnitFromSpatialReference(b);f!==c&&(f?a=d.convertUnit(a,f,c):(a=Math.sqrt(a),a*=d.getMetersPerUnitForSR(b),a=d.convertUnit(a**2,"square-meters",c)))}return a}const k=Object.freeze(Object.defineProperty({__proto__:null,
+execute:h,supportsCurves:!0},Symbol.toStringTag,{value:"Module"}));e.areaOperator=k;e.execute=h;e.supportsCurves=!0});

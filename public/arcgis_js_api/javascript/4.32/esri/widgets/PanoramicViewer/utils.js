@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../../Graphic ../../core/Collection ../../core/mathUtils ../../geometry/Mesh ../../geometry/support/MeshMaterial ../../geometry/support/MeshTexture ../../symbols/FillSymbol3DLayer ../../symbols/MeshSymbol3D ./constants".split(" "),function(d,h,k,f,l,m,n,p,q,g){d.createImageSphere=function(a,b=g.defaultImageSphereCenter,e=g.defaultImageSphereSize){b=b.clone();b.z=-500;a=l.createSphere(b,{size:e,densificationFactor:2,vertexSpace:"georeferenced",material:new m({colorTexture:new n({data:a})})});
+a.components[0].trustSourceNormals=!0;if(a.vertexAttributes.uv){e=a.vertexAttributes.uv.length??0;for(let c=0;c<e;c++)a.vertexAttributes.uv[2*c]=1-a.vertexAttributes.uv[2*c],a.vertexAttributes.uv[2*c+1]=a.vertexAttributes.uv[2*c+1]}a.centerAt(b);return a};d.findDiagonalFOV=function(a,b){return 2*f.rad2deg(Math.atan(Math.tan(f.deg2rad(a/2))*Math.sqrt(b**2+1)))};d.meshToGraphic=function(a){return new h({geometry:a,symbol:new q({symbolLayers:new k([new p])})})};Object.defineProperty(d,Symbol.toStringTag,
+{value:"Module"})});

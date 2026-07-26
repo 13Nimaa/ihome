@@ -1,0 +1,4 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../core/arrayUtils","./gx/operatorPolygonOverlay","./support/apiConverter"],function(d,h,e,c){const k=e.supportsCurves();d.executeMany=function(f,a){let b=0;a&&(a.overlaps&&(b|=1),a.noOverlaps&&(b|=2),a.gaps&&(b|=4),a.holes&&(b|=8),a.multiPart&&(b|=16));a=f.map(c.fromGeometry);const g=c.getSpatialReference(f);return e.executeMany(a,c.fromSpatialReference(g),b).map(l=>c.toPolygon(l,g)).filter(h.isSome)};d.supportsCurves=k;Object.defineProperty(d,Symbol.toStringTag,{value:"Module"})});

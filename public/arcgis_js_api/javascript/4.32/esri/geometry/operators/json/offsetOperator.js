@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../../core/arrayUtils","../../../core/unitUtils","../gx/operatorOffset","../support/jsonConverter"],function(f,q,l,m,d){const n={round:0,bevel:1,miter:2,square:3};f.execute=function(b,c,a={}){const {miterLimit:g=10,flattenError:h=0,joins:k="round",unit:e}=a;a=d.getSpatialReference(b);e&&a&&(c=l.convertToSpatialReferenceUnit(c,e,a));b=d.fromGeometry(b);a=b.getSpatialReference();return d.toGeometry(m.execute(b.getGeometry(),a,c,n[k],g,h),a)};f.executeMany=function(b,c,a={}){const {miterLimit:g=
+10,flattenError:h=0,joins:k="round",unit:e}=a;a=d.getSpatialReference(b);e&&a&&(c=l.convertToSpatialReferenceUnit(c,e,a));const [r,p]=d.fromGeometries(b);return m.executeMany(r,p,c,n[k],g,h).map(t=>d.toGeometry(t,p)).filter(q.isSome)};Object.defineProperty(f,Symbol.toStringTag,{value:"Module"})});

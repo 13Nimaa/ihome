@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","./utils"],function(g,n){g.weightedOverlay=function(c){const {rasters:e,weights:f,outputPixelType:h,minScale:q,maxScale:r,valueToScaleMaps:k,noDataValues:l,restrictedValues:m}=c,p=f.reduce((b,t)=>b+t),u=1===p?f:f.map(b=>b/p);c=c?.fields??e.map(()=>"Value");var d=e.map(()=>[]);if(k?.length)for(var a=0;a<d.length;a++)k[a]?.length&&d[a].push(...k[a].map(b=>b.join(" ")));if(l?.length)for(a=0;a<d.length;a++)l[a]?.length&&d[a].push(...l[a].map(b=>`${b} NODATA`));if(m?.length)for(a=0;a<
+d.length;a++)m[a]?.length&&d[a].push(...m[a].map(b=>`${b} Restricted`));d=d.map(b=>b.join(","));return n.createRasterFunction("WeightedOverlay",{rasters:e,fields:c,influences:u,remaps:d,evalFrom:q,evalTo:r},h)};g.weightedSum=function(c){const {rasters:e,weights:f,outputPixelType:h}=c;c=c?.fields??e.map(()=>"Value");return n.createRasterFunction("WeightedSum",{rasters:e,fields:c,weights:f},h)};Object.defineProperty(g,Symbol.toStringTag,{value:"Module"})});

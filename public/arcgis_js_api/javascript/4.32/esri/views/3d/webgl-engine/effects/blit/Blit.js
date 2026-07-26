@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../../../../chunks/Compositing.glsl","../../shaders/CompositingTechnique","../../shaders/CompositingTechniqueConfiguration","../../../../webgl/enums"],function(f,l,c,g,m){class n{constructor(a,b=g.BlitMode.None){this._techniques=a;this._parameters=new l.CompositingPassParameters;this._configuration=new g.CompositingTechniqueConfiguration;this._configuration.blitMode=b;a.precompile(c.CompositingTechnique,this._configuration)}blit(a,b,d,e){a.bindFramebuffer(d.fbo);a.setClearColor(0,
+0,0,1);a.clear(m.FramebufferBit.COLOR);this._parameters.texture=b.getTexture();b=this._techniques.get(c.CompositingTechnique,this._configuration);a.bindTechnique(b,e,this._parameters);a.screen.draw()}blend(a,b,d,e,h=1){this._configuration.hasOpacityFactor=1>h;const k=this._techniques.get(c.CompositingTechnique,this._configuration);if(!k.compiled)return!1;a.bindFramebuffer(d.fbo);this._parameters.texture=b.getTexture();this._parameters.opacity=h;a.bindTechnique(k,e,this._parameters);a.screen.draw();
+return!0}}f.Blit=n;Object.defineProperty(f,Symbol.toStringTag,{value:"Module"})});

@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../../core/jsonMap ../Extent ../Geometry ../Multipoint ../Point ../Polygon ../Polyline".split(" "),function(a,c,d,e,f,g,h,k){const l=c.strict()({esriGeometryPoint:"point",esriGeometryMultipoint:"multipoint",esriGeometryPolyline:"polyline",esriGeometryPolygon:"polygon"});c=c.strict()({esriGeometryPoint:"point",esriGeometryMultipoint:"multipoint",esriGeometryPolyline:"polyline",esriGeometryPolygon:"polygon",esriGeometryEnvelope:"extent",mesh:"mesh"});d={base:e,key:"type",typeMap:{extent:d,
+multipoint:f,point:g,polyline:k,polygon:h}};a.featureGeometryTypeKebabDictionary=l;a.geometryTypes=d;a.isMultipoint=function(b){return"multipoint"===b.type};a.isPoint=function(b){return"point"===b.type};a.isPolygon=function(b){return"polygon"===b.type};a.isPolyline=function(b){return"polyline"===b.type};a.typeKebabDictionary=c;Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

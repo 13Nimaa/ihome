@@ -1,0 +1,4 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../IntersectorInterfaces","../IntersectorTarget","../intersectorUtils"],function(b,d,e,f){class g extends e.Graphic3DTarget{constructor(a,c,h,k,l){super(a,c);this.layerUid=a;this.graphicUid=c;this.triangleNr=h;this.baseBoundingSphere=k;this.numLodLevels=l}}b.LodTarget=g;b.isLodIntersectorResult=function(a){return f.isValidIntersectorResult(a)&&a.intersector===d.IntersectorType.LOD&&!!a.target};Object.defineProperty(b,Symbol.toStringTag,{value:"Module"})});

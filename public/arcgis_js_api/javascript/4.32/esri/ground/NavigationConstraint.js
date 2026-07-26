@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../chunks/tslib.es6 ../core/JSONSupport ../core/accessorSupport/decorators/property ../core/has ../core/Logger ../core/RandomLCG ../core/accessorSupport/decorators/enumeration ../core/accessorSupport/decorators/subclass".split(" "),function(a,c,d,e,k,l,m,f,g){var b;a.NavigationConstraint=b=class extends d{constructor(h){super(h);this.type="none"}clone(){return new b({type:this.type})}};c.__decorate([f.enumeration({none:"none",stayAbove:"stay-above"}),e.property({json:{write:{isRequired:!0}}})],
+a.NavigationConstraint.prototype,"type",void 0);a.NavigationConstraint=b=c.__decorate([g.subclass("esri.ground.NavigationConstraint")],a.NavigationConstraint);Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

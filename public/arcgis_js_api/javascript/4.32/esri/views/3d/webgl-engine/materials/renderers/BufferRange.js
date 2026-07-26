@@ -1,0 +1,4 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports"],function(e){class h{constructor(a=0,c=0){this.from=a;this.to=c}get numElements(){return this.to-this.from}}e.BufferRange=h;e.mergeAdjacentRanges=function(a){if(!(2>a.length)){var c=new Map;a.forAll(b=>c.set(b.from,b));for(var f=!0;f;){f=!1;for(let b=0;b<a.length;++b){const g=a.data[b],d=c.get(g.to);d&&(g.to=d.to,c.delete(d.from),a.removeUnordered(d),f=!0)}}}};Object.defineProperty(e,Symbol.toStringTag,{value:"Module"})});

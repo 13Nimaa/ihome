@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["require","exports","../../chunks/componentsUtils","./widgetUtils","./jsxFactory"],function(d,e,k,q,c){e.LabeledSwitch=function({checked:a,disabled:b,hint:g,key:f,label:h,onChange:l,hintIcon:m,hintKind:n}){return c.tsx("calcite-label",{class:"esri-labeled-switch__label",disabled:b,key:f,layout:"inline-space-between",scale:"s"},g?c.tsx("div",{class:"esri-labeled-switch__label-content",key:"label-content"},c.tsx("div",null,h),c.tsx("calcite-icon",{class:"warning"!==n?"esri-labeled-switch__icon_info":
+"esri-labeled-switch__icon_warning",icon:m??"information",id:f,scale:"s",tabIndex:0}),c.tsx("calcite-tooltip",{class:"esri-labeled-switch__tooltip",overlayPositioning:"fixed",referenceElement:f},g)):h,c.tsx("calcite-switch",{checked:a,disabled:b,scale:"s",onCalciteSwitchChange:p=>l(p.currentTarget.checked)}))};e.loadLabeledSwitchComponents=()=>k.loadCalciteComponents({icon:()=>(new Promise((a,b)=>d(["../../chunks/index7"],a,b))).then(a=>a.index),label:()=>new Promise((a,b)=>d(["../../chunks/index5"],
+a,b)),switch:()=>new Promise((a,b)=>d(["../../chunks/index33"],a,b)),tooltip:()=>new Promise((a,b)=>d(["../../chunks/index17"],a,b))});Object.defineProperty(e,Symbol.toStringTag,{value:"Module"})});

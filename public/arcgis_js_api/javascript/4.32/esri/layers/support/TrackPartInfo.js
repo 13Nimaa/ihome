@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../../chunks/tslib.es6 ../../core/Clonable ../../core/JSONSupport ../../core/accessorSupport/decorators/property ../../core/has ../../core/Logger ../../core/RandomLCG ../../core/accessorSupport/decorators/subclass ./commonProperties ./LabelClass ../../renderers/support/typeUtils".split(" "),function(b,a,d,c,l,m,n,e,f,g,h){a=class extends a.ClonableMixin(d){constructor(k){super(k);this.labelingInfo=null;this.labelsVisible=!0;this.renderer=null;this.visible=!0}};b.__decorate([c.property({type:[g],
+json:{write:!0}})],a.prototype,"labelingInfo",void 0);b.__decorate([c.property(f.labelsVisible)],a.prototype,"labelsVisible",void 0);b.__decorate([c.property({types:h.rendererTypes,json:{write:!0}})],a.prototype,"renderer",void 0);b.__decorate([c.property({type:Boolean,json:{write:!0}})],a.prototype,"visible",void 0);return a=b.__decorate([e.subclass("esri.layers.support.TrackPartInfo")],a)});

@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../../chunks/tslib.es6 ../../core/Evented ../../core/accessorSupport/decorators/property ../../core/has ../../core/Logger ../../core/RandomLCG ../../core/accessorSupport/decorators/subclass ../../views/interactive/InteractiveToolBase".split(" "),function(a,c,e,d,h,k,l,f,g){a.DirectionsSearchTool=class extends e.EventedMixin(g.InteractiveToolBase){constructor(b){super(b)}get cursor(){return"crosshair"}onInputEvent(b){"click"===b.type&&this._handleClick(b)}_handleClick(b){this.emit("click",
+b)}};c.__decorate([d.property({readOnly:!0})],a.DirectionsSearchTool.prototype,"cursor",null);c.__decorate([d.property({constructOnly:!0})],a.DirectionsSearchTool.prototype,"stop",void 0);a.DirectionsSearchTool=c.__decorate([f.subclass("esri.widgets.Directions.DirectionsSearchTool")],a.DirectionsSearchTool);Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

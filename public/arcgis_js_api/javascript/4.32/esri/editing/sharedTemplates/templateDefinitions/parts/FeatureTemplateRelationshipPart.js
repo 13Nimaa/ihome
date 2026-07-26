@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../../../../chunks/tslib.es6 ../../../../core/accessorSupport/decorators/property ../../../../core/has ../../../../core/Logger ../../../../core/RandomLCG ../../../../core/accessorSupport/decorators/subclass ./TemplatePartBase".split(" "),function(a,b,c,g,h,k,d,e){a.FeatureTemplateRelationshipPart=class extends e.TemplatePartBase{constructor(f){super(f);this.relationshipCatalogId="";this.template=this.relationshipMetadata=null;this.type="relationship"}assertIsSupportedPart(){}};b.__decorate([c.property({json:{name:"relationshipClassID"}})],
+a.FeatureTemplateRelationshipPart.prototype,"relationshipCatalogId",void 0);b.__decorate([c.property()],a.FeatureTemplateRelationshipPart.prototype,"relationshipMetadata",void 0);b.__decorate([c.property()],a.FeatureTemplateRelationshipPart.prototype,"template",void 0);b.__decorate([c.property()],a.FeatureTemplateRelationshipPart.prototype,"type",void 0);a.FeatureTemplateRelationshipPart=b.__decorate([d.subclass("esri.editing.sharedTemplates.templateDefinitions.parts.FeatureTemplateRelationshipPart")],
+a.FeatureTemplateRelationshipPart);Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

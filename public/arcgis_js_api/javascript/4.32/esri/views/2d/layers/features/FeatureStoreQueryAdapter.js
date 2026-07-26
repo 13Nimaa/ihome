@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../../../layers/graphics/OptimizedFeature","./support/FeatureSetReaderJSON"],function(d,e,f){class c{getObjectId(a){return a.getObjectId()}getAttributes(a){return a.readAttributes()}getAttribute(a,b){return a.readAttribute(b)}getAttributeAsTimestamp(a,b){return a.readAttributeAsTimestamp(b)}cloneWithGeometry(a,b){const g=a.readAttributes();b=new e.OptimizedFeature(b,g,null,a.getObjectId(),a.getDisplayId());a=f.FeatureSetReaderJSON.fromOptimizedFeatures([b],a.metadata);a.setIndex(0);
+return a}getGeometry(a){return a.readGeometryWorldSpace()}getCentroid(a,b){return a.readCentroidForDisplay()}}c.Shared=new c;d.FeatureStoreQueryAdapter=c;Object.defineProperty(d,Symbol.toStringTag,{value:"Module"})});

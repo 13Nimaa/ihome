@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../../../geometry/support/aaBoundingRect ./BitmapTile ./webgl/enums ./webgl/TileContainer ./webgl/shaderGraph/techniques/bitmap/BitmapTechnique".split(" "),function(d,e,f,g,h,k){class l extends h{constructor(){super(...arguments);this._bitmapTechnique=null}get requiresDedicatedFBO(){return this.children.some(a=>"additive"===a.bitmap.blendFunction)}createTile(a){const b=this.tileInfoView.getTileBounds(e.create(),a),c=this.tileInfoView.getTileResolution(a.level),[m,n]=this.tileInfoView.tileInfo.size;
+return new f.BitmapTile(a,c,b[0],b[3],m,n)}onAttach(){super.onAttach();this._bitmapTechnique=new k.BitmapTechnique}onDetach(){super.onDetach();this._bitmapTechnique?.shutdown();this._bitmapTechnique=null}renderChildren(a){super.renderChildren(a);if(this.visible&&a.drawPhase===g.WGLDrawPhase.MAP&&null!=this._bitmapTechnique){var b=this.children.map(c=>c.bitmap);this._bitmapTechnique.render(a,{bitmaps:b})}}}d.BitmapTileContainer=l;Object.defineProperty(d,Symbol.toStringTag,{value:"Module"})});

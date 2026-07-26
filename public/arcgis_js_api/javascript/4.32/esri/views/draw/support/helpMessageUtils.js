@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports"],function(d){function e(a,b){a=null!=a&&"polygon"===a.type&&a.rings.length?a.rings[0].length:0;if(3>a)switch(b){case "freehand":return"freehandStart";case "hybrid":return"polygonZeroVerticesHybrid";default:return"polygonZeroVertices"}else if(4>a)switch(b){case "freehand":return"freehandEnd";default:return"polygonOneVertex"}return"polygonTwoVertices"}function f(a,b){if(3>(null!=a&&"polygon"===a.type&&a.rings.length?a.rings[0].length:0))switch(b){case "freehand":return"freehandStart";
+case "click":return"shapeStartClick";default:return"shapeStartHybrid"}switch(b){case "freehand":return"freehandEnd";case "click":return"shapeEndClick";default:return"shapeEndHybrid"}}d.getDrawHelpMessage=function(a,b,c){if(null==a)return"noTool";switch(a){case "point":return"point";case "multipoint":return"multipoint";case "polyline":return a=null!=b&&"polyline"===b.type&&b.paths.length?b.paths[0].length:0,c="freehand"===c?2>a?"freehandStart":"freehandEnd":2>a?"polylineZeroVertices":"polylineOneVertex",
+c;case "polygon":return e(b,c);case "rectangle":case "circle":return f(b,c)}};Object.defineProperty(d,Symbol.toStringTag,{value:"Module"})});

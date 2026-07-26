@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../../../../chunks/vec32 ../../../../core/libs/gl-matrix-2/factories/vec3f64 ../../../../geometry/projection/projectBuffer ../../../../geometry/support/aaBoundingBox ../../../../geometry/support/DoubleArray".split(" "),function(g,l,n,p,h,q){function m(a,f,b,d,e){a=f.getComponentAabb(b,a,r);f=f.getObjectTransform(b);for(b=0;8>b;++b)c[0]=b&1?a[0]:a[3],c[1]=b&2?a[1]:a[4],c[2]=b&4?a[2]:a[5],l.transformMat3(c,c,f.rotationScale),l.add(c,c,f.position),d[e++]=c[0],d[e++]=c[1],d[e++]=c[2];
+return d}const r=h.create(),c=n.create();g.boundingBoxCornerPoints=m;g.boundingBoxCornersPointsStride=24;g.createGetFeatureExtent=function(a,f,b){const d=q.newDoubleArray(24);return e=>{const k=new Float64Array(e.meta.featureExtents.buffer,6*e.index*Float64Array.BYTES_PER_ELEMENT,6);k[0]===Number.POSITIVE_INFINITY&&(m(e.index,b,e.meta.objectHandle,d,0),p.projectBuffer(d,f,0,d,a,0)?h.fromBuffer(d,k):h.set(k,h.zero));return k}};Object.defineProperty(g,Symbol.toStringTag,{value:"Module"})});

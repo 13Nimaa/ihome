@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["require","exports","../../../chunks/pe","./GeographicTransformation","./GeographicTransformationStep"],function(k,g,m,t,u){function q(){return!!l&&m.isLoaded()}function r(c){const d=new t;for(let a=0;a<c.count();a++){const e=c.getStep(a);d.steps.push(new u({wkid:e.getID(),isInverse:e.isInverted()}))}return d}let l,n,h,p;g.getTransformation=function(c,d,a=null){a=a?n(a).asEnvelope2D():p;c=l(0,h(c),h(d),a,1,!0);return 0<c.length?r(c[0]):null};g.getTransformations=function(c,d,a=null){a=a?n(a).asEnvelope2D():
+p;return l(0,h(c),h(d),a,0,!0).map(e=>r(e))};g.isLoaded=q;g.load=async function(){if(!q()){const [c,d,a,e]=await Promise.all([new Promise((b,f)=>k(["../../../chunks/Envelope2D"],b,f)),(new Promise((b,f)=>k(["../../../chunks/ProjectionTransformation"],b,f))).then(b=>b.ProjectionTransformation).then(({queryTransformationList:b})=>b),(new Promise((b,f)=>k(["../../../chunks/ProjectionTransformation"],b,f))).then(b=>b.SpatialReference).then(({injectPe:b})=>b),new Promise((b,f)=>k(["./apiConverter"],b,
+f)),m.load()]);p=c.Envelope2D.constructEmpty();l=d;a(m.pe);n=e.fromExtent;h=e.fromSpatialReference}};Object.defineProperty(g,Symbol.toStringTag,{value:"Module"})});

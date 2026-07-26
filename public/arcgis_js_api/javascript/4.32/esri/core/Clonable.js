@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../chunks/tslib.es6 ./Accessor ./has ./lang ./Logger ./maybe ./accessorSupport/PropertyOrigin ./accessorSupport/utils ./accessorSupport/decorators/subclass".split(" "),function(n,e,m,t,w,u,f,p,q){m=k=>{k=class extends k{clone(){var a=p.getProperties(this);u.assertIsSome(a,"unable to clone instance of non-accessor class");var h=a.metadata;const v=a.store,r={};a=new Map;for(var b in h){var c=h[b];const d=v?.originOf(b),g=c.clonable;if(c.readOnly||!1===g||d!==f.OriginId.USER&&d!==f.OriginId.DEFAULTS&&
+d!==f.OriginId.WEB_MAP&&d!==f.OriginId.WEB_SCENE)continue;c=this[b];let l=null;l="function"===typeof g?g(c):"reference"===g?c:t.tryClone(c);if(null==c||null!=l)d===f.OriginId.DEFAULTS?a.set(b,l):r[b]=l}h=new (Object.getPrototypeOf(this).constructor)(r);if(a.size&&(b=p.getProperties(h)?.store))for(const [d,g]of a)b.set(d,g,f.OriginId.DEFAULTS);return h}};return k=n.__decorate([q.subclass("esri.core.Clonable")],k)};e=class extends m(e){};e=n.__decorate([q.subclass("esri.core.Clonable")],e);(e||={}).ClonableMixin=
+m;return e});

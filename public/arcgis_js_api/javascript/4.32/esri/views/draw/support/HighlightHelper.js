@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../../../chunks/tslib.es6 ../../../core/Accessor ../../../core/accessorSupport/decorators/property ../../../core/has ../../../core/Logger ../../../core/RandomLCG ../../../core/accessorSupport/decorators/subclass ./layerUtils ../../support/HighlightDefaults ../../support/layerViewUtils ../../../widgets/Feature/support/featureUtils".split(" "),function(d,b,e,m,n,p,g,h,k,l,f){b=class extends b{constructor(a){super(a);this.view=null;this.highlightName=k.defaultHighlightName}add(a){a=!a||Array.isArray(a)?
+a:[a];a?.length&&a.forEach(c=>this._highlight(c))}remove(a){a=!a||Array.isArray(a)?a:[a];a?.length&&a.forEach(c=>this._removeHighlight(c))}removeAll(){this.removeAllHandles()}_highlight(a){const c=h.findLayerView(this.view,a.layer);l.highlightsSupported(c)&&this.addHandles(c.highlight(a,{name:this.highlightName}),f.getHighlightKeyForFeature(a))}_removeHighlight(a){a&&this.removeHandles(f.getHighlightKeyForFeature(a))}};d.__decorate([e.property()],b.prototype,"view",void 0);d.__decorate([e.property({constructOnly:!0})],
+b.prototype,"highlightName",void 0);return b=d.__decorate([g.subclass("esri.views.draw.support.HighlightHelper")],b)});

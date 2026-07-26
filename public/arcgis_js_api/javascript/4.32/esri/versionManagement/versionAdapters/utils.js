@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../layers/catalog/catalogUtils","./FeatureLayerVersionAdapter","./NetworkVersionAdapter","./SubTypeGroupLayerVersionAdapter"],function(b,g,h,k,l){function c(a){return"networkServiceUrl"in a?new k.NetworkVersionAdapter(a):"feature"!==a.type||g.isLayerFromCatalog(a)?"subtype-group"!==a.type||g.isLayerFromCatalog(a)?null:new l.SubTypeGroupLayerVersionAdapter(a):new h.FeatureLayerVersionAdapter(a)}b.createVersionAdapter=c;b.createVersionAdapters=function(a){const d=[];for(const e of a)if("group"===
+e.type){a=e;a=a.allTables.concat(a.allLayers);for(const f of a)("feature"===f.type||"subtype-group"===f.type)&&(a=c(f))&&d.push(a)}else(a=c(e))&&d.push(a);return d};Object.defineProperty(b,Symbol.toStringTag,{value:"Module"})});

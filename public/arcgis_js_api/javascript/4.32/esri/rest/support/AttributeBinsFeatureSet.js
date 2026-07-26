@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../../chunks/tslib.es6 ../../AttributeBinsGraphic ../../core/Clonable ../../core/accessorSupport/decorators/property ../../core/has ../../core/Logger ../../core/RandomLCG ../../core/accessorSupport/decorators/reader ../../core/accessorSupport/decorators/subclass ./FeatureSet".split(" "),function(b,c,a,d,l,m,n,e,f,g){a=class extends a.ClonableMixin(g){constructor(){super(...arguments);this.features=[]}readFeatures(h,k){return this.readFeaturesWithClass(h,k,c)}};b.__decorate([d.property({type:[c],
+json:{write:!0}})],a.prototype,"features",void 0);b.__decorate([e.reader("features")],a.prototype,"readFeatures",null);return a=b.__decorate([f.subclass("esri.rest.support.AttributeBinsFeatureSet")],a)});

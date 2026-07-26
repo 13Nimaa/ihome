@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../../../../chunks/tslib.es6 ../../../../core/accessorSupport/decorators/property ../../../../core/has ../../../../core/Logger ../../../../core/RandomLCG ../../../../core/accessorSupport/decorators/subclass ../../../Widget ./css ../../support/styleUtils ../../../support/widgetUtils ../../../support/jsxFactory".split(" "),function(e,g,c,m,n,k,l,b,h,p,d){c=class extends l{constructor(a,f){super(a,f);this.legendElement=null}render(){const a=this.legendElement.infos.map(f=>this._renderRow(f)).filter(Boolean);
+return a.length?d.tsx("div",{class:b.css.layerBody},a):null}_renderRow(a){return a.preview?d.tsx("div",{class:b.css.layerRow,key:`${this.key}-${a.label}-row`},d.tsx("div",{class:this.classes(b.css.symbolContainer,b.css.sizeRamp)},d.tsx("div",{afterCreate:h.attachToNode,bind:a.preview,class:b.css.symbol})),d.tsx("div",{class:b.css.layerInfo},h.getTitle(this.messages,a.label,!1)||"")):null}};e.__decorate([g.property()],c.prototype,"legendElement",void 0);e.__decorate([g.property()],c.prototype,"messages",
+void 0);return c=e.__decorate([k.subclass("esri.widgets.Legend.styles.classic.SizeRamp")],c)});

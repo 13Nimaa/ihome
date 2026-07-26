@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../geometry/operators/gx/operatorSimplify","../geometry/operators/support/apiConverter"],function(c,d,a){function f(b){const e=a.getSpatialReference(b);return a.toGeometry(d.execute(a.fromGeometry(b),a.fromSpatialReference(e),!1),e)}function g(b){const e=b.map(a.fromGeometry),h=a.getSpatialReference(b);return d.executeMany(e,a.fromSpatialReference(h),!1).map(m=>a.toGeometry(m,h))}function k(b){return d.isSimpleAsFeature(a.fromGeometry(b),a.fromSpatialReference(a.getSpatialReference(b)),
+!1)}const l=d.supportsCurves(),n=Object.freeze(Object.defineProperty({__proto__:null,execute:f,executeMany:g,isSimple:k,supportsCurves:l},Symbol.toStringTag,{value:"Module"}));c.execute=f;c.executeMany=g;c.isSimple=k;c.simplifyOperator=n;c.supportsCurves=l});

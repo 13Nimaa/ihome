@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports"],function(d){class e{constructor(){this._store=new Map;this._priorities=new Map}get size(){return this._store.size}setPriorityOrderByKey(a){this._priorities.clear();for(let b=a.length-1;0<=b;b--)this._priorities.set(a[b],a.length-b)}hasLowerPriority(a){a=this._priorities.get(a);if(null==a)return!0;for(const [b]of this._store){const c=this._priorities.get(b);if(null==c||c<a)return!0}return!1}someFromLowestToHighestPriority(a){var {_priorities:b}=this;for(const [c,f]of this._store)if(!b.has(c)&&
+a(f,c))return!0;for(const [c]of b)if((b=this._store.get(c))&&a(b,c))return!0;return!1}set(a,b){this._store.set(a,b)}delete(a){return this._store.delete(a)}get(a){return this._store.get(a)}has(a){return this._store.has(a)}clear(){this._store.clear()}values(){return this._store.values()}[Symbol.iterator](){return this._store[Symbol.iterator]()}}d.FeatureServiceTileCache=e;Object.defineProperty(d,Symbol.toStringTag,{value:"Module"})});

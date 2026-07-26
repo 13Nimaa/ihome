@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../../../../../core/libs/gl-matrix-2/factories/vec3f64","../../../../../../geometry/projection/projectBuffer","../../../../../../geometry/projection/projectVectorToVector","../../../../../../geometry/support/aaBoundingRect"],function(c,h,k,l,m){function f(b,a){({featureCount:a}=b);if(0===a)return new Float64Array;a=new Float64Array(3*a);b.readCoordinates(a);return a}c.computeRenderCoordinates=function(b,a){const {featureCount:d}=b;if(0===d)return new Float64Array;b=f(b);const e=
+a.viewSpatialReference;a=a.renderSpatialReference;const g=new Float64Array(3*d);if(!k.projectBuffer(b,e,0,g,a,0,d))throw Error("Failed to project coordinates");return g};c.computeTileCenterRenderCoordinates=function(b,a){const d=a.viewSpatialReference;a=a.renderSpatialReference;({extent:b}=b);b=m.center(b);const e=h.create();l.projectVectorToVector([b[0],b[1],0],d,e,a);return e};c.readMapCoordinates=f;c.readObjectIds=function(b,a){({featureCount:a}=b);if(0===a)return new Uint32Array;a=new Uint32Array(a);
+b.readObjectIds(a);return a};Object.defineProperty(c,Symbol.toStringTag,{value:"Module"})});

@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../../../../chunks/tslib.es6 ../core/shaderLibrary/ShaderOutput ../core/shaderLibrary/attributes/InstancedDoubleConfiguration ../core/shaderTechnique/ShaderTechniqueConfiguration ../lib/OITPass ../../../webgl/BindType".split(" "),function(d,b,e,g,c,f,h){class a extends g.InstancedDoubleConfiguration{constructor(){super(...arguments);this.output=e.ShaderOutput.Color;this.oitPass=f.OITPass.NONE;this.hasSlicePlane=!1;this.bindType=h.BindType.Pass;this.writeDepth=!0}}b.__decorate([c.parameter({count:e.ShaderOutput.COUNT})],
+a.prototype,"output",void 0);b.__decorate([c.parameter({count:f.OITPass.COUNT})],a.prototype,"oitPass",void 0);b.__decorate([c.parameter()],a.prototype,"hasSlicePlane",void 0);d.DefaultTechniqueConfiguration=a;Object.defineProperty(d,Symbol.toStringTag,{value:"Module"})});

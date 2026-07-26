@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../../chunks/tslib.es6 ../../core/object ../../core/accessorSupport/decorators/property ../../core/has ../../core/Logger ../../core/RandomLCG ../../core/accessorSupport/decorators/subclass ../../core/accessorSupport/layerContainerType ../support/DisplayFilterInfo".split(" "),function(b,c,h,d,p,q,r,k,e,l){const f={type:Boolean,json:{name:"layerDefinition.disableDisplayFilter",read:{reader(a){return!a}},write:{layerContainerTypes:e.excludeTables,writer(a,m,n){h.setDeepValue(n,!a,m)}},
+origins:{"web-scene":{write:!1,read:!1}}}},g={type:l,json:{name:"layerDefinition.displayFilterInfo",write:{enabled:!0,allowNull:!0,layerContainerTypes:e.excludeTables},origins:{"web-scene":{write:!1,read:!1}}}};b.DisplayFilteredLayer=a=>{a=class extends a{constructor(){super(...arguments);this.displayFilterEnabled=!0;this.displayFilterInfo=null}};c.__decorate([d.property(f)],a.prototype,"displayFilterEnabled",void 0);c.__decorate([d.property(g)],a.prototype,"displayFilterInfo",void 0);return a=c.__decorate([k.subclass("esri.layers.mixins.DisplayFilteredLayer")],
+a)};b.displayFilterEnabledProperty=f;b.displayFilterInfoProperty=g;Object.defineProperty(b,Symbol.toStringTag,{value:"Module"})});

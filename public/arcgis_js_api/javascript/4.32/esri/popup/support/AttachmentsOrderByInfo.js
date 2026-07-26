@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../../chunks/tslib.es6 ../../core/Clonable ../../core/jsonMap ../../core/JSONSupport ../../core/accessorSupport/decorators/property ../../core/has ../../core/Logger ../../core/RandomLCG ../../core/accessorSupport/decorators/subclass".split(" "),function(c,a,b,e,d,h,k,l,f){b=new b.JSONMap({asc:"ascending",desc:"descending"});a=class extends a.ClonableMixin(e){constructor(g){super(g);this.field=null;this.order="ascending"}};c.__decorate([d.property({type:String,json:{write:!0}})],a.prototype,
+"field",void 0);c.__decorate([d.property({type:b.apiValues,json:{type:b.jsonValues,read:b.read,write:b.write}})],a.prototype,"order",void 0);return a=c.__decorate([f.subclass("esri.popup.support.AttachmentsOrderByInfo")],a)});

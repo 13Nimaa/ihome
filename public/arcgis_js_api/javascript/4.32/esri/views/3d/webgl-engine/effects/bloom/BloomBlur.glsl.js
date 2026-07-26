@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../../../../../core/mathUtils ../../core/shaderLibrary/ScreenSpacePass.glsl ../../core/shaderLibrary/shading/Gamma.glsl ../../core/shaderModules/FloatPassUniform ../../core/shaderModules/glsl ../../core/shaderModules/Texture2DPassUniform ../../../../webgl/NoParameters ../../../../webgl/ShaderBuilder ../../../../../chunks/BloomBlur.glsl".split(" "),function(a,c,d,e,f,g,h,k,l,b){a.BloomBlurPassParameters=b.BloomBlurPassParameters;Object.defineProperty(a,"BlurDirection",{enumerable:!0,
+get:()=>b.BlurDirection});a.blurRadiusPresets=b.blurRadiusPresets;a.build=b.build;Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../../../../chunks/tslib.es6 ../../../../core/accessorSupport/decorators/property ../../../../core/has ../../../../core/Logger ../../../../core/RandomLCG ../../../../core/accessorSupport/decorators/enumeration ../../../../core/accessorSupport/decorators/subclass ../../support/sharedTemplateErrors ./TemplatePartBase ./builders/builderUtils".split(" "),function(a,b,d,l,m,n,f,g,h,k,e){a.GroupTemplatePart=class extends k.TemplatePartBase{constructor(c){super(c);this.builderConfig={};this.type=
+"group"}assertIsSupportedPart(){const {builderType:c}=this;if(!e.builderTypesKebabDict.apiValues.includes(c))throw new h.SharedTemplateUnsupportedBuilderError(c);}};b.__decorate([f.enumeration(e.builderTypesKebabDict,{ignoreUnknown:!1,name:"type"})],a.GroupTemplatePart.prototype,"builderType",void 0);b.__decorate([d.property({json:{name:"options"}})],a.GroupTemplatePart.prototype,"builderConfig",void 0);b.__decorate([d.property()],a.GroupTemplatePart.prototype,"type",void 0);a.GroupTemplatePart=b.__decorate([g.subclass("esri.editing.sharedTemplates.templateDefinitions.parts.GroupTemplatePart")],
+a.GroupTemplatePart);Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

@@ -1,0 +1,5 @@
+/*
+All material copyright ESRI, All Rights Reserved, unless otherwise specified.
+See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+*/
+import{d as s}from"../config.js";import{c as e}from"../core/accessorSupport/decorators/subclass.js";import r from"../symbols/PolygonSymbol3D.js";import t from"../symbols/Symbol.js";import{write as o}from"../symbols/support/jsonUtils.js";import{b as i,d as p,s as l}from"./typeUtils.js";const y={types:i,json:{write:{writer:o},origins:{"web-scene":{types:p,write:{writer:o},read:{reader:e({types:p})}}}}},a=s({json:{origins:{"web-scene":{write:{isRequired:!0}}}}},y),m={types:{base:t,key:"type",typeMap:{"simple-fill":l.typeMap["simple-fill"],"picture-fill":l.typeMap["picture-fill"],"polygon-3d":l.typeMap["polygon-3d"],cim:l.typeMap.cim}},json:{write:{writer:o},origins:{"web-scene":{type:r,write:{writer:o}}}}},n={cast:s=>null==s||"string"==typeof s||"number"==typeof s?s:`${s}`,json:{type:String,write:{writer:(s,e)=>{e.value=s?.toString()}}}};export{y as a,m as b,a as r,n as u};

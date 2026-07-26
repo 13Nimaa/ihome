@@ -1,0 +1,8 @@
+/*
+All material copyright ESRI, All Rights Reserved, unless otherwise specified.
+See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+*/
+import{i as s,L as e,h as t,x as r,s as i,S as o}from"./componentsUtils.js";import{i as l}from"./guid.js";import"./assets.js";import"../config.js";import"../core/lang.js";import"../request.js";import"../kernel.js";import"../core/urlUtils.js";import"../core/Error.js";import"./Logger.js";import"../core/JSONSupport.js";import"./tslib.es6.js";import"../core/Accessor.js";import"../core/Handles.js";import"./maybe.js";import"../core/accessorSupport/decorators/subclass.js";import"./metadata.js";import"./utils.js";import"./handleUtils.js";import"./tracking.js";import"./ensureType.js";import"../core/accessorSupport/decorators/property.js";import"./ObservableBase.js";import"../core/scheduling.js";import"../core/promiseUtils.js";import"./persistableUrlUtils.js";
+/*! All material copyright ESRI, All Rights Reserved, unless otherwise specified.
+See https://github.com/Esri/calcite-design-system/blob/dev/LICENSE.md for details.
+v3.0.3 */const a="container",c="selected",p=s`:host{display:flex}.container{display:none;inline-size:var(--calcite-container-size-content-fluid)}:host([selected]) .container{display:block}:host([hidden]){display:none}[hidden]{display:none}`;class n extends e{constructor(){super(...arguments),this.guid=`calcite-carousel-item-${l()}`,this.selected=!1}static{this.properties={label:1,selected:7}}static{this.styles=p}render(){const s=this.el.id||this.guid;return t(this.el,"id",s),r`<div .ariaLabel=${this.label} class=${i({[a]:!0,[c]:this.selected})} role=tabpanel><slot></slot></div>`}}o("calcite-carousel-item",n);export{n as CarouselItem};

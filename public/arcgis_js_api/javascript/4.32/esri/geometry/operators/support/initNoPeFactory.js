@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../../../chunks/Envelope2D ../../../chunks/Geometry ../../../chunks/QuadraticBezier ../../../chunks/Envelope ../../../chunks/Point2D ../../../chunks/ProjectionTransformation ../../../core/unitUtils ../../support/spatialReferenceUtils".split(" "),function(l,m,n,p,q,h,e,g){h.injectNoPe$1(d=>{var a;let b;"number"===typeof d?a=d:b=d;const f={wkid:a,wkt:b};let c;if(b){c=e.isProjectedWKT(b);const k=g.isGeographic(f);if(!c&&!k)throw Error(`Unsupported WKT type: ${b}`);}else c=!g.isGeographic(f);
+a=a&&e.gradGcsIds.has(a)?Math.PI/200:c?e.getMetersPerUnit(f):Math.PI/180;return{isPCS:c,metersOrRadiansPerUnit:a,semiMajor:0,wkidOrWkt:d}})});

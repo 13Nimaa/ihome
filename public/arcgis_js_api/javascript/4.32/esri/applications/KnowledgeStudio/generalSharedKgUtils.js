@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../layers/LinkChartLayer","../../layers/knowledgeGraph/cypherUtils","../../layers/knowledgeGraph/layerUtils","../../layers/knowledgeGraph/supportUtils"],function(b,f,g,e,h){b.extentToInBoundsRings=function(a){return h.utilsExtentToInBoundsRings(a)};b.getBindParametersFromCypherQuery=async function(a){return g.getBindParametersFromCypherQuery(a)};b.getDefaultKnowledgeSublayerLabelingInfos=function(a,c,d){return e.getMapDefaultLabelingInfo(a,c,d)};b.getDefaultLinkChartSublayerLabelingInfos=
+function(a,c,d){return e.getLinkChartDefaultLabelingInfo(a,c,d)};b.newLinkChartLayerWithOptimizedGeometry=function(a){return new f(a)};Object.defineProperty(b,Symbol.toStringTag,{value:"Module"})});

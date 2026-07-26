@@ -1,0 +1,188 @@
+.DastresiMabar {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    height: calc(70px + 150px + 100px);
+    margin: 0 auto;
+    margin-top: 150px;
+    font-family: 'modam';
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.DastresiMabar .title {
+    position: relative;
+    width: 100%;
+    text-align: right;
+    font-family: 'modam';
+    padding-right: 40px;
+    z-index: 0;
+    cursor: pointer;
+}
+
+.DastresiMabar .title::after {
+    position: absolute;
+    content: '';
+    width: 30px;
+    height: 30px;
+    top: calc(50% - 15px);
+    right: 0;
+    border-radius: 50%;
+    background-color: var(--threecolor);
+}
+
+.DastresiMabar .title b {
+    width: fit-content;
+    transition: all .5s;
+    background-color: var(--twocolor);
+    padding: 8px 10px;
+    border-radius: 5px;
+}
+
+.DastresiMabar .title b i {
+    margin-bottom: -10px;
+}
+
+.DastresiMabar p{
+    width: 100%;
+    margin-top: 20px;
+    padding: 0 20px;
+    border-left: 1px solid;
+    border-right: 1px solid;
+    text-align: justify;
+}
+
+
+.DastresiMabar .mabarmap {
+    width: 100%;
+    height: 500px;
+    margin: 0 auto;
+    margin-top: 50px;
+    border-radius: 10px;
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+    background-color: #d6d6dd;
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip a {
+    color: red;
+}
+
+.leaflet-popup-content {
+    width: 150px;
+    color: black;
+    text-align: right;
+    font-family: 'modam';
+}
+
+
+.leaflet-popup-content div {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.leaflet-popup-content span {
+    color: black;
+    text-align: right;
+    font-family: 'modam';
+}
+
+
+
+.line-label div {
+    font-size: 12px;
+    color: black;
+    font-weight: bold;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.7);
+    padding: 2px 5px;
+    border-radius: 3px;
+    pointer-events: none;
+}
+
+
+.poplight {
+    z-index: 99999999999999999999999999999999999;
+    font-family: 'modam';
+    backdrop-filter: blur(20px);
+}
+
+.poplight .popbox{
+    width: 30%;
+}
+
+.poplight .popbox p{
+    text-align: justify;
+}
+
+.poplight .popbox p:nth-child(4){
+    margin-top: -10px;
+}
+
+.poplight .popbox button{
+    width: 100%;
+    height: 45px;
+    font-size: 20px;
+    font-family: 'modam';
+}
+
+/* ========== 📱 موبایل ========== */
+@media only screen and (max-width: 600px) {
+    .DastresiMabar {
+        position: relative;
+        width: 90%;
+        height: 100%;
+        height: calc(70px + 150px + 100px);
+        margin: 0 auto;
+        margin-top: 50px;
+        font-family: 'modam';
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .DastresiMabar .mabarmap {
+        width: 100%;
+        height: 100%;
+        margin: 0 auto;
+        margin-top: 50px;
+        border-radius: 10px;
+    }
+
+    .poplight .popbox{
+        width: 90%;
+    }
+
+}
+
+
+
+/* ========== 💻 تبلت‌ها (کج) — آیپد 11 یا مشابه ========== */
+@media screen and (min-width: 1024px) and (max-width: 1210px) and (orientation: landscape) {
+    .DastresiMabar .mabarmap {
+        width: 100%;
+        height: 130%;
+        margin: 0 auto;
+        margin-top: 50px;
+        border-radius: 10px;
+    }
+}
+
+
+/* ========== 💻 لپ‌تاپ ========== */
+@media screen and (min-width: 1280px) and (max-width: 1440px) {
+    .DastresiMabar{
+        width: 85%;
+    }
+
+    .DastresiMabar .mabarmap {
+        width: 100%;
+        height: 130%;
+        margin: 0 auto;
+        margin-top: 50px;
+        border-radius: 10px;
+    }
+}

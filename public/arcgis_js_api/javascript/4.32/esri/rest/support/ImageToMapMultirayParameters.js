@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../../chunks/tslib.es6 ../../core/Clonable ../../core/JSONSupport ../../core/accessorSupport/decorators/property ../../core/accessorSupport/ensureType ../../core/has ../../core/RandomLCG ../../core/accessorSupport/decorators/subclass ../../core/accessorSupport/decorators/writer ../../geometry/SpatialReference ../../geometry/support/jsonUtils ../../geometry/support/typeUtils".split(" "),function(b,a,e,c,f,q,r,g,h,k,l,m){a=class extends a.ClonableMixin(e){constructor(){super(...arguments);this.geometries=
+[];this.outSpatialReference=this.rasterIds=null}writeGeometries(d,n,t){n.geometries=d?.length?{geometryType:l.getJsonType(d[0]),geometries:d.map(p=>({...p.toJSON(),spatialReference:void 0}))}:null}};b.__decorate([c.property({types:[m.geometryTypes]})],a.prototype,"geometries",void 0);b.__decorate([h.writer("geometries")],a.prototype,"writeGeometries",null);b.__decorate([c.property({type:[f.Integer],json:{write:!0}})],a.prototype,"rasterIds",void 0);b.__decorate([c.property({type:k,json:{name:"outSR",
+write:!0}})],a.prototype,"outSpatialReference",void 0);return a=b.__decorate([g.subclass("esri.rest.support.ImageToMapMultirayParameters")],a)});

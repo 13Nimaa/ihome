@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../../../core/Accessor","../core/shaderLibrary/ShaderOutput"],function(a,f,c){const d={required:[]};c={required:[c.ShaderOutput.Depth]};class e extends f{precompile(b){return!!this.acquireTechniques(b)}consumes(){return d}get usedMemory(){return 0}get isDecoration(){return!1}get running(){return!1}modify(b){}get numGeometries(){return 0}get hasOccludees(){return!1}get hasEmissions(){return!1}forEachGeometry(b){}queryRenderOccludedState(b){return!1}}class g extends e{}class h extends e{}
+a.AsyncRenderPlugin=h;a.ConsumesDepth=c;a.ConsumesNone=d;a.SyncRenderPlugin=g;Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

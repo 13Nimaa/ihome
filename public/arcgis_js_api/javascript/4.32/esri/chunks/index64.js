@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","./componentsUtils","./guid"],function(c,a,e){const f=a.i`:host{display:flex}.container{display:none;inline-size:var(--calcite-container-size-content-fluid)}:host([selected]) .container{display:block}:host([hidden]){display:none}[hidden]{display:none}`;class b extends a.LitElement{constructor(){super(...arguments);this.guid=`calcite-carousel-item-${e.i()}`;this.selected=!1}render(){return a.setAttribute(this.el,"id",this.el.id||this.guid),a.x`<div .ariaLabel=${this.label} class=${a.safeClassMap({container:!0,
+selected:this.selected})} role=tabpanel><slot></slot></div>`}}var d=b;d.properties={label:1,selected:7};d.styles=f;a.S("calcite-carousel-item",b);c.CarouselItem=b;Object.defineProperty(c,Symbol.toStringTag,{value:"Module"})});

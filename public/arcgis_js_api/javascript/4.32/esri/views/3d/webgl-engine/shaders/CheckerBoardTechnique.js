@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("require exports ../core/shaderTechnique/ReloadableShaderModule ../core/shaderTechnique/ShaderTechnique ../lib/OITPass ../lib/OrderIndependentTransparency ../../../../chunks/CheckerBoard.glsl ../../../webgl/renderState".split(" "),function(k,f,l,m,g,b,n,h){class p extends m.ShaderTechnique{constructor(c,a){super(c,a,new l.ReloadableShaderModule(n.CheckerBoard,()=>new Promise((d,e)=>k(["./CheckerBoard.glsl"],d,e))))}initializePipeline(c){const {oitPass:a,transparent:d,polygonOffset:e,output:q}=
+c,r=a===g.OITPass.NONE,t=a===g.OITPass.FrontFace;return h.makePipelineState({blending:d?b.blending(a):null,depthTest:{func:b.oitDepthTest(a)},depthWrite:b.depthWrite(c),drawBuffers:b.getDrawBuffers(a,q),colorWrite:h.defaultColorWrite,polygonOffset:r||t?e?u:null:{factor:-1,units:-25}})}}const u={factor:0,units:-25};f.CheckerBoardTechnique=p;Object.defineProperty(f,Symbol.toStringTag,{value:"Module"})});

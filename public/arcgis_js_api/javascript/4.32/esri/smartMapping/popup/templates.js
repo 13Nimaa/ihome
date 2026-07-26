@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../../core/Error ./classBreaks ./dotDensity ./heatmap ./predominance ./relationship ./simple ./uniqueValues".split(" "),function(e,f,g,h,k,l,m,n,p){e.getTemplates=async function(d){var {layer:c}=d;d=d.renderer??("renderer"in c?c.renderer:void 0);if(!d)throw new f("getTemplates:invalid-parameters","'renderer' or 'layer.renderer' must be provided");const {renderer:a,layer:b}={layer:c,renderer:d};return a?"simple"===a.type?n.getTemplates({renderer:a,layer:b}):"class-breaks"===a.type?
+g.getTemplates({renderer:a,layer:b}):"dot-density"===a.type?h.getTemplates({renderer:a,layer:b}):"heatmap"===a.type?k.getTemplates({renderer:a,layer:b}):"unique-value"===a.type?(c=a.authoringInfo?.type,"predominance"===c?l.getTemplates({renderer:a,layer:b}):"relationship"===c?m.getTemplates({renderer:a,layer:b}):p.getTemplates({renderer:a,layer:b})):null:null};Object.defineProperty(e,Symbol.toStringTag,{value:"Module"})});

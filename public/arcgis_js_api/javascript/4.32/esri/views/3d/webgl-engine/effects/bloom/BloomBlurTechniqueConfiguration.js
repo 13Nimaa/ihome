@@ -1,0 +1,4 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../../../../chunks/tslib.es6","../../core/shaderTechnique/ShaderTechniqueConfiguration","../../../../../chunks/BloomBlur.glsl"],function(a,e,b,c){class d extends b.ShaderTechniqueConfiguration{constructor(){super(...arguments);this.bloomStage=c.BlurDirection.Horizontal}}e.__decorate([b.parameter({count:c.BlurDirection.COUNT})],d.prototype,"bloomStage",void 0);a.BloomBlurTechniqueConfiguration=d;Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

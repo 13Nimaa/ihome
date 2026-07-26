@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../../../../support/elevationInfoUtils","../isSupportedObjectUtils"],function(d,e,b){function f(a){if(a.graphic&&"graphics"!==a.graphic.layer?.type)return{result:b.SupportedObjectResult.GRAPHICS_LAYER_MISSING};if(!a.operations)return{result:b.SupportedObjectResult.GEOMETRY_MISSING};if(e.hasEffectiveFeatureExpressionInfo(a.elevationInfo))return{result:b.SupportedObjectResult.ELEVATION_MODE_UNSUPPORTED};const c=a.operations.data.type;a=a.operations.data.geometry;return"point"===
+c||"mesh"===c||"polyline"===c||"polygon"===c?{result:b.SupportedObjectResult.SUPPORTED,geometry:a}:{result:b.SupportedObjectResult.GEOMETRY_TYPE_UNSUPPORTED}}d.isSupportedObject=function(a){return f(a).result};Object.defineProperty(d,Symbol.toStringTag,{value:"Module"})});

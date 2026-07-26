@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["require","exports","../../../chunks/pe"],function(k,b,g){function l(){return!!f&&g.isLoaded()}let f;b.getNearestCoordinate=function(c,d,a,e,h,m){return f.getNearestCoordinate(c,d,a,e,h,m)};b.getNearestVertex=function(c,d,a){return f.getNearestVertex(c,d,a)};b.getNearestVertices=function(c,d,a,e,h){return f.getNearestVertices(c,d,a,e,h)};b.isLoaded=l;b.load=async function(){if(!l()){const [c,d]=await Promise.all([new Promise((a,e)=>k(["../../../chunks/OperatorProximityGeodesic"],a,e)),(new Promise((a,
+e)=>k(["../../../chunks/ProjectionTransformation"],a,e))).then(a=>a.SpatialReference).then(({injectPe:a})=>a),g.load()]);f=new c.OperatorProximityGeodesic;d(g.pe)}};b.supportsCurves=function(){return f.supportsCurves()};Object.defineProperty(b,Symbol.toStringTag,{value:"Module"})});

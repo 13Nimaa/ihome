@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../core/arrayUtils ../core/mathUtils ../core/unitUtils ../geometry/operators/gx/operatorDensify ../geometry/operators/support/apiConverter".split(" "),function(g,t,n,h,k,e){function p(f,b,a={}){let {maxAngleInDegrees:l=0,maxDeviation:c=0,unit:d}=a;a=e.getSpatialReference(f);d&&(b=h.convertToSpatialReferenceUnit(b,d,a),c&&=h.convertToSpatialReferenceUnit(c,d,a));return e.toGeometry(k.execute(e.fromGeometry(f),b,c,n.deg2rad(l)),a)}function q(f,b,a={}){let {maxAngleInDegrees:l=0,maxDeviation:c=
+0,unit:d}=a;a=f.map(e.fromGeometry);const m=e.getSpatialReference(f);d&&(b=h.convertToSpatialReferenceUnit(b,d,m),c&&=h.convertToSpatialReferenceUnit(c,d,m));return k.executeMany(a,b,c,n.deg2rad(l)).map(u=>e.toGeometry(u,m)).filter(t.isSome)}const r=k.supportsCurves(),v=Object.freeze(Object.defineProperty({__proto__:null,execute:p,executeMany:q,supportsCurves:r},Symbol.toStringTag,{value:"Module"}));g.densifyOperator=v;g.execute=p;g.executeMany=q;g.supportsCurves=r});

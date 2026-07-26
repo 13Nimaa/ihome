@@ -1,0 +1,5 @@
+/*
+All material copyright ESRI, All Rights Reserved, unless otherwise specified.
+See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+*/
+import{_ as s}from"../chunks/tslib.es6.js";import r from"../core/JSONSupport.js";import{property as o}from"../core/accessorSupport/decorators/property.js";import{subclass as e}from"../core/accessorSupport/decorators/subclass.js";import"../core/Accessor.js";import"../core/lang.js";import"../core/Handles.js";import"../chunks/Logger.js";import"../config.js";import"../chunks/maybe.js";import"../chunks/metadata.js";import"../chunks/utils.js";import"../chunks/handleUtils.js";import"../chunks/ObservableBase.js";import"../chunks/tracking.js";import"../core/scheduling.js";import"../core/promiseUtils.js";import"../core/Error.js";import"../chunks/ensureType.js";var t;let i=t=class extends r{constructor(s){super(s),this.visible=!1}clone(){return new t({visible:this.visible})}cloneConstructProperties(){return{visible:this.visible}}};s([o({type:Boolean,json:{default:!1,write:!0}})],i.prototype,"visible",void 0),i=t=s([e("esri.webscene.SlideLegendInfo")],i);const c=i;export{c as default};

@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","./Logger","./MemCache"],function(g,h,f){class k{constructor(a,b){this._cache=a(b,(c,d,e)=>{switch(d){case f.RemoveMode.ALL:return c.forEach(l=>l.dispose()),0;case f.RemoveMode.SOME:return(c=c.shift())?(e-=Math.round(c.cachedMemory),c.dispose()):0<e&&(h.getLogger("esri/core/MemCachePool").warn("Encountered empty MemCachePool with non-zero memory."),e=0),e}})}hitrate(){return this._cache.hitRate}destroy(){this._cache.destroy()}clear(){this._cache.clear()}getSize(a){return this._cache.getSize(a)}pop(a){const b=
+this._cache.peek(a);if(b){var c=b.pop();0<b.length?c&&(b.cachedMemory=this._cache.getSize(a)-Math.round(c.cachedMemory),this._cache.updateSize(a,b)):this._cache.pop(a);return c}}put(a,b,c=f.NoPriority){const d=this._cache.peek(a);d?(d.push(b),d.cachedMemory=this._cache.getSize(a)+Math.round(b.cachedMemory),this._cache.updateSize(a,d)):(b=new m(b),this._cache.put(a,b,c))}}class m extends Array{constructor(a){super();this.item=a;this.cachedMemory=a.cachedMemory;this.push(a)}}g.MemCachePool=k;Object.defineProperty(g,
+Symbol.toStringTag,{value:"Module"})});

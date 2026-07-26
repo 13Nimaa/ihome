@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("require exports ../core/shaderTechnique/ReloadableShaderModule ../core/shaderTechnique/ShaderTechnique ../lib/Material ../../../../chunks/HeatmapDensity.glsl ../../../webgl/renderState".split(" "),function(c,a,d,e,f,g,b){class h extends f.MaterialParameters{constructor(){super(...arguments);this.searchRadius=128;this.resolutionForScale=0}}class k extends e.ShaderTechnique{constructor(l,m){super(l,m,new d.ReloadableShaderModule(g.HeatmapDensity,()=>new Promise((n,p)=>c(["./HeatmapDensity.glsl"],
+n,p))))}initializePipeline(){return b.makePipelineState({blending:b.weightedAdd,colorWrite:b.defaultColorWrite,depthTest:null,depthWrite:null})}destroy(){super.destroy()}}a.HeatmapDensityPassParameters=h;a.HeatmapDensityTechnique=k;Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

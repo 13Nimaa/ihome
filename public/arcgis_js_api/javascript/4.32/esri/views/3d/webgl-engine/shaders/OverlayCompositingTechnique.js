@@ -1,0 +1,4 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["require","exports","../core/shaderTechnique/ReloadableShaderModule","../core/shaderTechnique/ShaderTechnique","../../../../chunks/OverlayCompositing.glsl"],function(b,a,c,d,e){class f extends d.ShaderTechnique{constructor(g,h){super(g,h,new c.ReloadableShaderModule(e.OverlayCompositing,()=>new Promise((k,l)=>b(["./OverlayCompositing.glsl"],k,l))))}}a.OverlayCompositingTechnique=f;Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

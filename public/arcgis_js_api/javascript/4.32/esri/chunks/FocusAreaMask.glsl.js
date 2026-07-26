@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../core/libs/gl-matrix-2/math/mat4 ../core/libs/gl-matrix-2/factories/mat4f64 ../core/libs/gl-matrix-2/factories/vec3f64 ../views/3d/webgl-engine/core/shaderModules/glsl ../views/3d/webgl-engine/core/shaderModules/Matrix4BindUniform ../views/3d/webgl-engine/core/shaderModules/Matrix4DrawUniform ../views/3d/webgl-engine/lib/VertexAttribute ../views/webgl/NoParameters ../views/webgl/ShaderBuilder".split(" "),function(b,h,c,k,e,l,m,n,p,q){function f(){const a=new q.ShaderBuilder;a.attributes.add(n.VertexAttribute.POSITION,
+"vec3");a.outputs.add("fragColor","vec4",0);a.vertex.uniforms.add(new l.Matrix4BindUniform("proj",d=>d.camera.projectionMatrix),new m.Matrix4DrawUniform("view",(d,r)=>h.translate(t,r.camera.viewMatrix,d.origin))).main.add(e.glsl`gl_Position = proj * view * vec4(position, 1.0);`);a.fragment.main.add(e.glsl`fragColor = vec4(1., 0., 0., 1.);`);return a}class g extends p.NoParameters{constructor(){super(...arguments);this.origin=k.ZEROS}}const t=c.create();c=Object.freeze(Object.defineProperty({__proto__:null,
+FocusAreaMaskDrawParameters:g,build:f},Symbol.toStringTag,{value:"Module"}));b.FocusAreaMask=c;b.FocusAreaMaskDrawParameters=g;b.build=f});

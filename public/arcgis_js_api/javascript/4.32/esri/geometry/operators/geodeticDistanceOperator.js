@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["require","exports","../../core/unitUtils","./gx/operatorGeodeticDistance","./support/geodeticCurveType"],function(m,b,n,d,p){function g(){return!!e&&d.isLoaded()}let e,h,k;b.supportsCurves=void 0;b.execute=function(a,f,c={}){const {curveType:q="geodesic",unit:l}=c;c=k(a);(a=d.execute(e(a),e(f),h(c),p.geodeticCurveType[q]))&&l&&(a=n.convertUnit(a,"meters",l));return a};b.isLoaded=g;b.load=async function(){if(!g()){const [a]=await Promise.all([new Promise((f,c)=>m(["./support/apiConverter"],
+f,c)),d.load()]);e=a.fromGeometry;h=a.fromSpatialReference;k=a.getSpatialReference;b.supportsCurves=d.supportsCurves()}};Object.defineProperty(b,Symbol.toStringTag,{value:"Module"})});

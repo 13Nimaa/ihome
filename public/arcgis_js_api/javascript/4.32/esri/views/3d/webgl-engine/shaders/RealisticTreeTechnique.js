@@ -1,0 +1,4 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["require","exports","../core/shaderTechnique/ReloadableShaderModule","./DefaultMaterialTechnique","../../../../chunks/RealisticTree.glsl"],function(b,a,c,d,e){class f extends d.DefaultMaterialTechnique{constructor(g,h){super(g,h,new c.ReloadableShaderModule(e.RealisticTree,()=>new Promise((k,l)=>b(["./RealisticTree.glsl"],k,l))));this.type="RealisticTreeTechnique"}}a.RealisticTreeTechnique=f;Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../../chunks/tslib.es6 ../../core/object ../../core/accessorSupport/decorators/property ../../core/has ../../core/Logger ../../core/RandomLCG ../../core/accessorSupport/decorators/subclass ../support/OrderByInfo".split(" "),function(b,e,m,n,r,t,u,p,f){function g(a,c,d){if(!a)return null;a=a.find(h=>!!h.field);if(!a)return null;c=new f;c.read(a,d);return[c]}function k(a,c,d,h){(a=a.find(q=>!!q.field))&&m.setDeepValue(d,[a.toJSON()],c)}const l={type:[f],json:{origins:{"web-scene":{write:!1,
+read:!1}},name:"layerDefinition.orderBy",read:{reader:g},write:{writer:k}}};b.OrderedLayer=a=>{a=class extends a{constructor(){super(...arguments);this.orderBy=null}};e.__decorate([n.property(l)],a.prototype,"orderBy",void 0);return a=e.__decorate([p.subclass("esri.layers.mixins.OrderedLayer")],a)};b.orderByProperty=l;b.readOrderByInfos=g;b.writeOrderByInfos=k;Object.defineProperty(b,Symbol.toStringTag,{value:"Module"})});

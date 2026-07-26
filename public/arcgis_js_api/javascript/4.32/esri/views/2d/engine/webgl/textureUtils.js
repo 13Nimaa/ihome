@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../../../../core/has ../../../../core/RandomLCG ../../../../core/Logger ../../../webgl/checkWebGLError ../../../webgl/enums ../../../webgl/FramebufferObject ../../../webgl/GLObjectType ../../../webgl/Texture ../../../webgl/TextureDescriptor".split(" "),function(c,h,k,l,m,n,p,q,d,e){c.createTexture=function(f,a,g){const b=new e.TextureDescriptor(a.width,a.height);b.dataType=a.dataType;a.depth&&(b.depth=a.depth);a.flipped&&(b.flipped=a.flipped);a.hasMipmap&&(b.hasMipmap=a.hasMipmap);
+b.internalFormat=a.internalFormat;a.isImmutable&&(b.isImmutable=a.isImmutable);a.isOpaque&&(b.isOpaque=a.isOpaque);a.maxAnisotropy&&(b.maxAnisotropy=a.maxAnisotropy);b.pixelFormat=a.pixelFormat;a.preMultiplyAlpha&&(b.preMultiplyAlpha=a.preMultiplyAlpha);a.samplingMode&&(b.samplingMode=a.samplingMode);a.target&&(b.target=a.target);b.uniform=a.uniform;a.unpackAlignment&&(b.unpackAlignment=a.unpackAlignment);a.wrapMode&&(b.wrapMode=a.wrapMode);return new d.Texture(f,b,g)};Object.defineProperty(c,Symbol.toStringTag,
+{value:"Module"})});

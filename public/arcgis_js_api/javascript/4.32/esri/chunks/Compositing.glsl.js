@@ -1,0 +1,9 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../views/3d/webgl-engine/core/shaderLibrary/ScreenSpacePass.glsl ../views/3d/webgl-engine/core/shaderLibrary/output/ReadDepth.glsl ../views/3d/webgl-engine/core/shaderLibrary/util/RgbaFloatEncoding.glsl ../views/3d/webgl-engine/core/shaderModules/Float2BindUniform ../views/3d/webgl-engine/core/shaderModules/FloatPassUniform ../views/3d/webgl-engine/core/shaderModules/glsl ../views/3d/webgl-engine/core/shaderModules/Texture2DPassUniform ../views/3d/webgl-engine/shaders/CompositingTechniqueConfiguration ../views/webgl/NoParameters ../views/webgl/ShaderBuilder".split(" "),
+function(c,l,m,n,p,q,d,r,t,e,u){function g(f){const a=new u.ShaderBuilder;a.include(l.ScreenSpacePass);a.fragment.uniforms.add(new r.Texture2DPassUniform("tex",b=>b.texture));f.hasOpacityFactor&&a.fragment.uniforms.add(new q.FloatPassUniform("opacity",b=>b.opacity));const h=f.blitMode===t.BlitMode.Depth;h&&(a.fragment.uniforms.add(new p.Float2BindUniform("nearFar",b=>b.camera.nearFar)),a.fragment.include(m.ReadDepth),a.fragment.include(n.RgbaFloatEncoding));a.fragment.main.add(d.glsl`
+    ${h?d.glsl`
+          float normalizedLinearDepth = (-linearDepthFromTexture(tex, uv) - nearFar[0]) / (nearFar[1] - nearFar[0]);
+          fragColor = float2rgba(normalizedLinearDepth);`:d.glsl`
+          fragColor = texture(tex, uv) ${f.hasOpacityFactor?"* opacity":""};`}`);return a}class k extends e.NoParameters{constructor(){super(...arguments);this.opacity=1}}e=Object.freeze(Object.defineProperty({__proto__:null,CompositingPassParameters:k,build:g},Symbol.toStringTag,{value:"Module"}));c.Compositing=e;c.CompositingPassParameters=k;c.build=g});

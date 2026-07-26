@@ -1,0 +1,220 @@
+footer {
+    width: 100%;
+    height: 400px;
+    margin-top: 200px;
+    background-color: var(--twocolor);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    font-family: 'modam';
+    flex-wrap: wrap;
+}
+
+footer section {
+    width: 25%;
+    height: 80%;
+    text-align: right;
+}
+
+footer .info #logo {
+    width: 150px;
+    filter: drop-shadow(0px 0px 5px var(--boxshadow));
+}
+
+footer .info h2 {
+    font-size: 35px;
+}
+
+footer .info p {
+    font-size: 25px;
+    font-weight: 100;
+    opacity: 60%;
+}
+
+footer .info #enemad {
+    width: 150px;
+}
+
+footer .links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+footer .links h3 {
+    font-size: 25px;
+    border-right: 5px solid;
+    padding-right: 10px;
+    border-radius: 4px;
+}
+
+footer .links a {
+    font-size: 20px;
+    text-decoration: none;
+    color: var(--sevencolor);
+    transition: all .5s;
+}
+
+footer .links a:hover {
+    color: var(--fivecolor);
+}
+
+footer .search .search_box {
+    position: relative;
+    width: 80%;
+    height: 50px;
+    margin: 0 auto;
+}
+
+footer .search .search_box input {
+    width: 100%;
+    height: 100%;
+    font-family: 'modam';
+    padding: 0 10px;
+    background-color: transparent;
+    border: 1px solid;
+    color: var(--sevencolor);
+    border-radius: 999px;
+}
+
+footer .search .search_box i {
+    position: absolute;
+    width: 50px;
+    height: 100%;
+    top: 0;
+    left: 0;
+    border-radius: 50%;
+    color: var(--sevenhover);
+    background-color: var(--sevencolor);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+footer .search p {
+    font-size: 25px;
+    font-weight: 100;
+    margin-top: 50px;
+    text-align: center;
+}
+
+footer .search p#hoghogh {
+    font-size: 15px;
+}
+
+footer .search .sociaol {
+    width: 80%;
+    height: 50px;
+    margin: 50px auto 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+footer .search .sociaol a {
+    width: 50px;
+    height: 50px;
+    text-decoration: none;
+    color: var(--sevencolor);
+    font-size: 25px;
+    border-radius: 50%;
+    border: 10px solid transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all .5s;
+    font-weight: 100;
+}
+
+footer .search .sociaol a:hover {
+    border: 1px solid var(--sevencolor);
+}
+
+/* 📱 Mobile */
+@media only screen and (max-width: 600px) {
+    footer {
+        flex-direction: column;
+        height: fit-content !important;
+        padding: 20px 0;
+    }
+
+    footer section {
+        width: 90%;
+        height: auto;
+    }
+
+    footer .info {
+        text-align: center;
+    }
+
+    footer .links {
+        display: none;
+    }
+
+    footer .search .search_box {
+        width: 100%;
+    }
+}
+
+/* 📲 Tablet Portrait (iPad 834px) */
+@media screen and (min-width: 834px) and (max-width: 834px) and (orientation: portrait) {
+    footer {
+        flex-direction: column;
+        height: fit-content !important;
+        padding: 20px 0;
+    }
+
+    footer section {
+        width: 90%;
+    }
+
+    footer .info {
+        text-align: center;
+    }
+
+    footer .links {
+        display: none;
+    }
+
+    footer .search .search_box {
+        width: 50%;
+    }
+}
+
+/* 💻 Tablet Landscape (iPad Pro 11”) */
+@media screen and (min-width: 1194px) and (max-width: 1194px) and (orientation: landscape) {
+    footer {
+        width: 100%;
+        padding: 20px 0;
+    }
+
+    footer section {
+        width: 30%;
+    }
+}
+
+/* 💼 Laptop/Desktop (1024px–1440px) */
+@media screen and (min-width: 1024px) and (max-width: 1440px) {
+    footer {
+        width: 100%;
+        padding: 40px 0;
+        height: auto;
+        gap: 40px;
+    }
+
+    footer section {
+        width: 30%;
+    }
+
+    footer .search .search_box {
+        width: 70%;
+    }
+
+    footer .search .sociaol {
+        justify-content: start;
+    }
+}

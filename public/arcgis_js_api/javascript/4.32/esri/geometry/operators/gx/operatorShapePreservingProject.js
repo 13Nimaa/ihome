@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["require","exports","../../../chunks/SimpleGeometryCursor","../../../chunks/pe"],function(k,d,p,l){function n(){return!!e&&l.isLoaded()}let e,m;d.execute=function(c,f,g,a){return e.execute(c,f,g,a,null)};d.executeMany=function(c,f,g,a){let b=null,h=new m;for(const q of c)q.queryEnvelope(h),b?b.merge(h):(b=h,h=new m);c=e.executeMany(new p.SimpleGeometryCursor(c),b,f,g,a,null);return Array.from(c)};d.isLoaded=n;d.load=async function(){if(!n()){const [c,f,g]=await Promise.all([new Promise((a,
+b)=>k(["../../../chunks/OperatorShapePreservingProject"],a,b)),(new Promise((a,b)=>k(["../../../chunks/Envelope"],a,b))).then(a=>a.Envelope$1).then(({Envelope:a})=>a),(new Promise((a,b)=>k(["../../../chunks/ProjectionTransformation"],a,b))).then(a=>a.SpatialReference).then(({injectPe:a})=>a),l.load()]);e=new c.OperatorShapePreservingProject;m=f;g(l.pe)}};d.supportsCurves=function(){return e.supportsCurves()};Object.defineProperty(d,Symbol.toStringTag,{value:"Module"})});

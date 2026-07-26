@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../../../core/MapUtils","../../../../geometry/Extent"],function(b,f,g){function e(a){return"point"===a.type}b.calculateExtent=function(a){let d=null;for(const c of a)c.graphic.geometry&&(a=c.graphic.geometry,a=e(a)?new g({spatialReference:a.spatialReference,xmin:a.x,xmax:a.x,ymax:a.y,ymin:a.y}):a.extent,d=null==d?a?.clone():d.union(a.extent));return d};b.groupEditsByLayer=function(a){const d=new Map;for(const c of a)f.getOrCreateMapValue(d,c.id,()=>({addFeatures:[],id:c.id,identifierFields:{globalIdField:c.layer.globalIdField,
+objectIdField:c.layer.objectIdField}})).addFeatures?.push(c.graphic);return[...d.values()]};b.isPoint=e;b.isPolygon=function(a){return"polygon"===a.type};b.isPolyline=function(a){return"polyline"===a.type};b.isRadial=function(a){return!!a&&"radial"===a.type};b.maxDigitizingDisplayEdits=100;Object.defineProperty(b,Symbol.toStringTag,{value:"Module"})});

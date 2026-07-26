@@ -1,0 +1,4 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports"],function(a){a.TrackPart=void 0;var b=a.TrackPart||(a.TrackPart={});b[b.TrackLine=0]="TrackLine";b[b.LatestObservation=1]="LatestObservation";b[b.PreviousObservation=2]="PreviousObservation";a.defaultStreamIdField="__esri_stream_id__";a.esriTimestamp="__esri_timestamp__";a.externalTrackLineOidPrefix="__esri_track_line__";a.internalTimeReceivedField="__esri_time_received__";a.internalTrackPartField="__esri_track_part__";Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

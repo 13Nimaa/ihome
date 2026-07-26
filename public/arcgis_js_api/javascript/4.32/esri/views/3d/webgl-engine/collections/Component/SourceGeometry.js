@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../../support/buffer/InterleavedLayout","../../core/shaderLibrary/attributes/TextureCoordinateAttribute.glsl","../../lib/VertexAttribute","../../../../webgl/NoParameters"],function(d,h,g,b,k){class l extends k.NoParameters{constructor(e,c,f,a,m){super();this.colors=e;this.textureCoordinates=c;this.hasNormals=f;this.shadeNormals=a;this.applySSAO=m}}d.GeometryParameters=l;d.createVertexBufferLayout=function({hasNormals:e,textureCoordinates:c,colors:f}){const a=h.newLayout().vec3f(b.VertexAttribute.POSITION);
+e&&a.vec2i16(b.VertexAttribute.NORMALCOMPRESSED,{glNormalized:!0});c===g.TextureCoordinateType.Default?a.vec2f(b.VertexAttribute.UV0):c===g.TextureCoordinateType.Atlas&&(a.vec2f(b.VertexAttribute.UV0),a.vec4u16(b.VertexAttribute.UVREGION,{glNormalized:!0}));f&&a.vec4u8(b.VertexAttribute.COLOR,{glNormalized:!0});return a};Object.defineProperty(d,Symbol.toStringTag,{value:"Module"})});

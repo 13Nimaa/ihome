@@ -1,0 +1,4 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports"],function(c){c.getAssociationTitle=function(b,d,a){({associationType:b}=b);switch(b){case "attachment":return"to"===d?a.attachment:a.structure;case "containment":return"to"===d?a.content:a.container;case "junction-edge-from-connectivity":case "junction-edge-to-connectivity":case "junction-edge-midspan-connectivity":case "junction-junction-connectivity":case "connectivity":return a.connectivity}};Object.defineProperty(c,Symbol.toStringTag,{value:"Module"})});

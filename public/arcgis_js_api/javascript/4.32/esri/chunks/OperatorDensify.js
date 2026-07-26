@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","./SimpleGeometryCursor","./Geometry","./QuadraticBezier"],function(h,k,l,g){var m=g.Densificator;class n extends k.GeometryCursor{constructor(a,b,c,d,e,f){super();this.m_densificator=new m(b,c,d,f,!1,e);this.m_index=-1;this.m_inputGeoms=a}tock(){return!0}getRank(){return 1}next(){let a=null;for(;a=this.m_inputGeoms.next();)return l.throwIfMesh(a),this.m_index=this.m_inputGeoms.getGeometryID(),this.densify(a);return null}getGeometryID(){return this.m_index}densify(a){return this.m_densificator.densify(a)}}
+class p{getOperatorType(){return 10202}accelerateGeometry(a,b,c){return!1}canAccelerateGeometry(a){return!1}supportsCurves(){return!0}executeMany(a,b,c,d,e,f=12E3){return new n(a,b,c,d,f,e)}execute(a,b,c,d,e,f=12E3){return g.densify(a,b,c,d,e,f)}}h.OperatorDensify=p});

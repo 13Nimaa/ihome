@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","./typedArrayUtil"],function(d,m){function h(a){return 32+a.length}function k(a){if(!a)return 0;if("number"===typeof a[0])return l(a);if(Array.isArray(a)){var b=a.length;if(0===b||"number"===typeof a[0])a=e(a,8);else{var c=16;for(let f=0;f<b;f++)c+=g(a[f]);a=c}return a}c=32;for(b in a)a.hasOwnProperty(b)&&(c+=g(a[b]));return c}function g(a,b=!0){switch(typeof a){case "object":return b?k(a):32;case "string":return h(a);case "number":return 16;case "boolean":return 4;default:return 8}}
+function l(...a){return a.reduce((b,c)=>b+(c?m.isTypedArray(c)?c.byteLength+145:Array.isArray(c)?e(c,16):0:0),0)}function e(a,b){return 16+a.length*b}d.baseArrayMemory=16;d.baseObjectMemory=32;d.baseTypedArrayMemory=145;d.estimateAttributesMemory=function(a){if(!a)return 0;let b=32;for(const c in a)a.hasOwnProperty(c)&&(b+=g(a[c],!1));return b};d.estimateFixedArrayMemory=e;d.estimateNestedObjectMemory=k;d.estimateNumberArrayMemory=l;d.estimateNumberMemory=16;d.estimateStringMemory=h;Object.defineProperty(d,
+Symbol.toStringTag,{value:"Module"})});

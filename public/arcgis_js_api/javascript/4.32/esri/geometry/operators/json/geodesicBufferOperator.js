@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("require exports ../../../core/arrayUtils ../../../core/unitUtils ../gx/operatorGeodesicBuffer ../support/geodeticCurveType".split(" "),function(v,e,w,g,h,q){function r(){return!!k&&h.isLoaded()}let k,t,l;e.execute=function(a,b,c={}){let {curveType:m="geodesic",maxDeviation:d=NaN,unit:f}=c;f&&(b=g.convertUnit(b,f,"meters"),d&&=g.convertUnit(d,f,"meters"));a=t(a);c=a.getSpatialReference();return l(h.execute(a.getGeometry(),c,q.geodeticCurveType[m],b,d),c)};e.executeMany=function(a,b,c={}){let {curveType:m=
+"geodesic",maxDeviation:d=NaN,union:f=!1,unit:n}=c;n&&(b=b.map(p=>g.convertUnit(p,n,"meters")),d&&=g.convertUnit(d,n,"meters"));const [x,u]=k(a);return h.executeMany(x,u,q.geodeticCurveType[m],b,d,f).map(p=>l(p,u)).filter(w.isSome)};e.isLoaded=r;e.load=async function(){if(!r()){const [a]=await Promise.all([new Promise((b,c)=>v(["../support/jsonConverter"],b,c)),h.load()]);k=a.fromGeometries;t=a.fromGeometry;l=a.toGeometry}};Object.defineProperty(e,Symbol.toStringTag,{value:"Module"})});

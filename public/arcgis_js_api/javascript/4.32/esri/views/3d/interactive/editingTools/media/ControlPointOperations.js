@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../../../interactive/editGeometry/EditGeometryOperations","../../../../interactive/editGeometry/interfaces","../../../../interactive/editGeometry/operations/UpdateVertices"],function(d,e,f,g){class h extends e.EditGeometryOperations{constructor(a,b,c){super(a,b);this._updateControlPoints=c;this.editSourcePoints=!1}updateVertices(a,b,c=f.AccumulationBehavior.ACCUMULATE_STEPS){return this._apply(new k(this.data,a,b,this.editSourcePoints,this._updateControlPoints),c)}}class k extends g.UpdateVertices{constructor(a,
+b,c,l,m){super(a,b,c);this._editSourcePoints=l;this._updateControlPoints=m}_notifyChanges(a){super._notifyChanges(a);this._updateControlPoints(this._editSourcePoints)}canAccumulate(a){return this._editSourcePoints===a._editSourcePoints&&super.canAccumulate(a)}}d.ControlPointOperations=h;Object.defineProperty(d,Symbol.toStringTag,{value:"Module"})});

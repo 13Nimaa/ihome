@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports"],function(c){c.getAssociationsTableFields=function(b){const a=b?.fieldsIndex;return{fromNetworkSourceId:a?.get("fromnetworksourceid")?.name??"fromnetworksourceid",fromGlobalId:a?.get("fromglobalid")?.name??"fromglobalid",fromTerminalId:a?.get("fromterminalid")?.name??"fromterminalid",toNetworkSourceId:a?.get("tonetworksourceid")?.name??"tonetworksourceid",toGlobalId:a?.get("toglobalid")?.name??"toglobalid",toTerminalId:a?.get("toterminalid")?.name??"toterminalid",status:a?.get("status")?.name??
+"status",associationType:a?.get("associationtype")?.name??"associationtype",isContentVisible:a?.get("iscontentvisible")?.name??"iscontentvisible",percentAlong:a?.get("percentalong")?.name??"percentalong",globalId:a?.get(b?.globalIdField??"globalid")?.name??"globalid"}};c.getUtilityNetworkFields=function(b,a){if("feature"!==a.type&&"subtype-group"!==a.type||!a.url)return[];b="utilityNetworks"in b.map?b.map.utilityNetworks??[]:[];for(var d of b)if(d.isUtilityLayer(a))return d=a.fieldsIndex.get("assetgroup"),
+a=a.fieldsIndex.get("assettype"),[d?.name,a?.name].filter(e=>null!=e);return[]};Object.defineProperty(c,Symbol.toStringTag,{value:"Module"})});

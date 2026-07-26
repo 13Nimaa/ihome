@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../core/arrayUtils","../core/unitUtils","../geometry/operators/gx/operatorGeneralize","../geometry/operators/support/apiConverter"],function(f,q,k,g,c){function l(d,b,a={}){const {removeDegenerateParts:h=!1,unit:e}=a;a=c.getSpatialReference(d);e&&(b=k.convertToSpatialReferenceUnit(b,e,a));return c.toGeometry(g.execute(c.fromGeometry(d),b,h),a)}function m(d,b,a={}){const {removeDegenerateParts:h=!1,unit:e}=a;a=d.map(c.fromGeometry);const n=c.getSpatialReference(d);e&&(b=k.convertToSpatialReferenceUnit(b,
+e,n));return g.executeMany(a,b,h).map(r=>c.toGeometry(r,n)).filter(q.isSome)}const p=g.supportsCurves(),t=Object.freeze(Object.defineProperty({__proto__:null,execute:l,executeMany:m,supportsCurves:p},Symbol.toStringTag,{value:"Module"}));f.execute=l;f.executeMany=m;f.generalizeOperator=t;f.supportsCurves=p});

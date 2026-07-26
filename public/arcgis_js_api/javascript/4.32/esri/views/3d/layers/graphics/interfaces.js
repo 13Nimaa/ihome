@@ -1,0 +1,4 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports"],function(b){b.ApplyRendererDiffResult=void 0;(function(a){a[a.RecreateSymbol=0]="RecreateSymbol";a[a.RecreateGraphics=1]="RecreateGraphics";a[a.FastUpdate=2]="FastUpdate"})(b.ApplyRendererDiffResult||(b.ApplyRendererDiffResult={}));b.FastUpdateStatus=void 0;(function(a){a[a.Slow=0]="Slow";a[a.Fast=1]="Fast";a[a.Mixed=2]="Mixed";a[a.Loading=3]="Loading";a[a.Undefined=4]="Undefined"})(b.FastUpdateStatus||(b.FastUpdateStatus={}));Object.defineProperty(b,Symbol.toStringTag,{value:"Module"})});

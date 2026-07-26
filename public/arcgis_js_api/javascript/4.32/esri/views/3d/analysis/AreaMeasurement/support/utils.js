@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../../../../core/has","../../../../../core/quantityUtils","../../../../../core/unitUtils"],function(c,h,d,e){function f(a,b){b=g(b);return e.adaptiveLengthUnit(a.value,a.unit,b)}function g(a){switch(a){case "metric":return"metric";case "imperial":return"imperial";case "square-inches":return"inches";case "square-feet":return"feet";case "square-yards":return"yards";case "square-miles":return"miles";case "square-nautical-miles":return"nautical-miles";case "square-us-feet":return"us-feet";
+case "square-millimeters":return"millimeters";case "square-centimeters":return"centimeters";case "square-decimeters":return"decimeters";case "square-meters":return"meters";case "square-kilometers":return"kilometers";case "acres":return"imperial";case "ares":case "hectares":return"metric"}throw Error("unhandled area unit");}c.deriveLengthUnitFromAreaUnit=g;c.preferredLengthUnit=f;c.toPreferredAreaUnit=function(a,b){return d.toUnit(a,e.adaptiveAreaUnit(a.value,a.unit,b))};c.toPreferredLengthUnit=function(a,
+b){return d.toUnit(a,f(a,b))};Object.defineProperty(c,Symbol.toStringTag,{value:"Module"})});

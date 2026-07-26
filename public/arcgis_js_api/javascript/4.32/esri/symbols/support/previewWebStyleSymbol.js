@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../request","../../core/screenUtils","./previewUtils","./webStyleAcceptedFormats"],function(f,h,g,k,l){f.previewWebStyleSymbol=async function(b,a,d){var c=b.thumbnail?.url;if(c){a=(await h(c,{responseType:"image"})).data;var e=!/\\.svg$/i.test(a.src)&&d?.disableUpsampling;b=Math.max(a.width,a.height);c=null!=d?.maxSize?g.pt2px(d.maxSize):k.SymbolSizeDefaults.maxSize;e&&(c=Math.min(b,c));e="number"===typeof d?.size?d?.size:null;c=Math.min(c,null!=e?g.pt2px(e):b);c!==b&&(b=0!==
+a.width&&0!==a.height?a.width/a.height:1,1<=b?(a.width=c,a.height=c/b):(a.width=c*b,a.height=c));return d?.node?(d.node.appendChild(a),d.node):a}return(b=await b.fetchSymbol({acceptedFormats:l.defaultAcceptedFormats}))?a(b,d):null};Object.defineProperty(f,Symbol.toStringTag,{value:"Module"})});

@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../../chunks/tslib.es6 ../../core/jsonMap ../../core/JSONSupport ../../core/lang ../../core/accessorSupport/decorators/property ../../core/has ../../core/Logger ../../core/accessorSupport/decorators/subclass ../../geometry/Extent".split(" "),function(b,c,a,f,d,l,m,g,h){var e;c=new c.JSONMap({upperLeft:"upper-left",lowerLeft:"lower-left"});a=e=class extends a{constructor(k){super(k);this.extent=null;this.mode="view";this.originPosition="upper-left";this.tolerance=1}clone(){return new e(f.clone({extent:this.extent,
+mode:this.mode,originPosition:this.originPosition,tolerance:this.tolerance}))}};b.__decorate([d.property({type:h,json:{write:{overridePolicy(){return{enabled:"view"===this.mode}}}}})],a.prototype,"extent",void 0);b.__decorate([d.property({type:["view","edit"],json:{write:!0}})],a.prototype,"mode",void 0);b.__decorate([d.property({type:String,json:{read:c.read,write:c.write}})],a.prototype,"originPosition",void 0);b.__decorate([d.property({type:Number,json:{write:{overridePolicy(){return{enabled:"view"===
+this.mode}}}}})],a.prototype,"tolerance",void 0);return a=e=b.__decorate([g.subclass("esri.rest.support.QuantizationParameters")],a)});

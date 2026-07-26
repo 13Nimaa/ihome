@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../../chunks/tslib.es6 ../../Color ../../core/accessorSupport/decorators/property ../../core/has ../../core/Logger ../../core/RandomLCG ../../core/accessorSupport/decorators/enumeration ../../core/accessorSupport/decorators/subclass ../../symbols/support/materialUtils ./Background".split(" "),function(b,d,e,a,m,n,f,g,h,k){var c;a=c=class extends k{constructor(l){super(l);this.type="color";this.color=new d([0,0,0,1])}clone(){return new c(this.cloneProperties())}cloneProperties(){return{color:this.color.clone()}}};
+b.__decorate([f.enumeration({color:"color"},{readOnly:!0})],a.prototype,"type",void 0);b.__decorate([e.property(h.colorAndTransparencyProperty({nonNullable:!0}))],a.prototype,"color",void 0);return a=c=b.__decorate([g.subclass("esri.webscene.background.ColorBackground")],a)});

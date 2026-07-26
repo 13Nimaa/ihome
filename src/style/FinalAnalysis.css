@@ -1,0 +1,234 @@
+.FinalAnalysis {
+  width: 100%;
+  padding: 2rem;
+  background-color: var(--glasscolor);
+  border-radius: 12px;
+  direction: rtl;
+  transition: all 0.3s ease;
+}
+
+.FinalAnalysis .title {
+  position: relative;
+  text-align: right;
+  font-family: 'modam';
+  padding-right: 40px;
+  margin-bottom: 1.5rem;
+  color: var(--sevencolor);
+  font-size: 1.3rem;
+}
+
+.FinalAnalysis .title::after {
+  position: absolute;
+  content: '';
+  width: 30px;
+  height: 30px;
+  top: calc(50% - 15px);
+  right: 0;
+  border-radius: 50%;
+  background-color: var(--threecolor);
+  transition: all 0.3s ease;
+}
+
+.FinalAnalysis:hover .title::after {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px var(--threecolor);
+}
+
+.analysis-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.analysis-section {
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.analysis-section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.8rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.section-header i {
+  font-size: 1.8rem;
+  color: var(--threecolor);
+}
+
+.section-header h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: var(--sevencolor);
+  font-weight: bold;
+}
+
+.analysis-section p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--sevencolor);
+  opacity: 0.9;
+}
+
+.recommendations {
+  background-color: rgba(var(--onecolor-rgb), 0.05);
+  border: 1px solid rgba(var(--onecolor-rgb), 0.1);
+}
+
+.recommendations .section-header i {
+  color: var(--onecolor);
+}
+
+.analysis-disclaimer {
+  margin-top: 2rem;
+  padding: 1.2rem;
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.analysis-disclaimer i {
+  font-size: 1.5rem;
+  color: var(--threecolor);
+  margin-top: 0.2rem;
+}
+
+.analysis-disclaimer p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--sevencolor);
+  opacity: 0.8;
+}
+
+/* استایل‌های اسکلتون لودینگ */
+.analysis-loading {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.analysis-loading .skeleton-box {
+  height: 150px;
+  border-radius: 12px;
+  background-color: rgba(255, 255, 255, 0.05);
+  position: relative;
+  overflow: hidden;
+}
+
+.analysis-loading .skeleton-box::after {
+  position: absolute;
+  content: '';
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+  animation: loading 1.5s infinite;
+}
+
+@keyframes loading {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* پاسخگویی */
+@media (max-width: 768px) {
+  .FinalAnalysis {
+    padding: 1.5rem;
+  }
+  
+  .FinalAnalysis .title {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .analysis-section {
+    padding: 1.2rem;
+  }
+  
+  .section-header i {
+    font-size: 1.5rem;
+  }
+  
+  .section-header h3 {
+    font-size: 1.1rem;
+  }
+  
+  .analysis-section p {
+    font-size: 0.95rem;
+  }
+  
+  .analysis-disclaimer {
+    padding: 1rem;
+  }
+  
+  .analysis-disclaimer p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .FinalAnalysis {
+    padding: 1rem;
+  }
+  
+  .FinalAnalysis .title {
+    font-size: 1.1rem;
+  }
+  
+  .FinalAnalysis .title::after {
+    width: 25px;
+    height: 25px;
+    top: calc(50% - 12px);
+  }
+  
+  .analysis-section {
+    padding: 1rem;
+  }
+  
+  .section-header {
+    margin-bottom: 0.8rem;
+    padding-bottom: 0.6rem;
+  }
+  
+  .section-header i {
+    font-size: 1.3rem;
+  }
+  
+  .section-header h3 {
+    font-size: 1rem;
+  }
+  
+  .analysis-section p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+  
+  .analysis-disclaimer i {
+    font-size: 1.2rem;
+  }
+  
+  .analysis-disclaimer p {
+    font-size: 0.85rem;
+  }
+}

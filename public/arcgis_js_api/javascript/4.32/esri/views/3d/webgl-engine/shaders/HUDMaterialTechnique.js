@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("require exports ../core/shaderLibrary/ShaderOutput ../core/shaderTechnique/ReloadableShaderModule ../core/shaderTechnique/ShaderTechnique ../lib/OITPass ../lib/OrderIndependentTransparency ../../../../chunks/HUDMaterial.glsl ../../../webgl/enums ../../../webgl/renderState".split(" "),function(q,k,l,r,t,m,n,u,e,c){class v extends t.ShaderTechnique{constructor(b,a){super(b,a,new r.ReloadableShaderModule(u.HUDMaterial,()=>new Promise((f,d)=>q(["./HUDMaterial.glsl"],f,d))));this.primitiveType=
+a.occlusionPass?e.PrimitiveType.POINTS:e.PrimitiveType.TRIANGLES}initializePipeline(b){const {oitPass:a,hasPolygonOffset:f,draped:d,output:g,depthTestEnabled:p,occlusionPass:w}=b;b=a===m.OITPass.NONE;var h=a===m.OITPass.ColorAlpha;const x=g===l.ShaderOutput.Highlight;h=p&&!d&&!h&&!w&&!x;return c.makePipelineState({blending:l.isColorOrColorEmission(g)?b?c.blendWithPremultipliedAlpha:n.oitBlending(a):null,depthTest:p&&!d?{func:e.CompareFunction.LEQUAL}:null,depthWrite:h?c.defaultDepthWrite:null,drawBuffers:n.getDrawBuffers(a,
+g),colorWrite:c.defaultColorWrite,polygonOffset:f?y:null})}}const y={factor:0,units:-4};k.HUDMaterialTechnique=v;Object.defineProperty(k,Symbol.toStringTag,{value:"Module"})});

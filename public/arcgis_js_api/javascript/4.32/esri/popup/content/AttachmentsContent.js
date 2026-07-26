@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../../chunks/tslib.es6 ../../core/Clonable ../../core/accessorSupport/decorators/property ../../core/has ../../core/Logger ../../core/RandomLCG ../../core/accessorSupport/decorators/subclass ./Content ../support/AttachmentsOrderByInfo".split(" "),function(b,a,c,h,k,l,d,e,f){a=class extends a.ClonableMixin(e){constructor(g){super(g);this.description=null;this.displayType="auto";this.title=this.orderByFields=null;this.type="attachments"}};b.__decorate([c.property({type:String,json:{write:!0}})],
+a.prototype,"description",void 0);b.__decorate([c.property({type:["auto","preview","list"],json:{write:!0}})],a.prototype,"displayType",void 0);b.__decorate([c.property({type:[f],json:{write:!0}})],a.prototype,"orderByFields",void 0);b.__decorate([c.property({type:String,json:{write:!0}})],a.prototype,"title",void 0);b.__decorate([c.property({type:["attachments"],readOnly:!0,json:{read:!1,write:{isRequired:!0}}})],a.prototype,"type",void 0);return a=b.__decorate([d.subclass("esri.popup.content.AttachmentsContent")],
+a)});

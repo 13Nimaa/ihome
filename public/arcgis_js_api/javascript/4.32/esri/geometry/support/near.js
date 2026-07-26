@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../core/Error","../../core/libs/gl-matrix-2/math/vec2","../Point","./coordsUtils"],function(h,p,q,r,t){h.nearestCoordinate=function(a,b){const {spatialReference:u}=b;b=[b.x,b.y];let c,f,k,l;const g=[0,0];a:{switch(a.type){case "extent":a=[[[a.xmin,a.ymin],[a.xmin,a.ymax],[a.xmax,a.ymax],[a.xmax,a.ymin],[a.xmin,a.ymin]]];break a;case "polygon":a=a.rings;break a;case "polyline":a=a.paths;break a}a=void 0}for(let d=0;d<a.length;d++){const m=a[d];for(let e=0;e<m.length-1;e++){t.projectPointOnLine(g,
+b,m,e);const n=q.distance(b,g);if(null==c||n<c)c=n,f=[...g],k=d,l=e}}if(null==c||!f||null==k||null==l)throw new p("nearest-coordinate:failed","Failed to find the nearest coordinate");const [v,w]=f;return{coordinate:new r({x:v,y:w,spatialReference:u}),distance:c}};Object.defineProperty(h,Symbol.toStringTag,{value:"Module"})});

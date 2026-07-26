@@ -1,0 +1,4 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","./gx/operatorAlphaShape","./support/apiConverter"],function(d,f,a){const h=f.supportsCurves();d.execute=function(b,g){const c=a.getSpatialReference(b),e=[0];return{alphaShape:a.toPolygon(f.execute(a.fromGeometry(b),g,e),c),calculatedAlpha:e[0]}};d.executeMany=function(b,g,c={}){({merge:c=!1}=c);const e=b.map(a.fromGeometry),k=a.getSpatialReference(b);return f.executeMany(e,g,c).map(l=>a.toPolygon(l,k))};d.supportsCurves=h;Object.defineProperty(d,Symbol.toStringTag,{value:"Module"})});

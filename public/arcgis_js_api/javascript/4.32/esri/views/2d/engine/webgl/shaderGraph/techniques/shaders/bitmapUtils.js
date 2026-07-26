@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../graph/glsl"],function(l,a){function m(c){var d=new a.Float(1/6),e=c.multiply(c);var b=e.multiply(c);var f=d.multiply(b.multiply(-1).add((new a.Float(3)).multiply(e)).subtract((new a.Float(3)).multiply(c)).add(1)),g=d.multiply(b.multiply(3).subtract(e.multiply(6)).add(4));e=d.multiply(b.multiply(-3).add(e.multiply(3)).add(c.multiply(3)).add(1));d=d.multiply(b);b=new a.Vec4(f,g,e,d);f=b.x.add(b.y);g=b.z.add(b.w);d=(new a.Float(1)).subtract(b.y.divide(f)).add(c);c=(new a.Float(1)).add(b.w.divide(g)).subtract(c);
+return new a.Vec4(d,c,f,g)}l.sampleBicubicBSpline=function(c,d,e){var b=new a.Vec2((new a.Float(1)).divide(e.x),0),f=new a.Vec2(0,(new a.Float(1)).divide(e.y)),g=d.multiply(e).subtract(.5);e=m(a.fract(g).x).xyz;g=m(a.fract(g).y).xyz;var h=d.add(e.x.multiply(b));let k=d.subtract(e.y.multiply(b));d=h.add(g.x.multiply(f));b=k.add(g.x.multiply(f));h=h.subtract(g.y.multiply(f));k=k.subtract(g.y.multiply(f));f=a.texture2D(c,k);h=a.texture2D(c,h);b=a.texture2D(c,b);c=a.texture2D(c,d);f=a.mix(f,b,g.z);h=
+a.mix(h,c,g.z);return f=a.mix(f,h,e.z)};Object.defineProperty(l,Symbol.toStringTag,{value:"Module"})});

@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../request","../../core/Error","../../core/urlUtils"],function(d,f,g,h){function c(b){return Array.isArray(b)?b.join(","):""}d.querySharedTemplates=async function({serviceUrl:b,query:a,requestOptions:e={}}){if(null==a.layers&&null==a.templateIds)throw new g("query-shared-templates:invalid-parameters","Must supply a value for either the 'layers' or the 'templateIds' parameters");b=h.join(b,"sharedTemplates","query");a={f:"json",...e.query,...a};a.layers&&(a.layers=c(a.layers));
+a.templateIds&&(a.templateIds=c(a.templateIds));a.tags&&(a.tags=c(a.tags));return(await f(b,{...e,responseType:"json",query:a})).data.templates};Object.defineProperty(d,Symbol.toStringTag,{value:"Module"})});

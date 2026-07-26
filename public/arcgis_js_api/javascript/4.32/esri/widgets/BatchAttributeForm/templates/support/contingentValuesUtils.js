@@ -1,0 +1,4 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../../../core/MapUtils","../../../../layers/support/LayerContingentValuesCache","../../../../layers/support/layerUtils"],function(b,d,e,f){const c=new Map;b.getLayerContingentValuesMetaData=async function(a){return(a=f.isSubtypeSublayer(a)?a.parent:"feature"===a?.type?a:null)?await d.getOrCreateMapValue(c,a,()=>{const g=e.createLoadedLayerContingentValuesCache(a);a.addHandles({remove(){c.delete(a)}});return g})??null:null};Object.defineProperty(b,Symbol.toStringTag,{value:"Module"})});

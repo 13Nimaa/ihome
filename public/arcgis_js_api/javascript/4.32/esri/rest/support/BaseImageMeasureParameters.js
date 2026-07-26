@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../../chunks/tslib.es6 ../../core/JSONSupport ../../core/accessorSupport/decorators/property ../../core/has ../../core/Logger ../../core/RandomLCG ../../core/accessorSupport/decorators/subclass ../../geometry/Point ../../layers/support/MosaicRule ./imageMeasureUtils".split(" "),function(b,a,c,k,l,m,e,f,g,d){a=class extends a{constructor(h){super(h);this.pixelSize=this.mosaicRule=this.measureOperation=this.type=null;this.raster=void 0}};b.__decorate([c.property()],a.prototype,"type",void 0);
+b.__decorate([c.property({type:d.measureOperationJSONMap.apiValues,json:{read:d.measureOperationJSONMap.read,write:d.measureOperationJSONMap.write}})],a.prototype,"measureOperation",void 0);b.__decorate([c.property({type:g,json:{write:!0}})],a.prototype,"mosaicRule",void 0);b.__decorate([c.property({type:f,json:{write:!0}})],a.prototype,"pixelSize",void 0);b.__decorate([c.property({json:{write:!0}})],a.prototype,"raster",void 0);return a=b.__decorate([e.subclass("esri.rest.support.BaseImageMeasureParameters")],
+a)});

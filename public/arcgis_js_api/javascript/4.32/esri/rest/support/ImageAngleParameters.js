@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../../chunks/tslib.es6 ../../core/JSONSupport ../../core/lang ../../core/accessorSupport/decorators/property ../../core/accessorSupport/ensureType ../../core/accessorSupport/decorators/subclass ../../geometry/Point ../../geometry/SpatialReference".split(" "),function(b,a,e,c,f,g,h,k){var d;a=d=class extends a{constructor(l){super(l);this.rasterId=this.spatialReference=this.point=this.angleNames=null}clone(){return new d(e.clone({angleNames:this.angleNames,point:this.point,spatialReference:this.spatialReference,
+rasterId:this.rasterId}))}};b.__decorate([c.property({type:[String],json:{name:"angleName",write:!0}})],a.prototype,"angleNames",void 0);b.__decorate([c.property({type:h,json:{write:!0}})],a.prototype,"point",void 0);b.__decorate([c.property({type:k,json:{write:!0}})],a.prototype,"spatialReference",void 0);b.__decorate([c.property({type:f.Integer,json:{write:!0}})],a.prototype,"rasterId",void 0);return a=d=b.__decorate([g.subclass("esri.rest.support.ImageAngleParameters")],a)});

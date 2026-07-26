@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["require","exports","../../../chunks/SimpleGeometryCursor","../../../chunks/pe"],function(h,d,l,g){function k(){return!!e&&g.isLoaded()}let e;d.clipToSpatialReference=function(a,c,b){return e.clipToSpatialReference(a,c,null,b)};d.execute=function(a,c){return e.execute(a,c,null)};d.executeMany=function(a,c){a=e.executeMany(new l.SimpleGeometryCursor(a),c,null);return Array.from(a)};d.foldInto360Range=function(a,c){return e.foldInto360Range(a,c)};d.foldInto360RangeGeodetic=function(a,c,b){return e.foldInto360RangeGeodetic(a,
+c,b)};d.isLoaded=k;d.load=async function(){if(!k()){const [a,c]=await Promise.all([(new Promise((b,f)=>h(["../../../chunks/ProjectionTransformation"],b,f))).then(b=>b.OperatorProject$1),(new Promise((b,f)=>h(["../../../chunks/ProjectionTransformation"],b,f))).then(b=>b.SpatialReference).then(({injectPe:b})=>b),g.load()]);e=new a.OperatorProject;c(g.pe)}};d.normalizeGeometry=function(a,c,b){return e.normalizeGeometry(a,c,b)};d.supportsCurves=function(){return e.supportsCurves()};d.transform=function(a,
+c,b,f,m){return e.transform(a,c,b,f,m)};Object.defineProperty(d,Symbol.toStringTag,{value:"Module"})});

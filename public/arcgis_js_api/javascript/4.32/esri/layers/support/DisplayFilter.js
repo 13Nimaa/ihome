@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../../chunks/tslib.es6 ../../core/Clonable ../../core/JSONSupport ../../core/uuid ../../core/accessorSupport/decorators/property ../../core/has ../../core/Logger ../../core/RandomLCG ../../core/accessorSupport/decorators/subclass".split(" "),function(b,a,g,h,c,d,l,m,k){d={write:{overridePolicy(e,n,f){return{enabled:!f||"scale"===f.filterMode}}}};a=class extends a.ClonableMixin(g){constructor(e){super(e);this.id=h.generateUUID();this.minScale=this.maxScale=0;this.title="";this.where=null}};
+b.__decorate([c.property({type:String,json:{write:!0}})],a.prototype,"id",void 0);b.__decorate([c.property({type:Number,json:d})],a.prototype,"maxScale",void 0);b.__decorate([c.property({type:Number,json:d})],a.prototype,"minScale",void 0);b.__decorate([c.property({type:String,json:{write:!0}})],a.prototype,"title",void 0);b.__decorate([c.property({type:String,json:{write:!0}})],a.prototype,"where",void 0);return a=b.__decorate([k.subclass("esri.layers.support.DisplayFilter")],a)});

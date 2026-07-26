@@ -1,0 +1,4 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../gx/operatorConvexHull","../support/jsonConverter"],function(c,d,b){c.execute=function(a){a=b.fromGeometry(a);return b.toGeometry(d.execute(a.getGeometry()),a.getSpatialReference())};c.executeMany=function(a,e={}){({merge:e=!1}=e);const [f,g]=b.fromGeometries(a);return d.executeMany(f,e).map(h=>b.toGeometry(h,g))};c.isConvex=function(a){return d.isConvex(b.fromGeometryToGXGeometry(a))};Object.defineProperty(c,Symbol.toStringTag,{value:"Module"})});

@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../../chunks/tslib.es6 ../../core/JSONSupport ../../core/accessorSupport/decorators/property ../../core/accessorSupport/ensureType ../../core/has ../../core/RandomLCG ../../core/accessorSupport/decorators/subclass ../../core/accessorSupport/decorators/writer ../../geometry/Point".split(" "),function(b,a,e,f,n,p,g,h,k){var c;a=c=class extends a{constructor(){super(...arguments);this.rasterId=this.geometries=null}writeGeometry(d,l,q){l.geometries={geometryType:"esriGeometryPoint",geometries:d.map(m=>
+m.toJSON())}}clone(){return new c({geometries:this.geometries?.map(d=>d.clone())??[],rasterId:this.rasterId})}};b.__decorate([e.property({type:[k],json:{write:!0}})],a.prototype,"geometries",void 0);b.__decorate([h.writer("geometries")],a.prototype,"writeGeometry",null);b.__decorate([e.property({type:f.Integer,json:{write:!0}})],a.prototype,"rasterId",void 0);return a=c=b.__decorate([g.subclass("esri.rest.support.ImagePixelLocationParameters")],a)});

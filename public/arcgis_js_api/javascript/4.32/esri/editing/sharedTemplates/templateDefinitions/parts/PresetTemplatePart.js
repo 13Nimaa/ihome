@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../../../../chunks/tslib.es6 ../../../../core/accessorSupport/decorators/property ../../../../core/has ../../../../core/Logger ../../../../core/RandomLCG ../../../../core/accessorSupport/decorators/subclass ./TemplatePartBase ../../../../geometry/support/jsonUtils ../../../../geometry/support/typeUtils".split(" "),function(a,b,c,k,l,m,d,e,f,g){a.PresetTemplatePart=class extends e.TemplatePartBase{constructor(h){super(h);this.geometry=null;this.type="preset"}assertIsSupportedPart(){}};
+b.__decorate([c.property({types:g.geometryTypes,json:{read:f.fromJSON}})],a.PresetTemplatePart.prototype,"geometry",void 0);b.__decorate([c.property()],a.PresetTemplatePart.prototype,"type",void 0);a.PresetTemplatePart=b.__decorate([d.subclass("esri.editing.sharedTemplates.templateDefinitions.parts.PresetTemplatePart")],a.PresetTemplatePart);Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

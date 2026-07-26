@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../core/memoryEstimations","./centroid","./OptimizedGeometry"],function(c,g,h,d){class b{constructor(a=null,e={},f,k,l=0){this.geometry=a;this.attributes=e;this.centroid=f;this.objectId=k;this.displayId=l}static fromJSON(a){const e=a.geometry?d.fromJSON(a.geometry):null,f=a.centroid?d.fromJSON(a.centroid):null;return new b(e,a.attributes,f,a.objectId)}weakClone(){const a=new b(this.geometry,this.attributes,this.centroid,this.objectId);a.displayId=this.displayId;return a}clone(){var a=
+this.geometry?.clone();a=new b(a,{...this.attributes},this.centroid?.clone(),this.objectId);a.displayId=this.displayId;return a}ensureCentroid(a){this.centroid??(this.centroid=h.getCentroidOptimizedGeometry(new d,this.geometry,a.hasZ,a.hasM));return this.centroid}get usedMemory(){return 128+g.estimateAttributesMemory(this.attributes)+(this.geometry?.usedMemory??0)}}class m extends b{}c.OptimizedFeature=b;c.OptimizedFeatureWithGeometry=m;c.hasGeometry=function(a){return!!a.geometry?.coords?.length};
+Object.defineProperty(c,Symbol.toStringTag,{value:"Module"})});

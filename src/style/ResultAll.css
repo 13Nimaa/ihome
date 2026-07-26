@@ -1,0 +1,150 @@
+.ResultAll {
+  width: 80%;
+  margin: 0 auto;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.title {
+  position: relative;
+  width: 100%;
+  text-align: right;
+  font-family: 'modam';
+  padding-right: 40px;
+}
+
+.title::after {
+  position: absolute;
+  content: '';
+  width: 30px;
+  height: 30px;
+  top: calc(50% - 15px);
+  right: 0;
+  border-radius: 50%;
+  background-color: var(--threecolor);
+}
+
+.progress-circles {
+  width: 70%;
+  margin: 0 auto;
+  margin-top: 50px;
+  display: flex;
+  justify-content: space-around;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.progress-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.progress-item h3 {
+  margin-top: 20px;
+  margin-bottom: 15px;
+  color: var(--sevencolor);
+  font-family: 'modam';
+}
+
+.circular-progress {
+  position: relative;
+  width: 250px;
+  height: 250px;
+}
+
+.circular-progress svg {
+  width: 100%;
+  height: 100%;
+}
+
+.circular-progress .bg {
+  fill: none;
+  stroke: #f0f0f03a;
+  stroke-width: 10;
+}
+
+.circular-progress .progress {
+  fill: none;
+  stroke-width: 10;
+  stroke-linecap: round;
+  transition: stroke-dasharray 1s ease-out;
+}
+
+.percent-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--sevencolor);
+  font-family: 'modam';
+  transition: all 0.5s ease-out;
+}
+
+/* موبایل */
+@media only screen and (max-width: 600px) {
+  .ResultAll {
+    width: 95%;
+    margin: 0 auto;
+    margin-top: 50px;
+    font-family: 'modam';
+  }
+  .circular-progress {
+    width: 100px;
+    height: 150px;
+  }
+}
+
+/* تبلت عمودی */
+@media screen and (min-width: 834px) and (max-width: 834px) and (orientation: portrait) {
+  .ResultAll {
+    width: 85%;
+    margin: 0 auto;
+    margin-top: 50px;
+    font-family: 'modam';
+  }
+  .circular-progress {
+    width: 200px;
+    height: 200px;
+  }
+}
+
+/* تبلت افقی */
+@media screen and (min-width: 1194px) and (max-width: 1194px) and (orientation: landscape) {
+  .ResultAll {
+    width: 85%;
+    margin: 0 auto;
+    margin-top: 50px;
+    font-family: 'modam';
+  }
+  .circular-progress {
+    width: 200px;
+    height: 200px;
+  }
+}
+
+/* لپتاپ - ریسپانسیو برای عرض 1024px تا 1440px */
+@media screen and (min-width: 1024px) and (max-width: 1440px) {
+  .ResultAll {
+    width: 75%;
+    margin: 0 auto;
+    margin-top: 50px;
+    font-family: 'modam';
+  }
+  .progress-circles {
+    width: 80%;
+    gap: 40px;
+  }
+  .circular-progress {
+    width: 220px;
+    height: 220px;
+  }
+  .progress-item h3 {
+    font-size: 22px;
+  }
+  .percent-text {
+    font-size: 22px;
+  }
+}

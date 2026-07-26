@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../webgl-engine/core/shaderLibrary/shading/EvaluateAmbientLighting.glsl ../webgl-engine/core/shaderLibrary/shading/Gamma.glsl ../webgl-engine/core/shaderLibrary/shading/PhysicallyBasedRenderingParameters.glsl ../webgl-engine/core/shaderLibrary/shading/PiUtils.glsl ../webgl-engine/core/shaderLibrary/util/CloudsParallaxShading.glsl ../webgl-engine/core/shaderLibrary/util/ColorConversion.glsl ../webgl-engine/core/shaderLibrary/util/RgbaFloatEncoding.glsl ../webgl-engine/core/shaderModules/Float3BindUniform ../webgl-engine/core/shaderModules/FloatBindUniform ../webgl-engine/core/shaderModules/glsl ../webgl-engine/shaders/ScreenSpacePassAtmosphere.glsl ../../webgl/ShaderBuilder ../../../chunks/CloudsComposition.glsl".split(" "),
+function(a,c,d,e,f,g,h,k,l,m,n,p,q,b){a.build=b.build;Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

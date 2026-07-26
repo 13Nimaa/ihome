@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../../../../../core/memoryEstimations"],function(g,h){class f{constructor(a,b){this.tile=a;this._tileIndices=b}get id(){return this.tile.id}get featureCount(){return this._tileIndices?.length??this.tile.featureCount}get usedMemory(){return h.baseObjectMemory+(this._tileIndices?.byteLength??0)}get extent(){return this.tile.descriptor.extent}readObjectIds(a,b){const {_tileIndices:d,tile:c}=this;return c.readObjectIds(a,d,b)}readCoordinates(a,b){const {_tileIndices:d,tile:c}=this;
+return c.readCoordinates(a,d,b)}subset(a){const {_tileIndices:b,tile:d}=this;if(null==b)return new f(d,a);const c=new Uint32Array(a.length);for(let e=0;e<c.length;++e)c[e]=b[a[e]];return new f(d,c)}}g.FeatureData=f;Object.defineProperty(g,Symbol.toStringTag,{value:"Module"})});

@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../../../chunks/tslib.es6 ../../../core/JSONSupport ../../../core/accessorSupport/decorators/property ../../../core/has ../../../core/Logger ../../../core/RandomLCG ../../../core/accessorSupport/decorators/enumeration ../../../core/accessorSupport/decorators/subclass".split(" "),function(a,b,f,c,l,m,n,g,h){var d;a.RasterDataSource=d=class extends f{constructor(e){super(e);this.type="raster"}clone(){const {workspaceId:e,dataSourceName:k}=this;return new d({workspaceId:e,dataSourceName:k})}};
+b.__decorate([g.enumeration({raster:"raster"}),c.property({json:{write:{isRequired:!0}}})],a.RasterDataSource.prototype,"type",void 0);b.__decorate([c.property({type:String,json:{write:!0}})],a.RasterDataSource.prototype,"dataSourceName",void 0);b.__decorate([c.property({type:String,json:{write:!0}})],a.RasterDataSource.prototype,"workspaceId",void 0);a.RasterDataSource=d=b.__decorate([h.subclass("esri.layers.support.source.RasterDataSource")],a.RasterDataSource);Object.defineProperty(a,Symbol.toStringTag,
+{value:"Module"})});

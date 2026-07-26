@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","./MeshFactory","../../util/createMatcher"],function(k,n,l){class m extends n.AMeshFactory{static async create(a,b){const c=await l.createMatcher(a,b.symbology);a=b.labels?await l.createMatcher(a,b.labels):null;return new m(c,a)}constructor(a,b){super();this._symbology=a;this._labels=b}destroy(){}async enqueueMatcherRequests(a,b){await Promise.all([this._symbology.fetchResources(a,b),this._labels?.fetchResources(a,b)])}enqueueWriterRequests(a,b,c,d){const e=this._symbology.match(b,
+c,d);if(e){for(const f of e)f.enqueueRequest(a,b,c);if(this._labels&&(d=this._labels.match(b,c,d)))for(const f of d)f.enqueueRequest(a,b,c)}}write(a,b,c,d,e,f){const h=this._symbology.match(c,d,e);if(h){for(const g of h)g.write(a,b,c,d,f);if(1<=a.entityRecordCount()&&this._labels&&(e=this._labels.match(c,d,e)))for(const g of e)g.setReferences(h),g.write(a,b,c,d,f)}}getSortKey(a,b){return this._symbology.getSortKey(a,b)}hasArcadeDependency(a){return!(!this._symbology.hasArcadeDependency(a)&&!this._labels?.hasArcadeDependency(a))}}
+k.FeatureMeshFactory=m;Object.defineProperty(k,Symbol.toStringTag,{value:"Module"})});

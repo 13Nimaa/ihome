@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../core/arrayUtils","../core/unitUtils","../geometry/operators/gx/operatorOffset","../geometry/operators/support/apiConverter"],function(f,u,n,g,a){function p(b,c,d={}){const {miterLimit:h=10,flattenError:k=0,joins:l="round",unit:e}=d;d=a.getSpatialReference(b);e&&(c=n.convertToSpatialReferenceUnit(c,e,d));return a.toGeometry(g.execute(a.fromGeometry(b),a.fromSpatialReference(d),c,q[l],h,k),d)}function r(b,c,d={}){const {miterLimit:h=10,flattenError:k=0,joins:l="round",unit:e}=
+d,m=a.getSpatialReference(b);e&&(c=n.convertToSpatialReferenceUnit(c,e,m));b=b.map(a.fromGeometry);return g.executeMany(b,a.fromSpatialReference(m),c,q[l],h,k).map(v=>a.toGeometry(v,m)).filter(u.isSome)}const q={round:0,bevel:1,miter:2,square:3},t=g.supportsCurves(),w=Object.freeze(Object.defineProperty({__proto__:null,execute:p,executeMany:r,supportsCurves:t},Symbol.toStringTag,{value:"Module"}));f.execute=p;f.executeMany=r;f.offsetOperator=w;f.supportsCurves=t});

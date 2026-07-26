@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("require exports ../core/shaderLibrary/ShaderOutput ../core/shaderTechnique/ReloadableShaderModule ../core/shaderTechnique/ShaderTechnique ../lib/StencilUtils ../../../../chunks/NativeLine.glsl ../../../webgl/enums ../../../webgl/renderState".split(" "),function(h,g,k,l,m,c,n,p,b){class q extends m.ShaderTechnique{constructor(a,d){super(a,d,new l.ReloadableShaderModule(n.NativeLine,()=>new Promise((f,e)=>h(["./NativeLine.glsl"],f,e))));this.primitiveType=p.PrimitiveType.LINES}initializePipeline(a){const {hasOccludees:d,
+output:f,transparent:e}=a;a=(r,t=null,u=null)=>b.makePipelineState({blending:t,depthTest:c.depthCompareLess,depthWrite:u,colorWrite:b.defaultColorWrite,stencilWrite:d?c.stencilWriteMaskOn:null,stencilTest:d?r?c.stencilToolMaskBaseParams:c.stencilBaseAllZerosParams:null});return k.isColorOrColorEmission(f)?(this._occludeePipeline=a(!0,e?b.premultipliedAlphaToPremultipliedAlpha:null,b.defaultDepthWrite),a(!1,e?b.premultipliedAlphaToPremultipliedAlpha:null,b.defaultDepthWrite)):a(!1)}getPipeline(a){return a?
+this._occludeePipeline:super.getPipeline()}}g.NativeLineTechnique=q;Object.defineProperty(g,Symbol.toStringTag,{value:"Module"})});

@@ -1,0 +1,4 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../../core/arrayUtils","../gx/operatorIntersection","../support/jsonConverter"],function(d,h,f,a){d.execute=function(b,e){b=a.fromGeometry(b);const c=b.getSpatialReference();return a.toGeometry(f.execute(b.getGeometry(),a.fromGeometryToGXGeometry(e),c),c)};d.executeMany=function(b,e){const [c,g]=a.fromGeometries(b);return f.executeMany(c,a.fromGeometryToGXGeometry(e),g,7).map(k=>a.toGeometry(k,g)).filter(h.isSome)};Object.defineProperty(d,Symbol.toStringTag,{value:"Module"})});

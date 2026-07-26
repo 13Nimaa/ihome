@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../../../chunks/tslib.es6 ../../../core/accessorSupport/decorators/property ../../../core/has ../../../core/Logger ../../../core/RandomLCG ../../../core/accessorSupport/decorators/subclass ../../../geometry/Extent ../../../geometry/Geometry ../../../geometry/Polygon ../../../geometry/support/jsonUtils ./ClipArea".split(" "),function(c,e,d,n,p,f,g,h,k,l,a){var b;d={base:h,key:"type",typeMap:{extent:g,polygon:k}};a=b=class extends a{constructor(m){super(m);this.type="geometry";this.geometry=
+null}clone(){return new b({geometry:this.geometry?.clone()??null})}commitVersionProperties(){this.commitProperty("geometry")}};c.__decorate([e.property({types:d,json:{read:l.fromJSON,write:!0}})],a.prototype,"geometry",void 0);return a=b=c.__decorate([f.subclass("esri.views.layers.support.Geometry")],a)});

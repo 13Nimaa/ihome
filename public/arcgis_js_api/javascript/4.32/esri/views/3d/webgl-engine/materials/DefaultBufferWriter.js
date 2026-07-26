@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../../../../chunks/vec32 ../../../../core/libs/gl-matrix-2/factories/vec3f64 ../../../../geometry/support/buffer/BufferView ../lib/RayIntersections ../lib/VertexAttribute ./internal/bufferWriterUtils".split(" "),function(g,k,l,m,n,h,p){class q{constructor(a){this.vertexBufferLayout=a}elementCount(a){return a.get(h.VertexAttribute.POSITION).indices.length}write(a,d,c,b,e,f){p.writeDefaultAttributes(c,b,this.vertexBufferLayout,a,d,e,f)}intersect(a,d,c,b,e){a=this.vertexBufferLayout.createView(a).getField(h.VertexAttribute.POSITION,
+m.BufferViewVec3f);null!=a&&(b=k.sub(r,b,c),n.intersectRenderGeometryTriangles(c,b,0,a.elementCount/3,a.typedBuffer,a.typedBufferStride,d.options.normalRequired,(f,t,u)=>{e(f,u,t,!1)}))}}const r=l.create();g.DefaultBufferWriter=q;Object.defineProperty(g,Symbol.toStringTag,{value:"Module"})});

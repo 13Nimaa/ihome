@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../../../core/MapUtils","../../../../chunks/PointRenderer.glsl"],function(e,h,k){function g(a){return null!=a.componentIndex?a.componentIndex:-1}class l extends k.PointRendererDrawParameters{constructor(a,b,c,d,f,m,n,p,q=null){super(c,f,b);this.id=a;this.obb=d;this.coordinates=m;this.rgb=n;this.attributes=p;this.pointIdFilterMap=q;this.highlightMap=new Map}addHighlight(a,b){var {highlightMap:c}=this;c=h.getOrCreateMapValue(c,b.highlightName,()=>[]);a=new r(a,b);c.push(a);a=g(a);
+for(b=c.length-1;0<b&&a<g(c[b-1]);--b)[c[b-1],c[b]]=[c[b],c[b-1]]}removeHighlight(a){const {highlightMap:b}=this,{highlightName:c}=a;var d=b.get(c);d&&(d=d.filter(f=>f.id!==a),0===d.length?b.delete(c):b.set(c,d))}get cachedMemory(){return 5*this.coordinates.length+128}}class r{constructor(a,b){this.componentIndex=a;this.id=b}}e.PointCloudRendererNode=l;e.isPointRendererNode=function(a){return a.hasOwnProperty("splatSize")};Object.defineProperty(e,Symbol.toStringTag,{value:"Module"})});

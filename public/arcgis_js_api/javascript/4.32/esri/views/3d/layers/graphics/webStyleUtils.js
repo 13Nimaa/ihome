@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../../../core/Error","../../../../symbols/support/styleUtils","../../../../symbols/support/webStyleSymbolUtils"],function(c,h,d,e){c.getResourceUrlFromSymbolStyle=async function(a){if(null==a||null==a.styleName&&null==a.styleUrl)return null;var b=a.name;if(null==b)throw new h("symbolstyleutils:style-symbol-reference-name-missing","Missing name in style symbol reference");const f={portal:a.portal};a=await d.fetchStyle(a,f).catch(()=>null);if(null===a)return null;const g=e.getStyleItemFromStyle(b,
+a.data);if(g&&!g.formatInfos?.some(k=>"gltf_basisu"===k.type))return null;b=await e.fetchSymbolFromStyle(a,b,f,d.symbolUrlFromStyleItem,{acceptedFormats:["web-gltf-basisu","web-gltf","web"]}).catch(()=>null);if(null===b||"point-3d"!==b.type)return null;b=b.symbolLayers.items[0];return"object"===b.type?b.resource:null};Object.defineProperty(c,Symbol.toStringTag,{value:"Module"})});

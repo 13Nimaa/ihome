@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../Color","../../core/screenUtils","../../core/accessorSupport/ensureType","../../webdoc/support/opacityUtils"],function(c,f,d,e,g){function h(a,b){a=null!=b.transparency?g.transparencyToOpacity(b.transparency):1;return(b=b.color)&&Array.isArray(b)?new f([b[0]||0,b[1]||0,b[2]||0,a]):null}function k(a,b){b.color=a.toJSON().slice(0,3);a=g.opacityToTransparency(a.a);0!==a&&(b.transparency=a)}d={type:Number,cast:d.toPt,json:{write:!0}};c.colorAndTransparencyProperty=function(a){return{type:f,
+nonNullable:a?.nonNullable,json:{type:[e.Integer],default:null,read:{source:["color","transparency"],reader:h},write:{target:{color:{type:[e.Integer],isRequired:a?.colorRequiredOnWrite},transparency:{type:e.Integer}},writer:k}}}};c.screenSizeProperty=d;Object.defineProperty(c,Symbol.toStringTag,{value:"Module"})});

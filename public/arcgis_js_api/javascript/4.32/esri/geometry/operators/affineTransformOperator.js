@@ -1,0 +1,4 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../core/arrayUtils","./gx/operatorAffineTransform","./support/apiConverter"],function(c,g,d,a){const h=d.supportsCurves();c.execute=function(b,e){const f=a.getSpatialReference(b);return a.toGeometry(d.execute(a.fromGeometry(b),e.transform),f)};c.executeMany=function(b,e){const f=b.map(a.fromGeometry),k=a.getSpatialReference(b);return d.executeMany(f,e.transform).map(l=>a.toGeometry(l,k)).filter(g.isSome)};c.supportsCurves=h;Object.defineProperty(c,Symbol.toStringTag,{value:"Module"})});

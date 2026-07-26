@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../chunks/tslib.es6 ./Accessor ./accessorSupport/DefaultsStore ./accessorSupport/defaultsStoreUtils ./accessorSupport/read ./accessorSupport/utils ./accessorSupport/write ./accessorSupport/decorators/subclass".split(" "),function(f,d,k,l,m,n,p,g){const h=b=>{b=class extends b{constructor(...a){super(...a);a=n.getProperties(this);const c=a.store,e=new k.DefaultsStore;a.store=e;l.setupConstructedDefaults(a,c,e)}read(a,c){m.read(this,a,c)}write(a,c){return p.write(this,a??{},c)}toJSON(a){return this.write({},
+a)}static fromJSON(a,c){if(a){if(a.declaredClass)throw Error("JSON object is already hydrated");var e=new this;e.read(a,c);a=e}else a=null;return a}};b=f.__decorate([g.subclass("esri.core.JSONSupport")],b);b.prototype.toJSON.isDefaultToJSON=!0;return b};d=class extends h(d){};d=f.__decorate([g.subclass("esri.core.JSONSupport")],d);(function(b){b.JSONSupportMixin=h;b.isSerializable=function(a){return a&&"object"===typeof a&&"toJSON"in a&&"function"===typeof a.toJSON}})(d||={});return d});

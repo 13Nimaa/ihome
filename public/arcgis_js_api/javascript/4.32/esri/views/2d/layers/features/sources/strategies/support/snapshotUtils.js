@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../../../../../../core/Error","../../../../../../../core/promiseUtils","../chunks/FeatureSnapshotSourceChunk"],function(f,g,h,k){async function l(c,e,a,d={}){const b=`${c.chunkPrefix??""}${a.num}`;c=await c.fetch(a.query,d,{chunkId:b});a=new k.FeatureSnapshotSourceChunk(c,a.query.inner.toJSON(),a.num,!1);a.chunkId=a.normalizedChunkId=b;h.throwIfAborted(d);e.insert(a)}f.fetchPages=async function(c,e,a,d={}){a=(await Promise.allSettled(a.map(b=>l(c,e,b,d)))).filter(b=>"rejected"===
+b.status).map(b=>b.reason);if(a.length)throw new g("featurelayer-query","Encountered errors when downloading data",{errors:a});};Object.defineProperty(f,Symbol.toStringTag,{value:"Module"})});

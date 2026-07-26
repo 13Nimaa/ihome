@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","./utils"],function(d,e){d.colorspaceConversion=function(a){const {outputPixelType:b,raster:c}=a;return e.createRasterFunction("ColorspaceConversion",{conversionType:"rgb-to-hsv"===a.conversionType?0:1,raster:c},b)};d.grayscale=function(a){const {weights:b,outputPixelType:c="unknown",raster:f}=a;return e.createRasterFunction("Grayscale",{conversionParameters:b,raster:f},c)};d.spectralConversion=function(a){const {outputPixelType:b,raster:c}=a;a=a.conversionMatrix.flat();return e.createRasterFunction("SpectralConversion",
+{conversionMatrix:a,raster:c},b)};d.tasseledCap=function(a){const {outputPixelType:b,raster:c}=a;return e.createRasterFunction("TasseledCap",{raster:c},b)};Object.defineProperty(d,Symbol.toStringTag,{value:"Module"})});

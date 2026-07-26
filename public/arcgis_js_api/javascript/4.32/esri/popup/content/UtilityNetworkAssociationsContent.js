@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../../chunks/tslib.es6 ../../core/Clonable ../../core/accessorSupport/decorators/property ../../core/accessorSupport/ensureType ../../core/has ../../core/RandomLCG ../../core/accessorSupport/decorators/enumeration ../../core/accessorSupport/decorators/subclass ./Content ../support/UtilityNetworkAssociationType".split(" "),function(b,a,c,d,l,m,e,f,g,h){a=class extends a.ClonableMixin(g){constructor(k){super(k);this.title=this.displayCount=this.description=null;this.associationTypes=[];this.type=
+"utility-network-associations"}};b.__decorate([c.property({type:String,json:{write:!0}})],a.prototype,"description",void 0);b.__decorate([c.property({type:Number,json:{type:d.Integer,write:!0}})],a.prototype,"displayCount",void 0);b.__decorate([c.property({type:String,json:{write:!0}})],a.prototype,"title",void 0);b.__decorate([c.property({type:[h],json:{write:!0}})],a.prototype,"associationTypes",void 0);b.__decorate([e.enumeration({utilityNetworkAssociations:"utility-network-associations"})],a.prototype,
+"type",void 0);return a=b.__decorate([f.subclass("esri.popup.content.UtilityNetworkAssociationsContent")],a)});

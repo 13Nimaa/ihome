@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports"],function(c){class e{constructor(a){this.subscription=a;this.handledChunks=new Set}destroy(){}}class f{constructor(a,b,d){this._source=a;this._attributeStore=b;this._sqlOptions=d;this._sendStates=new Map}destroy(){}get enablePixelBuffering(){return!0}get isAggregate(){return!1}onSubscribe(a){const b=this.createState(a);this._sendStates.set(a.key.id,b);this.updateChunks()}onUnsubscribe(a){this._sendStates.get(a.key.id)?.destroy();this._sendStates.delete(a.key.id)}invalidate(){const a=
+Array.from(this._sendStates.values());this._sendStates.clear();for(const b of a)b.destroy(),this.onSubscribe(b.subscription)}invalidateAttributeData(a){}hasArcadeDependency(a){return!1}getFeatureObjectIdsForAggregate(a){throw Error("InternalError: AggregateId lookup not supported");}getDisplayIds(a){return this.displayMap(a,b=>b,b=>b)}getDisplayAndObjectIds(a){return this.displayMap(a,b=>b,(b,d,g)=>[b,g])}afterUpdateChunks(){}}c.AProcessorStrategy=f;c.ASendState=e;Object.defineProperty(c,Symbol.toStringTag,
+{value:"Module"})});

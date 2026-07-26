@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["../chunks/tslib.es6","./accessorSupport/decorators/subclass"],function(c,d){let f=0;const g=a=>{a=class extends a{constructor(...e){super(...e);Object.defineProperty(this,"uid",{writable:!1,configurable:!1,value:Date.now().toString(16)+"-object-"+f++})}};return a=c.__decorate([d.subclass("esri.core.Identifiable")],a)},h=a=>{a=class extends a{constructor(...e){super(...e);Object.defineProperty(this,"uid",{writable:!1,configurable:!1,value:f++})}};return a=c.__decorate([d.subclass("esri.core.Identifiable.NumericIdentifiable")],
+a)};let b=class extends g(class{}){};b=c.__decorate([d.subclass("esri.core.Identifiable")],b);(function(a){a.IdentifiableMixin=g;a.NumericIdentifiableMixin=h})(b||={});return b});

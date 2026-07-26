@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["require","exports"],function(h,e){let f,g=null;const d=new Map;e.addLayerViewToWasm=async function(c){null==g&&(null==f&&(f=new Promise((k,l)=>h(["../../../layers/Lyr3DWasmPerSceneView"],m=>k(Object.freeze(Object.defineProperty({__proto__:null,default:m},Symbol.toStringTag,{value:"Module"}))),l))),g=await f);const a=c.view;let b=d.get(a);b||(b=new g.default({view:a}),d.set(a,b));await b.initializeWasm(!!a._stage.renderView.renderingContext.capabilities.compressedTextureS3TC,!!a._stage.renderView.renderingContext.capabilities.compressedTextureETC);
+return b.add3DTilesLayerView(c)};e.getLyr3DWasm=function(c){return d.get(c)};e.removeLayerViewFromWasm=function(c){const a=c.view,b=d.get(a);b&&1>b.remove3DTilesLayerView(c)&&(d.delete(a),0===d.size&&(g=f=null))};Object.defineProperty(e,Symbol.toStringTag,{value:"Module"})});

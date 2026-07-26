@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../../../core/has","../../webgl-engine/lib/basicInterfaces"],function(d,n,f){class g{constructor(a){this.data=a;this.type="encoded-mesh-texture";this.encoding=f.TextureEncodingMimeType.KTX2_ENCODING}}d.EncodedMeshTexture=g;d.imageFromBinaryData=async function(a,e){if(e===f.TextureEncodingMimeType.KTX2_ENCODING)return new g(a);a=new Blob([a],{type:e});let c=URL.createObjectURL(a);switch(e){case "image/jpeg":c+="#.jpg";break;case "image/png":c+="#.png"}const b=new Image;if(n("esri-iPhone"))return new Promise((h,
+p)=>{const l=()=>{k();h(b)},m=q=>{k();p(q)},k=()=>{URL.revokeObjectURL(c);b.removeEventListener("load",l);b.removeEventListener("error",m)};b.addEventListener("load",l);b.addEventListener("error",m);b.src=c});try{b.src=c,await b.decode()}catch(h){console.warn("Failed decoding HTMLImageElement")}URL.revokeObjectURL(c);return b};d.isEncodedMeshTexture=function(a){return"encoded-mesh-texture"===a?.type};d.jsonFromBinaryData=async function(a){a=await (new Blob([a])).text();return JSON.parse(a)};Object.defineProperty(d,
+Symbol.toStringTag,{value:"Module"})});

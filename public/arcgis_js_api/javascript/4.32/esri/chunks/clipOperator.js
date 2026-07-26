@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../geometry/operators/gx/operatorClip","../geometry/operators/support/apiConverter"],function(d,f,a){function g(b,c){const e=a.getSpatialReference(b);c=a.fromExtent(c).asEnvelope2D();return a.toGeometry(f.execute(a.fromGeometry(b),c,a.fromSpatialReference(e)),e)}function h(b,c){const e=b.map(a.fromGeometry),k=a.getSpatialReference(b);b=a.fromExtent(c).asEnvelope2D();return f.executeMany(e,b,a.fromSpatialReference(k)).map(m=>a.toGeometry(m,k))}const l=f.supportsCurves(),n=Object.freeze(Object.defineProperty({__proto__:null,
+execute:g,executeMany:h,supportsCurves:l},Symbol.toStringTag,{value:"Module"}));d.clipOperator=n;d.execute=g;d.executeMany=h;d.supportsCurves=l});

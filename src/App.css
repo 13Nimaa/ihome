@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.App {
+  text-align: center;
+  margin-top: 150px;
+}
+
+
+@media only screen and (max-width: 600px) {
+    .App {
+        margin-top: 0px;
+    } 
+}
+    
+html {
+  scroll-behavior: smooth;
+}
+
+

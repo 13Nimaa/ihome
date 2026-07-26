@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","./support/builderUtils","./support/offsetUtils","./support/shapeUtils","../support/executorUtils"],function(c,b,d,h,k){c.execute=function({templatePart:e,shape:f,edits:l,relationships:m,mode:n}){if(k.isRadial(f)){var {builderConfig:a}=e,p=b.readOffsetDistance(a),g=b.readIsProportional(a),q=b.readVertexBeforeOffset(a),r=b.readDistance(a,g);a=b.readIsUnique(a);for(const t of h.convertRadialToPolylines(f))if(d.vertexOffsetFromStartOrEndOfLine({templatePart:e,edits:l,relationships:m,
+shape:t,distance:r,isProportional:g,offsetDistance:p,vertexBeforeOffset:q,vertexPlacement:d.VertexEndPlacement.AtBeginning,mode:n}),a)break}};c.isAsync=!1;Object.defineProperty(c,Symbol.toStringTag,{value:"Module"})});

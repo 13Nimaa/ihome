@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports"],function(m){function n(a,d){return a<d?1:a>d?-1:0}class p{constructor(a){this.id=a;this.afters=[]}}m.dependencySort=function(a,d){const e={};d=d||{continueOnCircularDependency:!1};const q=[],r={};a.forEach(t=>{const b=t[0];let f;(f=e[b])||(f=e[b]=new p(b));t.forEach(c=>{c!==b&&(e[c]||(e[c]=new p(c)),f.afters.push(c))})});a=Object.keys(e);a.sort(n);a.forEach(function c(b,f){const k=e[b],g=k.id;if(!r[b]){var l=Array.isArray(f)?f:[];l.push(g);r[b]=!0;k.afters.sort(n);k.afters.forEach(h=>
+{if(l.includes(h)){if(d?.continueOnCircularDependency)return;throw Error("Circular chain found: "+g+" must be before "+h+" due to a direct order specification, but "+h+" must be before "+g+" based on other specifications.");}c(h,l.slice())});q.push(g)}});return q.reverse()};Object.defineProperty(m,Symbol.toStringTag,{value:"Module"})});

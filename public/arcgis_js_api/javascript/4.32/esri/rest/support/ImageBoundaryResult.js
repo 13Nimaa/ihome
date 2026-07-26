@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../../chunks/tslib.es6 ../../core/JSONSupport ../../core/accessorSupport/decorators/property ../../core/has ../../core/Logger ../../core/RandomLCG ../../core/accessorSupport/decorators/reader ../../core/accessorSupport/decorators/subclass ../../geometry/Extent ../../geometry/Polygon ../../geometry/support/typeUtils".split(" "),function(b,a,d,l,m,n,e,f,g,h,k){a=class extends a{constructor(){super(...arguments);this.geometry=this.area=null}readGeometry(c,p){return null==c?null:c.rings?h.fromJSON(c):
+g.fromJSON(c)}};b.__decorate([d.property({type:Number,json:{write:!0}})],a.prototype,"area",void 0);b.__decorate([d.property({types:k.geometryTypes,json:{name:"shape",write:!0}})],a.prototype,"geometry",void 0);b.__decorate([e.reader("geometry")],a.prototype,"readGeometry",null);return a=b.__decorate([f.subclass("esri.rest.support.ImageBoundaryResult")],a)});

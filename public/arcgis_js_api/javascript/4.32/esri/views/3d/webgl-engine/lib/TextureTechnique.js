@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("require exports ../../../../chunks/TextureOnly.glsl ../core/shaderTechnique/ReloadableShaderModule ../core/shaderTechnique/ShaderTechnique ../../../webgl/renderState".split(" "),function(d,c,e,f,g,a){class h extends g.ShaderTechnique{constructor(b,k){super(b,k,new f.ReloadableShaderModule(e.TextureOnly,()=>new Promise((l,m)=>d(["../core/shaderLibrary/util/TextureOnly.glsl"],l,m))))}initializePipeline(b){return b.hasAlpha?a.makePipelineState({blending:a.premultipliedAlphaToPremultipliedAlpha,
+colorWrite:a.defaultColorWrite}):a.makePipelineState({colorWrite:a.defaultColorWrite})}}c.TextureTechnique=h;Object.defineProperty(c,Symbol.toStringTag,{value:"Module"})});

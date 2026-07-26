@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","./ProjectionTransformation","../geometry/operators/support/apiConverter"],function(d,f,b){function g(a){const c=b.getSpatialReference(a);return e.accelerateGeometry(b.fromGeometry(a),b.fromSpatialReference(c),1)}function h(a,c){return e.execute(b.fromGeometry(a),b.fromGeometry(c),b.fromSpatialReference(a.spatialReference),null)}class l extends f.OperatorSimpleRelation{getOperatorType(){return 2}execute(a,c,m,n){return f.relate(a,c,m,3,n)}}const e=new l,k=e.supportsCurves(),p=Object.freeze(Object.defineProperty({__proto__:null,
+accelerateGeometry:g,execute:h,supportsCurves:k},Symbol.toStringTag,{value:"Module"}));d.accelerateGeometry=g;d.equalsOperator=p;d.execute=h;d.supportsCurves=k});

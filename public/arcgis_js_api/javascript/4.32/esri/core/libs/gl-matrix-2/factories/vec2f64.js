@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports"],function(a){function e(){return[0,0]}function f(b){return[b[0],b[1]]}function g(b,c){return[b,c]}function h(b,c){return[b,c]}function k(b,c=[0,0]){const w=Math.min(2,b.length);for(let d=0;d<w;++d)c[d]=b[d];return c}function l(b,c){return new Float64Array(b,c,2)}function m(){return[0,0]}function n(){return[1,1]}function p(){return[1,0]}function q(){return[0,1]}const r=[0,0],t=[1,1],u=[1,0],v=[0,1],x=Object.freeze(Object.defineProperty({__proto__:null,ONES:t,UNIT_X:u,UNIT_Y:v,ZEROS:r,
+clone:f,create:e,createView:l,freeze:h,fromArray:k,fromValues:g,ones:n,unitX:p,unitY:q,zeros:m},Symbol.toStringTag,{value:"Module"}));a.ONES=t;a.UNIT_X=u;a.UNIT_Y=v;a.ZEROS=r;a.clone=f;a.create=e;a.createView=l;a.freeze=h;a.fromArray=k;a.fromValues=g;a.ones=n;a.unitX=p;a.unitY=q;a.vec2f64=x;a.zeros=m;Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

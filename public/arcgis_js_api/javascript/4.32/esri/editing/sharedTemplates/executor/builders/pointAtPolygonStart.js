@@ -1,0 +1,4 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","./support/builderUtils","./support/shapeUtils","../support/executorUtils"],function(c,e,f,g){c.execute=function({templatePart:h,shape:a,edits:k,relationships:l,mode:m}){if(g.isPolygon(a)){var {rings:d}=a;for(let b=0;b<d.length;b++)if(0<d[b].length){a=f.pointFromPolygonVertex(a,b,0);e.makeFeatureFromGroupPart({templatePart:h,shape:a,edits:k,relationships:l,mode:m},"V0");break}}};c.isAsync=!1;Object.defineProperty(c,Symbol.toStringTag,{value:"Module"})});

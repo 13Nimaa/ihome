@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../../../../core/Error ../BatchFormInputs ../FieldInput ../GroupInput ../../templates/support/templateUtils".split(" "),function(g,m,n,p,q,h){function k(a,b,c){const e=new Set(a.layers),d=b.filter(f=>e.has(f.layer)),l=d.length===b.length;if(h.isFieldElementTemplate(a))return new p.FieldInput({existsInAllLayers:l,features:d,template:a,expressionsManager:c});if(h.isGroupElementTemplate(a)){const f=a.elements.map(r=>k(r,b,c));return new q.GroupInput({existsInAllLayers:l,features:d,inputs:f,
+template:a,expressionsManager:c})}throw new m("batch-attribute-form:unsupported-element-template","The type of form element template provided is not supported");}g.createBatchFormInputsFromBatchFormTemplate=function(a,b,c){const e=a.elements.map(d=>k(d,b,c));return new n.BatchFormInputs({inputs:e,template:a})};Object.defineProperty(g,Symbol.toStringTag,{value:"Module"})});

@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../core/handleUtils","../../core/reactiveUtils"],function(d,l,g){function h(a){if(a.destroyed)return!1;e.has(a)||a.addHandles([g.watch(()=>{const b=a.parent;return b&&"type"in b?"catalog-dynamic-group"===b.type||h(b):!1},b=>e.set(a,b),g.syncAndInitial),l.makeHandle(()=>e.delete(a))]);return e.get(a)}const e=new WeakMap;d.getCatalogLayerForLayer=function(a){return a.parent&&"type"in a.parent&&"catalog-dynamic-group"===a.parent.type?a.parent.parent:null};d.isCatalogSublayer=function(a,
+b){const k=a.parent;var c=a.layer;return"map-image"===c?.type&&c.sourceJSON&&k?(c=c.sourceJSON.layers)?c.find(f=>a.id===f.id)?.type!==("footprints"===b?"Feature Layer":"Catalog Dynamic Group Layer")?!1:"Catalog Layer"===c.find(f=>f.id===k.id)?.type:!1:!1};d.isLayerFromCatalog=h;Object.defineProperty(d,Symbol.toStringTag,{value:"Module"})});

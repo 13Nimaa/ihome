@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../../chunks/tslib.es6 ../../core/JSONSupport ../../core/accessorSupport/decorators/property ../../core/accessorSupport/ensureType ../../core/has ../../core/RandomLCG ../../core/accessorSupport/decorators/subclass ../../geometry/Polyline ../../geometry/support/jsonUtils".split(" "),function(d,b,e,h,m,n,k,f,g){b=class extends b{constructor(a){super(a);this.extendHow="default-curve-extension";this.trimExtendTo=this.polylines=null}};d.__decorate([e.property({type:String,json:{write:!0}})],b.prototype,
+"extendHow",void 0);d.__decorate([e.property({type:[f],json:{read:{reader:a=>a?a.map(c=>g.fromJSON(c)):null},write:{writer:(a,c)=>{c.polylines=a.map(l=>l.toJSON())}}}})],b.prototype,"polylines",void 0);d.__decorate([e.property({type:f,json:{read:{reader:a=>a?g.fromJSON(a):null},write:{writer:(a,c)=>{c.trimExtendTo=a.toJSON()}}}})],b.prototype,"trimExtendTo",void 0);b=d.__decorate([k.subclass("esri.rest.support.TrimExtendParameters")],b);b.from=h.ensureType(b);return b});

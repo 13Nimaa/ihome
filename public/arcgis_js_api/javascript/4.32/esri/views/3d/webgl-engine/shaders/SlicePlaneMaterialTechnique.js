@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("require exports ../../../../core/libs/gl-matrix-2/factories/vec4f64 ../core/shaderTechnique/ReloadableShaderModule ../core/shaderTechnique/ShaderTechnique ../../../../chunks/SlicePlaneMaterial.glsl ../../../webgl/enums ../../../webgl/NoParameters ../../../webgl/renderState".split(" "),function(d,a,c,e,f,g,h,k,b){class l extends k.NoParameters{constructor(){super(...arguments);this.backgroundColor=c.fromValues(1,0,0,.5);this.gridColor=c.fromValues(0,1,0,.5);this.gridWidth=4}}class m extends f.ShaderTechnique{constructor(n,
+p){super(n,p,new e.ReloadableShaderModule(g.SlicePlaneMaterial,()=>new Promise((q,r)=>d(["./SlicePlaneMaterial.glsl"],q,r))))}initializePipeline(){return b.makePipelineState({blending:b.blendWithPremultipliedAlpha,depthTest:{func:h.CompareFunction.LESS},colorWrite:b.defaultColorWrite})}}a.SlicePlaneMaterialPassParameters=l;a.SlicePlaneMaterialTechnique=m;Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

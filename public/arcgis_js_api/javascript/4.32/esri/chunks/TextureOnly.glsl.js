@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../core/libs/gl-matrix-2/factories/vec3f64 ../views/3d/webgl-engine/core/shaderLibrary/ScreenSpacePass.glsl ../views/3d/webgl-engine/core/shaderModules/Float3PassUniform ../views/3d/webgl-engine/core/shaderModules/glsl ../views/3d/webgl-engine/core/shaderModules/Texture2DPassUniform ../views/webgl/NoParameters ../views/webgl/ShaderBuilder".split(" "),function(b,g,h,k,l,m,c,n){function e(){const a=new n.ShaderBuilder;a.include(h.ScreenSpacePass);a.fragment.uniforms.add(new m.Texture2DPassUniform("tex",
+d=>d.texture),new k.Float3PassUniform("uColor",d=>d.color));a.fragment.main.add(l.glsl`vec4 texColor = texture(tex, uv);
+fragColor = texColor * vec4(uColor, 1.0);`);return a}class f extends c.NoParameters{constructor(){super(...arguments);this.color=g.fromValues(1,1,1)}}c=Object.freeze(Object.defineProperty({__proto__:null,TextureOnlyPassParameters:f,build:e},Symbol.toStringTag,{value:"Module"}));b.TextureOnly=c;b.TextureOnlyPassParameters=f;b.build=e});

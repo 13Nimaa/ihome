@@ -1,0 +1,354 @@
+:root {
+  --card-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  --hover-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+  --transition-speed: 0.3s ease;
+}
+
+.parcel-detail {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  direction: rtl;
+  font-family: 'Modam', sans-serif;
+}
+
+.parcel-detail h2, .parcel-detail h3 {
+  color: var(--sevencolor);
+  margin-bottom: 1rem;
+  position: relative;
+}
+
+.parcel-detail h2:after {
+  content: '';
+  position: absolute;
+  width: 50px;
+  height: 3px;
+  background: var(--onecolor);
+  bottom: -8px;
+  right: 0;
+  border-radius: 2px;
+}
+
+.detail-header {
+  border-bottom: 1px solid var(--glasscolor);
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  text-align: right;
+  animation: fadeInDown 0.8s ease;
+}
+
+.detail-section {
+  margin-bottom: 2rem;
+  animation: fadeIn 0.8s ease;
+  position: relative;
+}
+
+.detail-map {
+  width: 100%;
+  min-height: 400px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--card-shadow);
+  transition: all var(--transition-speed);
+  animation: fadeIn 1s ease;
+  position: relative;
+}
+
+.detail-map:hover {
+  box-shadow: var(--hover-shadow);
+  transform: translateY(-5px);
+}
+
+#detailMapDiv {
+  width: 100%;
+  height: 400px;
+}
+
+.detail-info {
+  width: 100%;
+  background-color: var(--glasscolor);
+  padding: 1.5rem;
+  border-radius: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  box-shadow: var(--card-shadow);
+  transition: all var(--transition-speed);
+  animation: fadeIn 1.2s ease;
+}
+
+.detail-info:hover {
+  box-shadow: var(--hover-shadow);
+  transform: translateY(-5px);
+}
+
+.detail-info h3 {
+  width: 100%;
+  margin-top: 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  padding-bottom: 0.8rem;
+  font-size: 1.3rem;
+}
+
+.info-item {
+  width: calc(50% - 0.5rem);
+  margin-bottom: 1.2rem;
+  padding: 12px;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.05);
+  transition: all var(--transition-speed);
+}
+
+.info-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  transform: translateY(-3px);
+}
+
+.info-label {
+  font-weight: bold;
+  color: var(--sevencolor);
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+  opacity: 0.8;
+}
+
+.info-value {
+  color: var(--sevencolor);
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.detail-section > div {
+  width: 100%;
+  transition: all var(--transition-speed);
+  box-shadow: var(--card-shadow);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.detail-section > div:hover {
+  box-shadow: var(--hover-shadow);
+  transform: translateY(-5px);
+}
+
+.parcel-detail.loading,
+.parcel-detail.error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  text-align: center;
+  color: var(--sevencolor);
+  animation: fadeIn 0.8s ease;
+}
+
+.parcel-detail.loading:after {
+  content: '';
+  width: 60px;
+  height: 60px;
+  border: 5px solid var(--glasscolor);
+  border-radius: 50%;
+  border-top-color: var(--onecolor);
+  animation: spinner 1s infinite linear;
+  margin-top: 20px;
+}
+
+.parcel-detail.error h2 {
+  color: #e74c3c;
+  margin-bottom: 1rem;
+  position: relative;
+  padding-bottom: 15px;
+}
+
+.parcel-detail.error h2:after {
+  background-color: #e74c3c;
+}
+
+/* استایل‌های پاپ‌آپ نقشه */
+.esri-view .esri-popup {
+  background-color: var(--glasscolor);
+  color: var(--sevencolor);
+  border-radius: 12px;
+  box-shadow: var(--card-shadow);
+}
+
+.esri-popup__header {
+  background-color: var(--glasscolor);
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+.esri-popup__content {
+  background-color: var(--glasscolor);
+}
+
+.esri-popup__footer {
+  background-color: var(--glasscolor);
+}
+
+.esri-popup__button {
+  color: var(--sevencolor) !important;
+}
+
+.esri-popup__button:hover {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* انیمیشن‌ها */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes spinner {
+  to { transform: rotate(360deg); }
+}
+
+/* تنظیمات برای دستگاه‌های کوچک */
+@media (max-width: 767px) {
+  .parcel-detail {
+    padding: 15px;
+  }
+  
+  .detail-header h2 {
+    font-size: 1.4rem;
+  }
+  
+  .detail-map {
+    min-height: 300px;
+  }
+  
+  #detailMapDiv {
+    height: 300px;
+  }
+  
+  .info-item {
+    width: 100%;
+  }
+  
+  /* No longer needed */
+}
+
+/* تنظیمات برای دستگاه‌های بسیار کوچک */
+@media (max-width: 480px) {
+  .parcel-detail {
+    padding: 10px;
+  }
+  
+  .detail-header h2 {
+    font-size: 1.2rem;
+  }
+  
+  .detail-map {
+    min-height: 250px;
+  }
+  
+  #detailMapDiv {
+    height: 250px;
+  }
+  
+  .detail-info {
+    padding: 1rem;
+  }
+  
+  .info-item {
+    padding: 8px;
+    margin-bottom: 0.8rem;
+  }
+  
+  .info-label {
+    font-size: 0.85rem;
+  }
+  
+  .info-value {
+    font-size: 1rem;
+  }
+}
+
+/* پاسخگویی برای موبایل */
+@media (min-width: 768px) {
+  .detail-map {
+    min-height: 500px;
+  }
+  
+  #detailMapDiv {
+    height: 500px;
+  }
+  
+  .info-item {
+    width: calc(25% - 0.75rem);
+  }
+}
+
+.facility-note {
+  width: 100%;
+  margin-bottom: 1rem;
+  color: var(--sevencolor);
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.facility-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 0.5rem;
+  width: 100%;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  background-color: rgba(255, 255, 255, 0.05);
+  transition: all var(--transition-speed);
+}
+
+.legend-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+.legend-color {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: inline-block;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.legend-label {
+  color: var(--sevencolor);
+  font-size: 0.9rem;
+} 
+
+/* ========== 📱/💻 تبلت‌ها (عمودی) — آیپد 11 یا مشابه ========== */
+@media screen and (min-width: 600px) and (max-width: 850px) and (orientation: portrait) {
+  
+}

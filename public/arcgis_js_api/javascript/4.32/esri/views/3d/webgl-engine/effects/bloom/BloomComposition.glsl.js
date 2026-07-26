@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../../core/shaderLibrary/ScreenSpacePass.glsl ../../core/shaderLibrary/output/ReadDepth.glsl ../../core/shaderLibrary/shading/Gamma.glsl ../../core/shaderModules/Float2BindUniform ../../core/shaderModules/FloatPassUniform ../../core/shaderModules/FloatsPassUniform ../../core/shaderModules/glsl ../../core/shaderModules/IntegerPassUniform ../../core/shaderModules/Texture2DBindUniform ../../core/shaderModules/Texture2DPassUniform ../../../../webgl/NoParameters ../../../../webgl/ShaderBuilder ../../../../../chunks/BloomComposition.glsl".split(" "),
+function(a,c,d,e,f,g,h,k,l,m,n,p,q,b){a.BloomCompositionPassParameters=b.BloomCompositionPassParameters;a.build=b.build;a.defaultCompositionParameters=b.defaultCompositionParameters;a.exposurePresets=b.exposurePresets;Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

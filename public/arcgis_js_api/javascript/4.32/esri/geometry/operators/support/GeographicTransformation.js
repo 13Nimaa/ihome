@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../../../chunks/tslib.es6 ../../../core/Accessor ../../../core/accessorSupport/decorators/property ../../../core/has ../../../core/Logger ../../../core/RandomLCG ../../../core/accessorSupport/decorators/subclass ./GeographicTransformationStep".split(" "),function(e,a,f,k,l,m,g,h){var c;a=c=class extends a{constructor(b){super(b);this.steps=[]}getInverse(){const b=new c;for(let d=this.steps.length-1;0<=d;d--)b.steps.push(this.steps[d].getInverse());return b}};e.__decorate([f.property({type:[h],
+nonNullable:!0})],a.prototype,"steps",void 0);return a=c=e.__decorate([g.subclass("esri.geometry.operators.support.GeographicTransformation")],a)});

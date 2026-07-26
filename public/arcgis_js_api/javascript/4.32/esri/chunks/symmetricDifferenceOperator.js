@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../core/arrayUtils","../geometry/operators/gx/operatorSymmetricDifference","../geometry/operators/support/apiConverter"],function(c,m,e,a){function g(b,f){const d=a.getSpatialReference(b);return a.toGeometry(e.execute(a.fromGeometry(b),a.fromGeometry(f),a.fromSpatialReference(d)),d)}function h(b,f){const d=b.map(a.fromGeometry),k=a.getSpatialReference(b);return e.executeMany(d,a.fromGeometry(f),a.fromSpatialReference(k)).map(n=>a.toGeometry(n,k)).filter(m.isSome)}const l=e.supportsCurves(),
+p=Object.freeze(Object.defineProperty({__proto__:null,execute:g,executeMany:h,supportsCurves:l},Symbol.toStringTag,{value:"Module"}));c.execute=g;c.executeMany=h;c.supportsCurves=l;c.symmetricDifferenceOperator=p});

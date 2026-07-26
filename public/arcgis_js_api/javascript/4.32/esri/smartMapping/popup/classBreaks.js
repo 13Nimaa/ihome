@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../PopupTemplate","../../core/Error","../../intl/messages","./support/utils"],function(g,k,l,m,f){async function n(b){const {layer:a,renderer:c}=b;await a.load();b=c??("renderer"in a?a.renderer:void 0);if("class-breaks"!==b?.type)throw new l("class-breaks-popup:invalid-parameters","renderer.type must be 'class-breaks'");return{layer:a,renderer:b}}async function h(b,a,c="divide"){const {fieldInfos:d,expressionInfos:e}=await f.getFieldAndExpressionInfos({renderer:b,layer:a,normFieldExpressionTemplate:c});
+return new k({content:await f.getContentFromFieldInfos(a,{fieldInfos:d,expressionInfos:e}),fieldInfos:d,expressionInfos:e})}g.getTemplates=async function(b){const [{renderer:a,layer:c},d]=await Promise.all([n(b),m.fetchMessageBundle("esri/smartMapping/t9n/smartMapping")]);b={name:"class-breaks",title:d.classBreaks,value:await h(a,c)};const e=[];f.hasNormalizedField(a)&&e.push({name:"class-breaks-percent",title:d.classBreaksNormFieldAsPercent,value:await h(a,c,"percentage")});return{primaryTemplate:b,
+secondaryTemplates:e}};Object.defineProperty(g,Symbol.toStringTag,{value:"Module"})});

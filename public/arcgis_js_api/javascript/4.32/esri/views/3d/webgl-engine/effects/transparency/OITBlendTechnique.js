@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("require exports ../../core/shaderTechnique/ReloadableShaderModule ../../core/shaderTechnique/ShaderTechnique ../../../../../chunks/OITBlend.glsl ../../../../webgl/enums ../../../../webgl/renderState".split(" "),function(e,d,f,g,h,a,b){class k extends g.ShaderTechnique{constructor(c,l){super(c,l,new f.ReloadableShaderModule(h.OITBlend,()=>new Promise((m,n)=>e(["./OITBlend.glsl"],m,n))))}initializePipeline(c){return b.makePipelineState({blending:b.premultipliedAlphaToPremultipliedAlpha,colorWrite:b.defaultColorWrite,
+drawBuffers:c.hasEmission?{buffers:[a.ColorAttachment.COLOR_ATTACHMENT0,a.ColorAttachment.COLOR_ATTACHMENT1]}:{buffers:[a.ColorAttachment.COLOR_ATTACHMENT0]}})}}d.OITBlendTechnique=k;Object.defineProperty(d,Symbol.toStringTag,{value:"Module"})});

@@ -1,0 +1,4 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../gx/operatorSimplify","../support/jsonConverter"],function(c,e,b){c.execute=function(a){a=b.fromGeometry(a);const d=a.getSpatialReference();return b.toGeometry(e.execute(a.getGeometry(),d,!1),d)};c.executeMany=function(a){const [d,f]=b.fromGeometries(a);return e.executeMany(d,f,!1).map(g=>b.toGeometry(g,f))};c.isSimple=function(a){a=b.fromGeometry(a);return e.isSimpleAsFeature(a.getGeometry(),a.getSpatialReference(),!1)};Object.defineProperty(c,Symbol.toStringTag,{value:"Module"})});

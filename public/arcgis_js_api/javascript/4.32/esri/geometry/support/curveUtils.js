@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports"],function(b){function c(a){return"b"in a}function d(a){return"c"in a}function e(a){return"a"in a}b.getCurves=function(a){return"curveRings"in a?a.curveRings:a.curvePaths};b.getEndpoint=function(a){return c(a)?a.b[0]:d(a)?a.c[0]:e(a)?a.a[0]:a};b.isBezierCurve=c;b.isCircularArc=d;b.isCoordinate=function(a){return Array.isArray(a)};b.isCurvedGeometry=function(a){return"curveRings"in a&&!!a.curveRings?.length||"curvePaths"in a&&!!a.curvePaths?.length};b.isEllipticArc=e;b.isEllipticArc4=
+function(a){return 4===a.a.length};b.isEllipticArc7=function(a){return 7===a.a.length};Object.defineProperty(b,Symbol.toStringTag,{value:"Module"})});

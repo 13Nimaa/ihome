@@ -1,0 +1,4 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../../../core/Collection","../../../../core/handleUtils","../../../../support/guards"],function(b,e,c,f){function d(a){return"number"===typeof a||"string"===typeof a}const g=[];c=c.makeHandle();b.emptyHighlightHandle=c;b.isObjectId=d;b.normalizeHighlightTargetExceptQuery=function(a){return e.isCollection(a)?a.toArray():Array.isArray(a)?a:d(a)||f.isGraphic(a)||"esri.views.3d.layers.i3s.PointCloudGraphic"===a.declaredClass?[a]:g};Object.defineProperty(b,Symbol.toStringTag,{value:"Module"})});

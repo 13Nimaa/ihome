@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../../../../chunks/tslib.es6 ../../../../Viewpoint ../../../../core/Accessor ../../../../core/accessorSupport/decorators/property ../../../../core/has ../../../../core/Logger ../../../../core/RandomLCG ../../../../core/accessorSupport/decorators/subclass ../../../../core/libs/gl-matrix-2/math/vec2 ../../../../core/libs/gl-matrix-2/factories/vec2f64 ../../../../geometry/Point ../../viewpointUtils".split(" "),function(d,m,a,k,t,u,v,n,e,f,p,g){const h=f.create(),l=f.create();a=class extends a{constructor(b){super(b);
+this._previousCenter=f.create();this.viewpoint=new m({targetGeometry:new p,scale:0,rotation:0})}begin(b,c){this.navigation.begin();e.set(this._previousCenter,c.center.x,c.center.y)}update(b,c){const {state:{size:q,padding:r}}=b;e.set(h,c.center.x,c.center.y);g.getAnchor(l,q,r);b.viewpoint=g.rotateBy(this.viewpoint,b.state.paddedViewState.viewpoint,g.angleBetween(l,this._previousCenter,h));e.copy(this._previousCenter,h)}end(){this.navigation.end()}};d.__decorate([k.property()],a.prototype,"viewpoint",
+void 0);d.__decorate([k.property()],a.prototype,"navigation",void 0);return a=d.__decorate([n.subclass("esri.views.2d.navigation.actions.Rotate")],a)});

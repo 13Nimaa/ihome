@@ -1,0 +1,5 @@
+/*
+All material copyright ESRI, All Rights Reserved, unless otherwise specified.
+See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+*/
+import{O as n}from"./ray.js";import{s as r,g as s,a as t,h as o,c as a}from"./vec3.js";import{a as e}from"./vec3f64.js";import{c as i}from"./lineSegment.js";import"./plane.js";function c(n,t,o){const{direction:a,origin:e}=t,{p0:i,p1:c,p2:p}=n,f=c[0]-i[0],m=c[1]-i[1],u=c[2]-i[2],j=p[0]-i[0],g=p[1]-i[1],b=p[2]-i[2],h=a[1]*b-g*a[2],l=a[2]*j-b*a[0],v=a[0]*g-j*a[1],w=f*h+m*l+u*v;if(w>-1e-5&&w<1e-5)return!1;const d=1/w,x=e[0]-i[0],y=e[1]-i[1],M=e[2]-i[2],O=d*(x*h+y*l+M*v);if(O<0||O>1)return!1;const S=y*u-m*M,k=M*f-u*x,q=x*m-f*y,z=d*(a[0]*S+a[1]*k+a[2]*q);return!(z<0||O+z>1||(o&&(r(o,a,d*(j*S+g*k+b*q)),s(o,e,o)),0))}function p(n,r,s){const t=r[0]-n[0],o=r[1]-n[1],a=s[0]-n[0],e=s[1]-n[1];return.5*Math.abs(t*e-o*a)}function f(n,r,s){return t(m,r,n),t(u,s,n),.5*o(a(m,m,u))}new n(i),new n((()=>({p0:e(),p1:e(),p2:e()})));const m=e(),u=e();export{p as a,f as b,c as i};

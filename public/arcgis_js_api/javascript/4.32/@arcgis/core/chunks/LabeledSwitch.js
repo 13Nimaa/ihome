@@ -1,0 +1,5 @@
+/*
+All material copyright ESRI, All Rights Reserved, unless otherwise specified.
+See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+*/
+import{l as e}from"./componentsUtils.js";import"./widgetUtils.js";import{t as i}from"./jsxFactory.js";const n=()=>e({icon:()=>import("./index.js").then((e=>e.i)),label:()=>import("./index2.js"),switch:()=>import("./index3.js"),tooltip:()=>import("./index4.js")}),t="esri-labeled-switch",l={label:`${t}__label`,labelContent:`${t}__label-content`,iconInfo:`${t}__icon_info`,iconWarning:`${t}__icon_warning`,tooltip:`${t}__tooltip`};function o({checked:e,disabled:n,hint:t,key:o,label:c,onChange:a,hintIcon:s,hintKind:r}){return i("calcite-label",{class:l.label,disabled:n,key:o,layout:"inline-space-between",scale:"s"},t?i("div",{class:l.labelContent,key:"label-content"},i("div",null,c),i("calcite-icon",{class:"warning"!==r?l.iconInfo:l.iconWarning,icon:s??"information",id:o,scale:"s",tabIndex:0}),i("calcite-tooltip",{class:l.tooltip,overlayPositioning:"fixed",referenceElement:o},t)):c,i("calcite-switch",{checked:e,disabled:n,scale:"s",onCalciteSwitchChange:e=>a(e.currentTarget.checked)}))}export{o as L,n as l};

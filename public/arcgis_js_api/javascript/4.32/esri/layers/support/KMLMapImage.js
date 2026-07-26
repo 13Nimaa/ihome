@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../../chunks/tslib.es6 ../../core/JSONSupport ../../core/accessorSupport/decorators/property ../../core/has ../../core/Logger ../../core/RandomLCG ../../core/accessorSupport/decorators/subclass ../../geometry/Extent".split(" "),function(a,b,e,c,g,h,k,f,d){a.KMLMapImage=class extends e{constructor(){super(...arguments);this.rotation=this.id=0;this.href="";this.extent=new d}};b.__decorate([c.property({nonNullable:!0,json:{write:!0}})],a.KMLMapImage.prototype,"id",void 0);b.__decorate([c.property({nonNullable:!0,
+json:{write:!0}})],a.KMLMapImage.prototype,"rotation",void 0);b.__decorate([c.property({nonNullable:!0,json:{write:!0}})],a.KMLMapImage.prototype,"href",void 0);b.__decorate([c.property({type:d,nonNullable:!0,json:{write:!0}})],a.KMLMapImage.prototype,"extent",void 0);a.KMLMapImage=b.__decorate([f.subclass("esri.layers.support.KMLMapImage")],a.KMLMapImage);Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

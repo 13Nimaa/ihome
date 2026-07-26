@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../../chunks/tslib.es6 ../../core/accessorSupport/decorators/property ../../core/has ../../core/Logger ../../core/RandomLCG ../../core/accessorSupport/decorators/subclass ./BaseImageMeasureResult ./imageMeasureUtils".split(" "),function(b,c,a,g,h,e,f,d){a=class extends f{constructor(){super(...arguments);this.perimeter=this.area=null}};b.__decorate([c.property({type:d.ImageMeasureResultAreaValue,json:{read:!0,write:!0}})],a.prototype,"area",void 0);b.__decorate([c.property({type:d.ImageMeasureResultLengthValue,
+json:{read:!0,write:!0}})],a.prototype,"perimeter",void 0);return a=b.__decorate([e.subclass("esri.rest.support.ImageAreaResult")],a)});

@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("require exports ../../../../../core/libs/gl-matrix-2/factories/mat4f64 ../../core/shaderTechnique/ReloadableShaderModule ../../core/shaderTechnique/ShaderTechnique ../../../../../chunks/Stars.glsl ../../../../webgl/enums ../../../../webgl/NoParameters ../../../../webgl/renderState".split(" "),function(c,a,d,e,f,g,h,k,b){class l extends k.NoParameters{constructor(){super(...arguments);this.modelMatrix=d.create()}}class m extends f.ShaderTechnique{constructor(n,p){super(n,p,new e.ReloadableShaderModule(g.Stars,
+()=>new Promise((q,r)=>c(["./Stars.glsl"],q,r))))}initializePipeline(){return b.makePipelineState({blending:b.premultipliedAlphaToPremultipliedAlpha,depthTest:{func:h.CompareFunction.LEQUAL},colorWrite:b.defaultColorWrite})}}a.StarPassParameters=l;a.StarsTechnique=m;Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

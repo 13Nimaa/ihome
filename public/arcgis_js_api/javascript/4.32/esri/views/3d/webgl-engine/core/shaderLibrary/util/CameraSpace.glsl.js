@@ -1,0 +1,7 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../../../../../../core/libs/gl-matrix-2/math/vec2 ../../../../../../core/libs/gl-matrix-2/factories/vec2f64 ../../../../../../chunks/vec42 ../../../../../../core/libs/gl-matrix-2/factories/vec4f64 ../../shaderModules/Float2BindUniform ../../shaderModules/Float4BindUniform ../../shaderModules/glsl".split(" "),function(c,d,l,e,m,n,p,q){function f(b){const a=b.projectionMatrix;return 0===a[11]?e.set(g,2/(b.fullWidth*a[0]),2/(b.fullHeight*a[5]),(1+a[12])/a[0],(1+a[13])/a[5]):e.set(g,-2/
+(b.fullWidth*a[0]),-2/(b.fullHeight*a[5]),(1-a[8])/a[0],(1-a[9])/a[5])}function h(b){return 0===b.projectionMatrix[11]?d.set(k,0,1):d.set(k,1,0)}const g=m.create(),k=l.create();c.CameraSpace=function(b){b.fragment.uniforms.add(new p.Float4BindUniform("projInfo",a=>f(a.camera)));b.fragment.uniforms.add(new n.Float2BindUniform("zScale",a=>h(a.camera)));b.fragment.code.add(q.glsl`vec3 reconstructPosition(vec2 fragCoord, float depth) {
+return vec3((fragCoord * projInfo.xy + projInfo.zw) * (zScale.x * depth + zScale.y), depth);
+}`)};c.getProjectionInfo=f;c.getZScale=h;Object.defineProperty(c,Symbol.toStringTag,{value:"Module"})});

@@ -1,0 +1,906 @@
+@font-face {
+    font-family: 'Modam';
+    src: url('fonts/Modam-ExtraLight.ttf') format('woff2');
+    font-weight: 100;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Modam';
+    src: url('fonts/Modam-ExtraLight.ttf') format('woff2');
+    font-weight: 200;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Modam';
+    src: url('fonts/Modam-Light.ttf') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Modam';
+    src: url('fonts/Modam-Regular.ttf') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Modam';
+    src: url('fonts/Modam-Medium.ttf') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Modam';
+    src: url('fonts/Modam-SemiBold.ttf') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Modam';
+    src: url('fonts/Modam-Bold.ttf') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Modam';
+    src: url('fonts/Modam-ExtraBold.ttf') format('woff2');
+    font-weight: 800;
+    font-style: normal;
+}
+
+
+@font-face {
+    font-family: "remixicon";
+    src: url("icon/remixicon.eot");
+    src: url("icon/remixicon.eot?#iefix") format("embedded-opentype"),
+        url("icon/remixicon.woff2") format("woff2"),
+        url("icon/remixicon.woff") format("woff"),
+        url("icon/remixicon.ttf") format("truetype"),
+        url("icon/remixicon.svg#remixicon") format("svg");
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+:root {
+    --onecolor: #303030;
+    --twocolor: #252525;
+    --threecolor: #1a5368;
+    --fourcolor: #FFFFFF;
+    --fivecolor: #4A97B3;
+    --sixcolor: #3E7F99;
+    --sevencolor: #ffffff;
+    --sevenhover: #000000;
+    --glasscolor: #50505070;
+    --boxshadow: #d6d6d657;
+}
+
+
+[data-theme="dark"] {
+    --onecolor: #bdbdbd;
+    --twocolor: #e5e5e5;
+    --threecolor: #3da0c4;
+    --fourcolor: #FFFFFF;
+    --fivecolor: #4A97B3;
+    --sixcolor: #3E7F99;
+    --sevencolor: #000000;
+    --sevenhover: #ffffff;
+    --glasscolor: #9e9d9d9c;
+    --boxshadow: #36363657;
+}
+
+span {
+    color: #ffffff5b;
+}
+
+
+
+
+::-webkit-scrollbar {
+    width: 10px;
+    transition: all .3s;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--twocolor);
+    border-radius: 20px 50px 50px 20px;
+    cursor: pointer;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    user-select: none;
+    box-sizing: border-box;
+    direction: rtl;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+span {
+    color: var(--sevencolor);
+}
+
+body {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    scroll-behavior: smooth;
+    background-color: var(--onecolor);
+}
+
+
+body::-webkit-scrollbar {
+    width: 3px;
+    transition: all .3s;
+    background-color: var(--fivcolor);
+}
+
+body::-webkit-scrollbar-thumb {
+    background: var(--twocolor);
+    border-radius: 20px 50px 50px 20px;
+    cursor: pointer;
+}
+
+.center_center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#viewDiv {
+    height: 500px;
+    width: 100%;
+}
+
+
+.error-container {
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 600px;
+    text-align: center;
+    background-color: #ffffff;
+    border: 2px solid red;
+    border: none;
+    overflow: hidden;
+    border-radius: 2px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.error-container p {
+    margin-bottom: 20px;
+    color: black;
+}
+
+.retry-button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    background: var(--threecolor);
+    width: 100%;
+    color: white;
+    text-align: center;
+    border: none;
+    display: flex;
+    border-radius: 3px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+    margin: 0 auto;
+    font-family: 'Modam';
+    align-items: center;
+    justify-content: center;
+}
+
+.leaflet-control-container {
+    display: none;
+}
+
+
+.container {
+    position: relative;
+    width: 80%;
+    margin: 0 auto;
+    padding-top: 150px;
+    margin-top: -150px;
+    display: flex;
+    justify-content: end;
+}
+
+.langarmenu {
+    position: fixed;
+    width: 20%;
+    height: 80%;
+    top: 150px;
+    right: 10%;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--glasscolor);
+    /* border: 1px solid var(--boxshadow); */
+    /* box-shadow: 0px 0px 50px 2px var(--boxshadow); */
+    backdrop-filter: blur(10px);
+    gap: 20px;
+    margin: 20px 0;
+    transition: all .5s;
+}
+
+.langarmenu a {
+    width: 80%;
+    height: 60px;
+    padding: 0px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-decoration: none;
+    color: var(--sevencolor);
+    font-family: 'Modam';
+    font-size: 13px;
+    transition: all .3s;
+    background-color: var(--glasscolor);
+    /* border: 1px solid var(--boxshadow); */
+    /* box-shadow: 0px 0px 50px 3px var(--boxshadow); */
+    border-radius: 10px;
+    transition: all .3s;
+}
+
+.langarmenu a p {
+    width: 85%;
+    font-size: 16px;
+    text-align: right;
+}
+
+.langarmenu a.active {
+    width: 85%;
+    color: var(--sevenhover);
+    background-color: var(--sevencolor);
+}
+
+.langarmenu a.active p {
+    color: var(--sevenhover);
+}
+
+.langarmenu a .iconsvg {
+    position: relative;
+    display: block;
+    width: 30px;
+    transition: all .3s;
+}
+
+.langarmenu a.active .iconsvg {
+    width: 50px;
+}
+
+
+.langarmenu .ocbtn {
+    display: none;
+}
+
+.langarmenu .backtohome{
+    position: absolute;
+    width: 90%;
+    top: 0;
+    left: 5%;
+    border-radius: 0px 0px 20px 20px !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    transition: all .3s;
+}
+
+.langarmenu .backtohome:hover a{
+    height: 65px;
+    background-color: var(--fivecolor);
+}
+
+.langarmenu .backtohome a{
+    width: 100%;
+    border-radius: 0;
+    font-size: 17px;
+    transition: all .3s;
+    background-color: var(--threecolor);
+}
+
+.slids {
+    width: 74%;
+}
+
+.mousecontoroler {
+    position: fixed;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid #616161;
+    z-index: 10000000000000000000000000;
+    pointer-events: none;
+}
+
+.mousecontoroler::after {
+    position: absolute;
+    content: '';
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    top: calc(50% - 3.5px);
+    left: calc(50% - 3.5px);
+    background-color: var(--fivecolor);
+}
+
+
+
+
+#MoarefiKoli,
+#Kalbadi,
+#MapWithNearestPoint,
+#DastresiMabar,
+#OtherData,
+#Comments,
+#ForYou {
+    height: 100vh;
+    display: flex;
+    align-items: start;
+    justify-content: end;
+    overflow: hidden;
+    padding: 15px 0;
+    overflow-y: scroll;
+}
+
+/* 📱 Mobile */
+@media only screen and (max-width: 600px) {
+    .container {
+        width: 100%;
+        margin: 0 auto;
+        padding: 0;
+        overflow: hidden;
+        display: block;
+        justify-content: center;
+    }
+
+    .mousecontoroler {
+        display: none;
+    }
+
+    .slids {
+        width: 100%;
+    }
+
+    .esri-ui-inner-container{
+        display: none;
+    }
+
+
+    .langarmenu {
+        position: fixed;
+        width: 100%;
+        height: 100vh;
+        top: -20px;
+        right: -100%;
+        z-index: 1000;
+        padding-right: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+        /* background-color: var(--glasscolor); */
+        backdrop-filter: blur(10px);
+        gap: 20px;
+        margin: 20px 0;
+        transition: all .5s;
+    }
+
+    .langarmenu.active {
+        right: 0;
+    }
+
+
+    .slids .datadbox {
+        width: 80%;
+        transition: all .5s;
+    }
+
+    .langarmenu.active~.slids .datadbox {
+        filter: blur(10px);
+    }
+
+    .langarmenu a {
+        width: 80%;
+        height: 60px;
+        font-size: 30px;
+        padding: 0px 40px;
+        text-align: right;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        text-decoration: none;
+        color: var(--sevencolor);
+        font-family: 'Modam';
+        font-size: 16px;
+        transition: all .3s;
+        background-color: var(--glasscolor);
+        border-radius: 10px;
+        transition: all .3s;
+    }
+
+    .langarmenu a.active {
+        color: var(--sevenhover);
+        background-color: var(--sevencolor);
+    }
+
+    .langarmenu .ocbtn {
+        position: absolute;
+        display: block;
+        width: 70px;
+        left: 0;
+        opacity: .5;
+    }
+
+    .langarmenu img.open {
+        width: 50px;
+        left: -50px;
+        opacity: 50%;
+        transition: all 1s, opacity .3s;
+    }
+
+    .langarmenu.active img.open {
+        left: 0;
+        opacity: 0;
+        pointer-events: none;
+    }
+
+    #MoarefiKoli,
+    #Kalbadi,
+    #MapWithNearestPoint,
+    #DastresiMabar,
+    #OtherData,
+    #Comments,
+    #ForYou {
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        align-items: start;
+        justify-content: end;
+        overflow: hidden;
+        padding: 15px 0;
+        overflow-y: scroll;
+    }
+
+
+}
+
+
+/* ========== 📱/💻 تبلت‌ها (عمودی) — آیپد 11 یا مشابه ========== */
+@media screen and (min-width: 600px) and (max-width: 850px) and (orientation: portrait) {
+    .container {
+        width: 100%;
+        margin: 0 auto;
+        padding: 0;
+        overflow: hidden;
+        display: block;
+        /* justify-content: center; */
+    }
+
+    .mousecontoroler {
+        display: none;
+    }
+
+    .slids {
+        width: 100%;
+    }
+
+
+
+
+
+    .langarmenu {
+        position: fixed;
+        width: 100%;
+        height: 100vh;
+        top: -20px;
+        right: -100%;
+        z-index: 1000;
+        padding-right: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        /* background-color: var(--glasscolor); */
+        backdrop-filter: blur(10px);
+        gap: 20px;
+        margin: 20px 0;
+        transition: all .5s;
+    }
+
+    .langarmenu.active {
+        right: 0;
+    }
+
+
+    .slids .datadbox {
+        width: 80%;
+        transition: all .5s;
+    }
+
+    .langarmenu.active~.slids .datadbox {
+        filter: blur(10px);
+    }
+
+    .langarmenu a {
+        width: 60%;
+        height: 70px;
+        font-size: 30px;
+        padding: 0px 40px;
+        text-align: right;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+        color: var(--sevencolor);
+        font-family: 'Modam';
+        font-size: 16px;
+        transition: all .3s;
+        background-color: var(--glasscolor);
+        border-radius: 10px;
+        transition: all .3s;
+    }
+
+    .langarmenu a p {
+        width: 40%;
+        font-size: 16px;
+        text-align: right;
+    }
+
+    .langarmenu a .iconsvg {
+        position: relative;
+        display: block;
+        width: 40px;
+        margin-left: 25px;
+        transition: all .3s;
+    }
+
+    .langarmenu a.active .iconsvg {
+        width: 50px;
+        margin-left: 10px;
+    }
+
+    .langarmenu a.active {
+        width: 65%;
+        color: var(--sevenhover);
+        background-color: var(--sevencolor);
+    }
+
+    .langarmenu .ocbtn {
+        position: absolute;
+        display: block;
+        width: 70px;
+        left: 0;
+        opacity: .5;
+    }
+
+    .langarmenu img.open {
+        width: 50px;
+        left: -50px;
+        opacity: 50%;
+        transition: all 1s, opacity .3s;
+    }
+
+    .langarmenu.active img.open {
+        left: 0;
+        opacity: 0;
+        pointer-events: none;
+    }
+
+    #MoarefiKoli,
+    #Kalbadi,
+    #MapWithNearestPoint,
+    #DastresiMabar,
+    #OtherData,
+    #Comments,
+    #ForYou {
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        align-items: start;
+        justify-content: center;
+        overflow: hidden;
+        padding: 15px 0;
+        overflow-y: scroll;
+    }
+}
+
+
+/* ========== 💻 تبلت افقی ========== */
+@media screen and (min-width: 1024px) and (max-width: 1210px) and (orientation: landscape) {
+    .container {
+        width: 100%;
+        margin: 0 auto;
+        padding: 0;
+        overflow: hidden;
+        display: block;
+        /* justify-content: center; */
+    }
+
+    .mousecontoroler {
+        display: none;
+    }
+
+    .slids {
+        width: 100%;
+    }
+
+
+    .langarmenu {
+        position: fixed;
+        width: 100%;
+        height: 100vh;
+        top: -20px;
+        right: -100%;
+        z-index: 1000;
+        padding-right: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        /* background-color: var(--glasscolor); */
+        backdrop-filter: blur(10px);
+        gap: 20px;
+        margin: 20px 0;
+        transition: all .5s;
+    }
+
+    .langarmenu.active {
+        right: 0;
+    }
+
+
+    .slids .datadbox {
+        width: 80%;
+        transition: all .5s;
+    }
+
+    .langarmenu.active~.slids .datadbox {
+        filter: blur(10px);
+    }
+
+    .langarmenu a {
+        width: 40%;
+        height: 60px;
+        font-size: 30px;
+        padding: 0px 40px;
+        text-align: right;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+        color: var(--sevencolor);
+        font-family: 'Modam';
+        font-size: 16px;
+        transition: all .3s;
+        background-color: var(--glasscolor);
+        border-radius: 10px;
+        transition: all .3s;
+    }
+
+    .langarmenu a p {
+        width: 40%;
+        font-size: 16px;
+        text-align: right;
+    }
+
+    .langarmenu a .iconsvg {
+        position: relative;
+        display: block;
+        width: 40px;
+        margin-left: 25px;
+        transition: all .3s;
+    }
+
+    .langarmenu a.active .iconsvg {
+        width: 50px;
+        margin-left: 0;
+    }
+
+    .langarmenu a.active {
+        width: 45%;
+        color: var(--sevenhover);
+        background-color: var(--sevencolor);
+    }
+
+    .langarmenu .ocbtn {
+        position: absolute;
+        display: block;
+        width: 70px;
+        left: 0;
+        opacity: .5;
+    }
+
+    .langarmenu img.open {
+        width: 50px;
+        left: -50px;
+        opacity: 50%;
+        transition: all 1s, opacity .3s;
+    }
+
+    .langarmenu.active img.open {
+        left: 0;
+        opacity: 0;
+        pointer-events: none;
+    }
+
+    #MoarefiKoli,
+    #Kalbadi,
+    #MapWithNearestPoint,
+    #DastresiMabar,
+    #OtherData,
+    #Comments,
+    #ForYou {
+        width: 100%;
+        height: 100vh;
+        margin-top: 150px;
+        display: flex;
+        align-items: start;
+        justify-content: end;
+        overflow: hidden;
+        padding: 15px 0;
+        overflow-y: scroll;
+    }
+
+}
+
+
+
+
+/* ========== 💻 لپ‌تاپ ========== */
+@media screen and (min-width: 1280px) and (max-width: 1440px) {
+    .container {
+        width: 100%;
+        margin: 0 auto;
+        padding: 0;
+        overflow: hidden;
+        display: block;
+        /* justify-content: center; */
+    }
+
+    .mousecontoroler {
+        display: none;
+    }
+
+    .slids {
+        width: 100%;
+    }
+
+
+    .langarmenu {
+        position: fixed;
+        width: 100%;
+        height: 100vh;
+        top: -20px;
+        right: -100%;
+        z-index: 1000;
+        padding-right: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        /* background-color: var(--glasscolor); */
+        backdrop-filter: blur(10px);
+        gap: 20px;
+        margin: 20px 0;
+        transition: all .5s;
+    }
+
+    .langarmenu.active {
+        right: 0;
+    }
+
+
+    .slids .datadbox {
+        width: 80%;
+        transition: all .5s;
+    }
+
+    .langarmenu.active~.slids .datadbox {
+        filter: blur(10px);
+    }
+
+    .langarmenu a {
+        width: 40%;
+        height: 60px;
+        font-size: 30px;
+        padding: 0px 40px;
+        text-align: right;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+        color: var(--sevencolor);
+        font-family: 'Modam';
+        font-size: 16px;
+        transition: all .3s;
+        background-color: var(--glasscolor);
+        border-radius: 10px;
+        transition: all .3s;
+    }
+
+    .langarmenu a p {
+        width: 40%;
+        font-size: 16px;
+        text-align: right;
+    }
+
+    .langarmenu a .iconsvg {
+        position: relative;
+        display: block;
+        width: 40px;
+        margin-left: 25px;
+        transition: all .3s;
+    }
+
+    .langarmenu a.active .iconsvg {
+        width: 50px;
+        margin-left: 0;
+    }
+
+    .langarmenu a.active {
+        width: 45%;
+        color: var(--sevenhover);
+        background-color: var(--sevencolor);
+    }
+
+    .langarmenu .ocbtn {
+        position: absolute;
+        display: block;
+        width: 70px;
+        left: 0;
+        opacity: .5;
+    }
+
+    .langarmenu img.open {
+        width: 50px;
+        left: -50px;
+        opacity: 50%;
+        transition: all 1s, opacity .3s;
+    }
+
+    .langarmenu.active img.open {
+        left: 0;
+        opacity: 0;
+        pointer-events: none;
+    }
+
+    #MoarefiKoli,
+    #Kalbadi,
+    #MapWithNearestPoint,
+    #DastresiMabar,
+    #OtherData,
+    #Comments,
+    #ForYou {
+        width: 100%;
+        height: 100vh;
+        margin-top: 150px;
+        display: flex;
+        align-items: start;
+        justify-content: end;
+        overflow: hidden;
+        padding: 15px 0;
+        overflow-y: scroll;
+    }
+
+}
+
+

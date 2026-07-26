@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../../engine/webgl/definitions","../support/arcadeUtils"],function(f,g,l){class m{constructor(a){this._options=a}insert(a,e){a=a.getCursor();const {arcadeContextInfo:d,scale:b}=this._options,c=l.createArcadeEvaluationOptions(b,d);for(;a.next();)this._insertFeature(a,c,this._options.sqlOptions,e)}_insertFeature(a,e,d,b){var {featureFilter:c}=this._options;if(null===c||c.check(a,d)){c=d=0;if("esriGeometryPoint"===a.geometryType)d=a.readXWorldSpace(),c=a.readYWorldSpace();else{if(b){b=
+a.readCentroidForDisplay();if(null==b)return;const [h,k]=b.coords;if(0>h||h>g.tileSize||0>k||k>g.tileSize)return}b=a.readCentroidWorldSpace();if(null==b)return;d=b.coords[0];c=b.coords[1]}this._insert(a,d,c,e)}}}f.AAggregateSpatialIndex=m;Object.defineProperty(f,Symbol.toStringTag,{value:"Module"})});

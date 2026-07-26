@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("require exports ../core/shaderTechnique/ReloadableShaderModule ../core/shaderTechnique/ShaderTechnique ../../../../chunks/AtmosphereCompositing.glsl ../../../webgl/enums ../../../webgl/renderState".split(" "),function(d,c,e,f,g,a,b){class h extends f.ShaderTechnique{constructor(k,l){super(k,l,new e.ReloadableShaderModule(g.AtmosphereCompositing,()=>new Promise((m,n)=>d(["./AtmosphereCompositing.glsl"],m,n))))}initializePipeline(){return b.makePipelineState({blending:b.simpleBlendingParams(a.BlendFactor.SRC_ALPHA,
+a.BlendFactor.ONE_MINUS_SRC_ALPHA),depthTest:{func:a.CompareFunction.ALWAYS},colorWrite:b.defaultColorWrite})}}c.AtmosphereCompositingTechnique=h;Object.defineProperty(c,Symbol.toStringTag,{value:"Module"})});

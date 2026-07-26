@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../../../core/jsonMap","../focalStatUtils","./utils"],function(c,g,h,f){const k=new g.JSONMap({0:"max",1:"min",2:"median",3:"duration"},{useNumericKeys:!0});c.argStatistics=function(a){const {rasters:d,outputPixelType:e}=a,b={argStatisticsType:k.toJSON(a.statisticsType),rasters:d};"duration"===a.statisticsType?(b.minValue=a.minValue,b.maxValue=a.maxValue):b.undefinedClass=a.undefinedClass;return f.createRasterFunction("ArgStatistics",b,e)};c.statistics=function(a){const {rows:d,
+cols:e,fillNoDataOnly:b=!1,raster:l,outputPixelType:m}=a;a=h.statisticsTypeMap.toJSON(a.statisticsType);return f.createRasterFunction("Statistics",{rows:d,cols:e,fillNoDataOnly:b,statisticsType:a,raster:l},m)};Object.defineProperty(c,Symbol.toStringTag,{value:"Module"})});

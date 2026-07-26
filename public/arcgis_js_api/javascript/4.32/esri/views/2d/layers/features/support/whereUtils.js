@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../../../../core/Error","../../../../../core/Logger","../../../../../core/sql"],function(g,d,h,k){const e=()=>h.getLogger("esri.views.2d.layers.FeatureLayerView2D"),l={getAttribute(a,f){return a.readAttribute(f)}};g.createWhereClause=async function(a,f){try{const b=await k.parseWhereClause(a,f);b.isStandardized||e().error(new d("sql-parse-error","expression is not standardized",{where:a}));return(c,m)=>{c=c.readArcadeFeature();try{return b.testFeatureCompiled(c,l,m.currentUser)}catch(n){return e().warn(new d("sql-runtime-error",
+"Encountered an error when evaluating where clause",{where:a,error:n})),!0}}}catch(b){return e().warn(new d("sql-runtime-error","Encountered an error when evaluating where clause",{where:a,error:b})),c=>!0}};Object.defineProperty(g,Symbol.toStringTag,{value:"Module"})});

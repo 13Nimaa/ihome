@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../../../chunks/tslib.es6 ../../../core/JSONSupport ../../../core/accessorSupport/decorators/property ../../../core/accessorSupport/ensureType ../../../core/has ../../../core/RandomLCG ../../../core/accessorSupport/decorators/enumeration ../../../core/accessorSupport/decorators/subclass".split(" "),function(a,b,f,c,g,m,n,h,k){var d;a.MapLayerSource=d=class extends f{constructor(e){super(e);this.type="map-layer"}clone(){const {mapLayerId:e,gdbVersion:l}=this;return new d({mapLayerId:e,
+gdbVersion:l})}};b.__decorate([h.enumeration({mapLayer:"map-layer"}),c.property({json:{write:{isRequired:!0}}})],a.MapLayerSource.prototype,"type",void 0);b.__decorate([c.property({type:g.Integer,json:{write:{isRequired:!0}}})],a.MapLayerSource.prototype,"mapLayerId",void 0);b.__decorate([c.property({type:String,json:{write:!0}})],a.MapLayerSource.prototype,"gdbVersion",void 0);a.MapLayerSource=d=b.__decorate([k.subclass("esri.layers.support.source.MapLayerSource")],a.MapLayerSource);Object.defineProperty(a,
+Symbol.toStringTag,{value:"Module"})});

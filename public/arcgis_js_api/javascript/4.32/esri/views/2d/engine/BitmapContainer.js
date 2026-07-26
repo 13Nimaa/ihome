@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","./webgl/enums","./webgl/WGLContainer","./webgl/shaderGraph/techniques/bitmap/BitmapTechnique"],function(b,c,d,e){class f extends d{constructor(){super(...arguments);this._hasCrossfade=!1;this._bitmapTechnique=null}get requiresDedicatedFBO(){return super.requiresDedicatedFBO||this._hasCrossfade}beforeRender(a){super.beforeRender(a);this._manageFade()}onAttach(){super.onAttach();this._bitmapTechnique=new e.BitmapTechnique}onDetach(){super.onDetach();this._bitmapTechnique?.shutdown();
+this._bitmapTechnique=null}renderChildren(a){super.renderChildren(a);this.visible&&a.drawPhase===c.WGLDrawPhase.MAP&&null!=this._bitmapTechnique&&this._bitmapTechnique.render(a,{bitmaps:this.children})}_manageFade(){2<=this.children.reduce((a,g)=>a+(g.inFadeTransition?1:0),0)?(this.children.forEach(a=>a.blendFunction="additive"),this._hasCrossfade=!0):(this.children.forEach(a=>a.blendFunction="standard"),this._hasCrossfade=!1)}}b.BitmapContainer=f;Object.defineProperty(b,Symbol.toStringTag,{value:"Module"})});

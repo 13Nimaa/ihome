@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../../../../core/libs/gl-matrix-2/math/mat4 ../../../../core/libs/gl-matrix-2/factories/mat4f64 ../core/shaderLibrary/ScreenSpacePass.glsl ../core/shaderLibrary/output/ReadDepth.glsl ../core/shaderLibrary/shading/ReadShadowMap.glsl ../core/shaderLibrary/util/CameraSpace.glsl ../core/shaderLibrary/util/RgbaFloatEncoding.glsl ../core/shaderModules/glsl ../core/shaderModules/Matrix4BindUniform ../core/shaderModules/Texture2DBindUniform ./ReadShadowMapConfiguration ../../../webgl/ShaderBuilder ../../../../chunks/ShadowCastAccumulate.glsl".split(" "),
+function(a,c,d,e,f,g,h,k,l,m,n,p,q,b){a.ShadowCastMaxSamples=b.ShadowCastMaxSamples;a.build=b.build;Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

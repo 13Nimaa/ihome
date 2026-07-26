@@ -1,0 +1,8 @@
+/*
+All material copyright ESRI, All Rights Reserved, unless otherwise specified.
+See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+*/
+import{h as e}from"./dom.js";import{a as n}from"./componentsUtils.js";
+/*! All material copyright ESRI, All Rights Reserved, unless otherwise specified.
+See https://github.com/Esri/calcite-design-system/blob/dev/LICENSE.md for details.
+v3.0.3 */const t="CALCITE-COMBOBOX-ITEM",i="CALCITE-COMBOBOX-ITEM-GROUP",o=`${t}, ${i}`,l={input:"input",inputHidden:"input--hidden",chipInvisible:"chip--invisible",selectionDisplayFit:"selection-display-fit",selectionDisplaySingle:"selection-display-single",listContainer:"list-container",icon:"icon",placeholderIcon:"placeholder-icon",selectedIcon:"selected-icon",floatingUIContainer:"floating-ui-container",screenReadersOnly:"screen-readers-only"},c={validationMessage:"comboboxValidationMessage"};function r(e){const n=e.parentElement?.closest(o),t=n?.parentElement?.closest(o);return[n,t].filter((e=>e))}function s(e){return e.ancestors?.filter((e=>"CALCITE-COMBOBOX-ITEM"===e.nodeName))||[]}function a(n){return e(n.querySelectorAll("calcite-combobox-item"))}function u(n){return e(n.querySelectorAll("calcite-combobox-item")).filter((e=>e.selected)).length>0}function d(e){if(!n())return 0;const o=document.evaluate("ancestor::calcite-combobox-item | ancestor::calcite-combobox-item-group",e,null,XPathResult.UNORDERED_NODE_SNAPSHOT_TYPE,null),l=o.snapshotLength;if(l>0&&e.nodeName===t){for(let e=0;e<l;e++)if(o.snapshotItem(e).nodeName===i)return l}else if(e.nodeName===i)return l;return l+1}function m(e){return e.includes("single")}function p(e){return e.shortHeading||e.heading||e.textLabel}export{d as C,m as I,p as O,r as b,t as c,s as f,a as g,u as h,i,c as m,l as p};

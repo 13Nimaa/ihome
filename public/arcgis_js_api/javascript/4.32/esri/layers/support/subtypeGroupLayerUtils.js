@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../../core/colorUtils ../../core/accessorSupport/extensions/serializableProperty/reader ../../renderers/ClassBreaksRenderer ../../renderers/Renderer ../../renderers/SimpleRenderer ../../renderers/UniqueValueRenderer ../../symbols/support/cimSymbolUtils ../../symbols/support/utils".split(" "),function(b,l,m,d,n,g,p,q,h){d={key:"type",base:n,errorContext:"renderer",typeMap:{simple:g,"unique-value":p,"class-breaks":d}};const k=m.createTypeReader({types:d}),r="#ed5151 #149ece #a7c636 #9e559c #fc921f #ffde3e #f789d8 #b7814a #3caf99 #6b6bd6 #b54779 #7f7f7f".split(" ");
+b.createSimpleRenderersWithUniqueColors=function(a,f){return l.createUniqueColors(r,a,{offset:!0,shuffle:!0}).reverse().map(c=>{const e=f.clone();"cim"===e.type?q.applyCIMSymbolColor(e,c):h.applyColorToSymbol(e,c);return new g({symbol:e})})};b.getSymbolWithColorSupport=function(a,f){const c=a.drawingInfo?.renderer;a=c?k(c,a,f):null;if("simple"===a?.type)return h.getColorFromSymbol(a.symbol,null)?a.symbol.clone():null};b.rendererReader=k;b.supportedRendererTypes=d;Object.defineProperty(b,Symbol.toStringTag,
+{value:"Module"})});

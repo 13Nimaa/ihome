@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("require exports ../core/shaderTechnique/ReloadableShaderModule ../core/shaderTechnique/ShaderTechnique ../../../../chunks/LineCallout.glsl ../../../webgl/enums ../../../webgl/renderState".split(" "),function(g,f,h,k,l,a,c){class m extends k.ShaderTechnique{constructor(b,d){super(b,d,new h.ReloadableShaderModule(l.LineCallout,()=>new Promise((e,n)=>g(["./LineCallout.glsl"],e,n))))}initializePipeline(b){const {hudDepth:d,terrainDepthTest:e}=b;b={func:e?a.CompareFunction.ALWAYS:a.CompareFunction.LESS};
+return c.makePipelineState(d?{depthTest:b,depthWrite:c.defaultDepthWrite}:{blending:c.separateBlendingParams(a.BlendFactor.ONE,a.BlendFactor.SRC_ALPHA,a.BlendFactor.ONE_MINUS_SRC_ALPHA,a.BlendFactor.ONE_MINUS_SRC_ALPHA),depthTest:b,colorWrite:c.defaultColorWrite})}}f.LineCalloutTechnique=m;Object.defineProperty(f,Symbol.toStringTag,{value:"Module"})});

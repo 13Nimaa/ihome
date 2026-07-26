@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../core/lang","./SDFHelper","./effects/CIMEffectHelper"],function(m,u,v,w){m.fitVectorMarker=function(a,d){if(!a.frame)return a;var {markerGraphics:b}=a;if(!b||0===b.length)return a;var c=0;let g=0,h=0,k=0;for(var e of b){const {geometry:n,symbol:l}=e;if(n&&l&&"symbolLayers"in l&&({symbolLayers:b}=l,b))for(var f of b)if({effects:b}=f,b=w.CIMEffectHelper.applyEffects(b,n,d),b=v.getExtent(b))c=Math.min(c,b[0]),g=Math.min(g,b[1]),h=Math.max(h,b[2]),k=Math.max(k,b[3])}const {xmin:p,
+ymin:q,xmax:r,ymax:t}=a.frame;f=(r-p)/2;b=(t-q)/2;d=(r+p)/2;e=(t+q)/2;if(0>=f||0>=b)return a;c=Math.max(Math.max((d-c)/f,(h-d)/f),Math.max((e-g)/b,(k-e)/b));if(1.01>=c)return a;a=u.clone(a);if(!a.frame)return a;a.frame.xmin=(a.frame.xmin-d)*c+d;a.frame.ymin=(a.frame.ymin-e)*c+e;a.frame.xmax=(a.frame.xmax-d)*c+d;a.frame.ymax=(a.frame.ymax-e)*c+e;!1!==a.respectFrame&&(a.size*=c);return a};Object.defineProperty(m,Symbol.toStringTag,{value:"Module"})});

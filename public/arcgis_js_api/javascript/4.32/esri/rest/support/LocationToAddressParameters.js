@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../../chunks/tslib.es6 ../../core/JSONSupport ../../core/accessorSupport/decorators/property ../../core/accessorSupport/ensureType ../../core/has ../../core/RandomLCG ../../core/accessorSupport/decorators/subclass ../../geometry/Point ../../geometry/SpatialReference ./commonProperties".split(" "),function(c,a,d,e,m,n,f,g,h,k){a=class extends a{constructor(b){super(b);this.outSpatialReference=this.locationType=this.location=this.apiKey=null}};c.__decorate([d.property(k.apiKey)],a.prototype,
+"apiKey",void 0);c.__decorate([d.property({type:g,json:{write:{writer:(b,l)=>{b=b?b.clone().normalize():null;l.location=void 0!==b?b:null}}}})],a.prototype,"location",void 0);c.__decorate([d.property({type:["street","rooftop"],json:{write:!0}})],a.prototype,"locationType",void 0);c.__decorate([d.property({type:h,json:{read:{source:"outSR"},write:{target:"outSR"}}})],a.prototype,"outSpatialReference",void 0);a=c.__decorate([f.subclass("esri.rest.support.LocationToAddressParameters")],a);a.from=e.ensureType(a);
+return a});

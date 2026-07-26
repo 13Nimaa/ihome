@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../core/arrayUtils","../../core/unitUtils","./gx/operatorGraphicBuffer","./support/apiConverter"],function(c,n,k,l,a){const p={round:0,miter:1,bevel:2},q={round:0,butt:1,square:2},r=l.supportsCurves();c.executeMany=function(m,d,t,u,e={}){let {maxDeviation:f=NaN,maxVerticesInFullCircle:v=96,miterLimit:w=10,union:x=!1,unit:g}=e;e=m.map(a.fromGeometry);const b=a.getSpatialReference(m);g&&(d=d.map(h=>k.convertToSpatialReferenceUnit(h,g,b)),f&&=k.convertToSpatialReferenceUnit(f,g,
+b));return l.executeMany(e,a.fromSpatialReference(b),d,p[t],q[u],w,f,v,x).map(h=>a.toPolygon(h,b)).filter(n.isSome)};c.supportsCurves=r;Object.defineProperty(c,Symbol.toStringTag,{value:"Module"})});

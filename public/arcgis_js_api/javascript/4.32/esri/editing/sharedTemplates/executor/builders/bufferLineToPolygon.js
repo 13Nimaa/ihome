@@ -1,0 +1,4 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","./support/builderUtils","../support/executorUtils","../../../../chunks/bufferOperator"],function(b,c,f,g){b.execute=function({edits:h,mode:k,relationships:l,shape:a,templatePart:d}){if(f.isPolyline(a)){var e=d.builderConfig.distanceValue??0;0>=e||(a=c.correctZandMFollowingBuffer(g.execute(a,e),a))&&c.makeFeatureFromGroupPart({templatePart:d,shape:a,edits:h,relationships:l,mode:k})}};b.isAsync=!1;Object.defineProperty(b,Symbol.toStringTag,{value:"Module"})});

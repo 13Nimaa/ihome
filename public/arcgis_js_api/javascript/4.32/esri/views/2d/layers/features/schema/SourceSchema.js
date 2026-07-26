@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../../../../core/sql"],function(b,f){b.createFeatureSourceSchema=function(a,c,g,d){const h=f.sqlAnd(a.definitionExpression,null!=a.subtypeCode?`${a.subtypeField} = ${a.subtypeCode}`:null),e=a.customParameters??{},k=c.displayFilterEnabled&&a.displayFilterInfo?a.displayFilterInfo.toJSON():null;d&&(e.token=d);return{type:"feature",mutable:{sourceRefreshVersion:g,availableFields:c.availableFields,displayFilterInfo:k,dataFilter:{definitionExpression:h,customParameters:e,gdbVersion:a.gdbVersion,
+historicMoment:a.historicMoment?.getTime(),queryScaleRanges:a.queryScaleRanges??[],timeExtent:a.timeExtent?.toJSON()}}}};Object.defineProperty(b,Symbol.toStringTag,{value:"Module"})});

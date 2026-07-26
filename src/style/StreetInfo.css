@@ -1,0 +1,322 @@
+.StreetInfo {
+  width: 100%;
+  padding: 2rem;
+  background-color: var(--glasscolor);
+  border-radius: 12px;
+  direction: rtl;
+  transition: all 0.3s ease;
+}
+
+.StreetInfo .title {
+  position: relative;
+  text-align: right;
+  font-family: 'modam';
+  padding-right: 40px;
+  margin-bottom: 1.5rem;
+  color: var(--sevencolor);
+  font-size: 1.3rem;
+}
+
+.StreetInfo .title::after {
+  position: absolute;
+  content: '';
+  width: 30px;
+  height: 30px;
+  top: calc(50% - 15px);
+  right: 0;
+  border-radius: 50%;
+  background-color: var(--threecolor);
+  transition: all 0.3s ease;
+}
+
+.StreetInfo:hover .title::after {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px var(--threecolor);
+}
+
+.street-info-container {
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.street-info-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+}
+
+.street-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem;
+  background-color: rgba(0, 0, 0, 0.2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.street-name {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.street-name i {
+  font-size: 1.8rem;
+  color: var(--threecolor);
+}
+
+.street-name h3 {
+  margin: 0;
+  font-size: 1.3rem;
+  color: var(--sevencolor);
+  font-weight: bold;
+}
+
+.street-hierarchy {
+  display: flex;
+  align-items: center;
+}
+
+.hierarchy-badge {
+  padding: 0.4rem 1rem;
+  border-radius: 30px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: white;
+}
+
+.hierarchy-1 {
+  background-color: #e74c3c;
+}
+
+.hierarchy-2 {
+  background-color: #e67e22;
+}
+
+.hierarchy-3 {
+  background-color: #f39c12;
+}
+
+.hierarchy-4 {
+  background-color: #2ecc71;
+}
+
+.hierarchy-5 {
+  background-color: #3498db;
+}
+
+.street-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.5rem;
+  padding: 1.5rem;
+}
+
+.street-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 1rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.street-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  transform: translateY(-3px);
+}
+
+.item-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.item-label i {
+  font-size: 1.2rem;
+  color: var(--threecolor);
+}
+
+.item-label span {
+  font-size: 0.9rem;
+  color: var(--sevencolor);
+  opacity: 0.8;
+}
+
+.item-value {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--sevencolor);
+}
+
+.street-analysis {
+  padding: 1.2rem;
+  background-color: rgba(0, 0, 0, 0.1);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.analysis-header {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 1rem;
+}
+
+.analysis-header i {
+  font-size: 1.5rem;
+  color: var(--threecolor);
+}
+
+.analysis-header h4 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: var(--sevencolor);
+}
+
+.street-analysis p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--sevencolor);
+  opacity: 0.9;
+}
+
+/* استایل‌های اسکلتون لودینگ */
+.street-loading {
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+}
+
+.street-loading .skeleton-box {
+  position: relative;
+  overflow: hidden;
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.street-loading .skeleton-box::after {
+  position: absolute;
+  content: '';
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+  animation: loading 1.5s infinite;
+}
+
+.street-loading .street-header {
+  height: 60px;
+  margin-bottom: 1rem;
+}
+
+.street-loading .street-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.5rem;
+  padding: 1.5rem;
+}
+
+.street-loading .street-item {
+  height: 80px;
+  border-radius: 8px;
+}
+
+@keyframes loading {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* پاسخگویی */
+@media (max-width: 768px) {
+  .StreetInfo {
+    padding: 1.5rem;
+  }
+  
+  .StreetInfo .title {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .street-name h3 {
+    font-size: 1.1rem;
+  }
+  
+  .street-name i {
+    font-size: 1.5rem;
+  }
+  
+  .hierarchy-badge {
+    padding: 0.3rem 0.8rem;
+    font-size: 0.8rem;
+  }
+  
+  .street-content {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 1rem;
+    padding: 1rem;
+  }
+  
+  .street-item {
+    padding: 0.8rem;
+  }
+  
+  .item-value {
+    font-size: 1rem;
+  }
+  
+  .street-analysis {
+    padding: 1rem;
+  }
+  
+  .analysis-header h4 {
+    font-size: 1rem;
+  }
+  
+  .street-analysis p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .StreetInfo {
+    padding: 1rem;
+  }
+  
+  .StreetInfo .title {
+    font-size: 1.1rem;
+  }
+  
+  .StreetInfo .title::after {
+    width: 25px;
+    height: 25px;
+    top: calc(50% - 12px);
+  }
+  
+  .street-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.8rem;
+    padding: 1rem;
+  }
+  
+  .street-name h3 {
+    font-size: 1rem;
+  }
+  
+  .street-content {
+    grid-template-columns: 1fr;
+  }
+  
+  .street-analysis p {
+    font-size: 0.85rem;
+  }
+} 

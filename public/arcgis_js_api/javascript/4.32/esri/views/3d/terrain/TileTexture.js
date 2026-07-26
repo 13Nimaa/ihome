@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["../../webgl/textureUtils"],function(c){class d{constructor(a,b){this._texture=a;this._cache=b;this.type="tile-texture";this._refCount=1}retain(){++this._refCount}release(){--this._refCount;0===this._refCount&&(this._cache?(this._texture.isCompressing&&this._texture.abortCompression(),this._cache.put(this._generateCacheKey(),this)):this.dispose())}dispose(){this._texture.dispose()}get texture(){return this._texture}generateMipmap(){this._texture.generateMipmap()}_generateCacheKey(){const a=
+`${this._texture.descriptor.width} ${this._texture.descriptor.pixelFormat}`,b=c.isCompressedTexture(this._texture)?"compressed":"";return a+b}get descriptor(){return this._texture.descriptor}get cachedMemory(){return this._texture.usedMemory}}return d});

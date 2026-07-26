@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../../../../chunks/tslib.es6 ../../../../core/Accessor ../../../../core/MapUtils ../../../../core/ReactiveMap ../../../../core/Logger ../../../../core/has ../../../../core/RandomLCG ../../../../core/Error ../../../../core/accessorSupport/decorators/subclass".split(" "),function(e,g,h,k,l,p,q,r,t,m){function*n(a){for(const [c,b]of a)yield[c,b.keys()]}e.HighlightCounter=class extends h{constructor(){super(...arguments);this._idToCounters=new l}get size(){return this._idToCounters.size}get objectIds(){return this._idToCounters.keys()}get highlightNamesByObjectId(){return n(this._idToCounters)}add(a,
+c){let b=!1;for(const f of a){a=k.getOrCreateMapValue(this._idToCounters,f,()=>{b=!0;return new Map});const d=a.get(c)??0;d||(b=!0);a.set(c,d+1)}return b}delete(a,c){let b=!1;for(const f of a){a=this._idToCounters.get(f);if(!a)continue;let d=a.get(c);null!=d&&(d--,0<d?a.set(c,d):(a.delete(c),b=!0),0===a.size&&(this._idToCounters.delete(f),b=!0))}return b}};e.HighlightCounter=g.__decorate([m.subclass("esri.views.2d.layers.support.HighlightCounter")],e.HighlightCounter);Object.defineProperty(e,Symbol.toStringTag,
+{value:"Module"})});

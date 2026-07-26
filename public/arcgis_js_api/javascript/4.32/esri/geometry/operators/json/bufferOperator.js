@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../../core/arrayUtils","../../../core/unitUtils","../gx/operatorBuffer","../support/jsonConverter"],function(f,p,g,m,d){f.execute=function(b,c,a={}){({unit:a}=a);const e=d.getSpatialReference(b);a&&e&&(c=g.convertToSpatialReferenceUnit(c,a,e));b=d.fromGeometry(b);a=b.getSpatialReference();return d.toGeometry(m.execute(b.getGeometry(),a,c),a)};f.executeMany=function(b,c,a={}){let {maxDeviation:e=NaN,maxVerticesInFullCircle:q=96,union:r=!1,unit:h}=a;const k=d.getSpatialReference(b);
+h&&k&&(c=c.map(l=>g.convertToSpatialReferenceUnit(l,h,k)),e&&=g.convertToSpatialReferenceUnit(e,h,k));const [t,n]=d.fromGeometries(b);return m.executeManyEx(t,n,c,e,q,r).map(l=>d.toGeometry(l,n)).filter(p.isSome)};Object.defineProperty(f,Symbol.toStringTag,{value:"Module"})});

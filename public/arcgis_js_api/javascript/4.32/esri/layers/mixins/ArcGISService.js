@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("exports ../../chunks/tslib.es6 ../../core/Logger ../../core/accessorSupport/decorators/property ../../core/has ../../core/RandomLCG ../../core/accessorSupport/decorators/subclass ../support/arcgisLayerUrl".split(" "),function(d,c,g,e,k,l,h,f){d.ArcGISService=a=>{a=class extends a{get title(){if(this._get("title")&&"defaults"!==this.originOf("title"))return this._get("title");if(this.url){const b=f.parse(this.url);if(b?.title)return b.title}return this._get("title")||""}set title(b){this._set("title",
+b)}set url(b){this._set("url",f.sanitizeUrl(b,g.getLogger(this)))}};c.__decorate([e.property()],a.prototype,"title",null);c.__decorate([e.property({type:String})],a.prototype,"url",null);return a=c.__decorate([h.subclass("esri.layers.mixins.ArcGISService")],a)};Object.defineProperty(d,Symbol.toStringTag,{value:"Module"})});

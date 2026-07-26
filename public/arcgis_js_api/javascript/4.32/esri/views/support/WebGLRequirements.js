@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../core/Error","../webgl/capabilities"],function(c,b,d){c.check=function(e){const a=d.getWebGLCapabilities();return a.available?"3d"===e&&a.majorPerformanceCaveat?new b("webgl:major-performance-caveat-detected",`Your WebGL implementation (${a.unmaskedRenderer}) doesn't seem to support hardware accelerated rendering. Check your browser settings or if your GPU is in a blocklist.`):a.supportsHighPrecisionFragment?a.supportsVertexShaderSamplers?null:new b("webgl:vertex-shader-samplers-required",
+"WebGL support for vertex shader samplers is required but not supported."):new b("webgl:high-precision-fragment-required","WebGL support for high precision fragment shaders is required but not supported."):new b("webgl:required","WebGL2 is required but not supported.",Error().stack)};Object.defineProperty(c,Symbol.toStringTag,{value:"Module"})});

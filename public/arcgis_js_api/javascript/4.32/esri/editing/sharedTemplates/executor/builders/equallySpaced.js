@@ -1,0 +1,6 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","./support/builderUtils","./support/offsetUtils","./support/shapeUtils","../support/executorUtils"],function(k,d,u,f,l){k.execute=function({templatePart:m,shape:a,edits:n,relationships:v,mode:p}){if(l.isPolyline(a)){var {builderConfig:b}=m,h=d.readOffsetDistance(b),q=d.readVertexBeforeOffset(b),c=d.readByNumber(b),g=c?d.readCount(b):0;b=c?0:d.readDistance(b,!1);var r=d.getHeightUnitCorrectionFactor(a);a=q||0===h?a:u.offset(a,h);if(null!==a&&l.isPolyline(a)){var e=f.computedTotalLength(a);
+if(c){if(1>=g)return;b=e/(g+1);if(0>=b)return}else{if(0>b)return;g=Math.floor(e/b);if(0===g)return}c=b;for(e=0;e<g;){let t=null;(t=q?a.hasZ?f.pointAlongLineWithZAndOffset(a,c,h,r):f.pointAlongLineAndOffset(a,c,h):a.hasZ?f.pointAlongLineWithZ(a,c,r):f.pointAlongLine(a,c))&&d.makeFeatureFromGroupPart({templatePart:m,shape:t,edits:n,relationships:v,mode:p},`ES${e.toString()}`);if("digitizing"===p&&n.length>l.maxDigitizingDisplayEdits)break;c+=b;e++}}}};k.isAsync=!1;Object.defineProperty(k,Symbol.toStringTag,
+{value:"Module"})});

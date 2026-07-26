@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define("../../chunks/tslib.es6 ../../core/Clonable ../../core/jsonMap ../../core/JSONSupport ../../core/accessorSupport/decorators/property ../../core/accessorSupport/ensureType ../../core/has ../../core/RandomLCG ../../core/accessorSupport/decorators/enumeration ../../core/accessorSupport/decorators/subclass".split(" "),function(b,a,c,f,g,h,m,n,k,l){var d;c=c.strict()({ascendingValues:"ascending-values",descendingValues:"descending-values"});a=d=class extends a.ClonableMixin(f){static from(e){return h.ensureClass(d,
+e)}constructor(e){super(e);this.order=this.title=null}};b.__decorate([g.property({type:String,json:{write:!0}})],a.prototype,"title",void 0);b.__decorate([k.enumeration(c)],a.prototype,"order",void 0);return a=d=b.__decorate([l.subclass("esri.renderers.support.RendererLegendOptions")],a)});

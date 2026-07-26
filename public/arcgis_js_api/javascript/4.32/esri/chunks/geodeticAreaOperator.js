@@ -1,0 +1,5 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["require","exports","../core/unitUtils","../geometry/operators/gx/operatorGeodeticArea","../geometry/operators/support/geodeticCurveType"],function(p,b,q,d,r){function e(){return!!f&&d.isLoaded()}async function h(){if(!e()){const [a]=await Promise.all([new Promise((c,g)=>p(["../geometry/operators/support/apiConverter"],c,g)),d.load()]);f=a.fromGeometry;k=a.fromSpatialReference;l=a.getSpatialReference;b.supportsCurves=d.supportsCurves()}}function m(a,c={}){const {curveType:g="geodesic",unit:n}=
+c;c=l(a);(a=d.execute(f(a),k(c),r.geodeticCurveType[g]))&&n&&(a=q.convertUnit(a,"square-meters",n));return a}let f,k,l;b.supportsCurves=void 0;const t=Object.freeze(Object.defineProperty({__proto__:null,execute:m,isLoaded:e,load:h,get supportsCurves(){return b.supportsCurves}},Symbol.toStringTag,{value:"Module"}));b.execute=m;b.geodeticAreaOperator=t;b.isLoaded=e;b.load=h});

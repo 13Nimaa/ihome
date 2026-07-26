@@ -1,0 +1,5 @@
+/*
+All material copyright ESRI, All Rights Reserved, unless otherwise specified.
+See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+*/
+import{d as e}from"./quantityUtils.js";import{a as t}from"./vec3f64.js";import{geodesicLength as r}from"../geometry/geometryEngine.js";import{inverseGeodeticSolver as n,geodesicLengths as s,InverseGeodeticSolverResult as i}from"../geometry/support/geodesicUtils.js";import{h as o}from"./unitUtils.js";import{g as a}from"./geodesicMeasurementUtils.js";function m(e){const{spatialReference:t}=e;return a(t,l,g,e)}function u(e,t){if(!o(e.spatialReference,t.spatialReference))return null;const{spatialReference:r}=e;return j[0]=e.x,j[1]=e.y,j[2]=e.hasZ?e.z:0,d[0]=t.x,d[1]=t.y,d[2]=t.hasZ?t.z:0,c(j,d,r)}function c(e,t,r){return a(r,f,p,e,t,r)}function f(t,r,s){return e(n(y,t,r,s).distance,"meters")}function p(t,n,s){return e(r(function(e,t,r){return{type:"polyline",spatialReference:r,paths:[[[...e],[...t]]]}}(t,n,s),"meters"),"meters")}function l(t){return e(s([t],"meters")[0],"meters")}function g(t){return e(r(t,"meters"),"meters")}const y=new i,j=t(),d=t();export{m as a,c as b,u as g};

@@ -1,0 +1,4 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","../../core/arrayUtils","./gx/operatorMinimumBoundingCircle","./support/apiConverter"],function(a,g,e,c){function f(b,d={}){({merge:d=!1}=d);const h=b.map(c.fromGeometry),k=c.getSpatialReference(b);return e.executeMany(h,d).map(l=>c.toPolygon(l,k)).filter(g.isSome)}const m=e.supportsCurves();a.execute=function(b){return f([b])[0]};a.executeMany=f;a.supportsCurves=m;Object.defineProperty(a,Symbol.toStringTag,{value:"Module"})});

@@ -1,0 +1,4 @@
+// All material copyright Esri, All Rights Reserved, unless otherwise specified.
+// See https://js.arcgis.com/4.32/esri/copyright.txt for details.
+//>>built
+define(["exports","./support/builderUtils","../support/executorUtils","../../../../chunks/bufferOperator"],function(b,c,f,g){b.execute=function({templatePart:d,shape:a,edits:h,relationships:k,mode:l}){if(f.isPolygon(a)){var e=d.builderConfig?.distanceValue??0;0>=e||(a=c.correctZandMFollowingBuffer(g.execute(a,e),a))&&c.makeFeatureFromGroupPart({templatePart:d,shape:a,edits:h,relationships:k,mode:l})}};b.isAsync=!1;Object.defineProperty(b,Symbol.toStringTag,{value:"Module"})});
