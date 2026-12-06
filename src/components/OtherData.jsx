@@ -67,7 +67,7 @@ const SimpleMap = ({ parcelData }) => {
   useEffect(() => {
     if (parcelData) setFeature(toGeoJSONFeature(parcelData));
     else {
-      fetch(`https://hominex-backend.ir/api/parcels/${parseInt(id)}/`)
+      fetch(`https://parcels.hominex.ir/api/parcels/${parseInt(id)}/`)
         .then(res => res.ok ? res.json() : Promise.reject(`Error: ${res.status}`))
         .then(data => setFeature(toGeoJSONFeature(data)))
         .catch(console.error);
@@ -75,7 +75,7 @@ const SimpleMap = ({ parcelData }) => {
   }, [id, parcelData]);
 
   useEffect(() => {
-    fetch('https://hominex-backend.ir/api/activity-types/')
+    fetch('https://parcels.hominex.ir/api/activity-types/')
       .then(res => res.json())
       .then(data => {
         if (Array.isArray(data)) setActivityTypes(data);
@@ -96,7 +96,7 @@ const SimpleMap = ({ parcelData }) => {
       const coords = getFeatureCoords(feature);
       if (!coords) return;
       try {
-        const url = `https://hominex-backend.ir/api/parcels/?near=${coords.lng},${coords.lat},0.15&noe_lu=2,3&no_pagination=true`;
+        const url = `https://parcels.hominex.ir/api/parcels/?near=${coords.lng},${coords.lat},0.15&noe_lu=2,3&no_pagination=true`;
         const res = await fetch(url);
         const data = await res.json();
         const results = data.results || data;

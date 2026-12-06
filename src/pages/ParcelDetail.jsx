@@ -49,7 +49,7 @@ const ParcelDetail = () => {
         setLoadingProgress(20);
         setLoadingMessage("اتصال به سرور...");
 
-        const fetchUrl = `https://hominex-backend.ir/api/parcels/${id}/`;
+        const fetchUrl = `https://parcels.hominex.ir/api/parcels/${id}/`;
 
         setLoadingProgress(40);
         setLoadingMessage("دریافت اطلاعات قطعه...");

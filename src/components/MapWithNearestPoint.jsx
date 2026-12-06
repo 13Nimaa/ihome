@@ -218,7 +218,7 @@ const MapWithNearestPoint = ({ parcelData }) => {
       const pageSize = 5000;
 
       while (hasMore) {
-        const pageUrl = `https://hominex-backend.ir/api/parcels-geojson/?page=${page}&page_size=${pageSize}`;
+        const pageUrl = `https://parcels.hominex.ir/api/parcels-geojson/?page=${page}&page_size=${pageSize}`;
         setLoadingProgress(10 + (page * 5));
         setLoadingMessage(`دریافت صفحه ${page} از سرور...`);
 
@@ -478,7 +478,7 @@ const MapWithNearestPoint = ({ parcelData }) => {
 
 
   useEffect(() => {
-    fetch('https://hominex-backend.ir/api/activity-types/', {
+    fetch('https://parcels.hominex.ir/api/activity-types/', {
       method: 'GET',
       headers: {
         'Accept': 'application/json',

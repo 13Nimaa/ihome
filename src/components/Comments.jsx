@@ -93,7 +93,7 @@ const Comments = ({ parcelData }) => {
                 } : null
             };
 
-            const response = await fetch('https://hominex-backend.ir/api/feedback/', {
+            const response = await fetch('https://parcels.hominex.ir/api/feedback/', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',

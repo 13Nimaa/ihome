@@ -45,7 +45,7 @@ const DastresiMabarMap = ({ parcelData }) => {
 
 
 
-        const response = await fetch('https://hominex-backend.ir/mabar-simple/?format=json', {
+        const response = await fetch('https://parcels.hominex.ir/mabar-simple/?format=json', {
           signal: AbortSignal.timeout(10000),
         });
         if (!response.ok) throw new Error('خطا در دریافت معابر');

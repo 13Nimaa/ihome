@@ -12,7 +12,7 @@ import '../style/SelectOfMap.css';
 
 // 🚀 کانفیگ‌های بهینه‌سازی
 const CONFIG = {
-  API_BASE_URL: 'https://hominex-backend.ir/api',
+  API_BASE_URL: 'https://parcels.hominex.ir/api',
   INITIAL_PAGE_SIZE: 2000, // افزایش اندازه صفحه برای کاهش تعداد درخواست‌ها
   CHUNK_SIZE: 100, // تعداد گرافیک‌هایی که هر بار به نقشه اضافه می‌شوند
   RENDER_DELAY: 50, // تاخیر بین هر chunk

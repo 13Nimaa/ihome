@@ -33,7 +33,7 @@ const MoarefiKoli = ({ parcelData }) => {
     
     setLoading(true);
     
-            fetch(`https://hominex-backend.ir/admin/api/parcels/${selectedId}/`)
+            fetch(`https://parcels.hominex.ir/api/parcels/${selectedId}/`)
       .then(response => {
         if (!response.ok) {
           throw new Error(`خطای HTTP: ${response.status}`);

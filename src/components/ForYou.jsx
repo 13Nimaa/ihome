@@ -112,7 +112,7 @@ const ForYou = ({ parcelData }) => {
         };
 
         try {
-            const res = await fetch('https://hominex-backend.ir/api/parcel-correction/', {
+            const res = await fetch('https://parcels.hominex.ir/api/parcel-correction/', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
                 body: JSON.stringify(payload)

@@ -27,7 +27,7 @@ export async function getMabarByMabaarID(mabarIdOrIds) {
     
     // Try different API endpoints with smart search first
     const endpoints = [
-      `https://hominex-backend.ir/mabar-simple/?ids=${idsParam}`,
+      `https://parcels.hominex.ir/mabar-simple/?ids=${idsParam}`,
       `http://localhost:8000/mabar-simple/?ids=${idsParam}`,
       `/mabar-simple/?ids=${idsParam}`
     ];
